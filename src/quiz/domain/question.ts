@@ -1,4 +1,7 @@
+import type { TiuSubtopic } from "./tiu-topics";
+
 export const categories = ["TWK", "TIU", "TKP"] as const;
+export const difficulties = ["Sedang", "Sulit"] as const;
 
 export type Category = (typeof categories)[number];
 export type CategoryValues = Record<Category, number>;
@@ -6,11 +9,14 @@ export type CategoryValues = Record<Category, number>;
 export type QuestionFigure = {
   src: string;
   alt: string;
+  width?: number;
+  height?: number;
 };
 
 export type Option = {
   id: string;
   text: string;
+  figure?: QuestionFigure;
 };
 
 export type WeightedOption = Option & {
@@ -23,6 +29,8 @@ type QuestionDetails = {
   topic: string;
   prompt: string;
   explanation: string;
+  difficulty?: (typeof difficulties)[number];
+  reference?: { title: string; url: string };
 };
 
 export type ObjectiveQuestion = QuestionDetails & {
@@ -30,6 +38,7 @@ export type ObjectiveQuestion = QuestionDetails & {
   options: Option[];
   correctOptionId: string;
   figure?: QuestionFigure;
+  subtopic?: TiuSubtopic;
 };
 
 export type WeightedQuestion = QuestionDetails & {
@@ -47,11 +56,11 @@ export type QuestionPack = {
 
 export type QuestionBank = {
   version: string;
-  compatibleVersions: string[];
   packs: QuestionPack[];
+  legacyPacks: Record<string, QuestionPack[]>;
   questions: Question[];
 };
 
 export function supportsBankVersion(bank: QuestionBank, version: string): boolean {
-  return version === bank.version || bank.compatibleVersions.includes(version);
+  return version === bank.version || Object.hasOwn(bank.legacyPacks, version);
 }

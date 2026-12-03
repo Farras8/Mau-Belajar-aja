@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { getQuestionTopic } from "../application/feedback";
 import type { QuizAction } from "../application/quiz-state";
 import { isPracticeAnswerLocked, type Session } from "../application/session";
 import type { Question } from "../domain/question";
@@ -66,7 +67,10 @@ export function SessionView({ session, questions, send, onSubmit }: SessionViewP
         max={session.entries.length} aria-label="Progres sesi" />
       <div className={isTryout ? "session-grid" : "practice-grid"}>
         <section className="question-card" aria-labelledby="question-prompt">
-          <div className="question-topic"><span>{question.category}</span>{question.topic}</div>
+          <div className="question-topic">
+            <span>{question.category}</span>{getQuestionTopic(question)}
+            {!isTryout && question.difficulty && <small>{question.difficulty}</small>}
+          </div>
           <h2 id="question-prompt" ref={heading} tabIndex={-1}>{question.prompt}</h2>
           <QuestionFigure question={question} />
           <AnswerOptions question={question} entry={entry} selected={selected} locked={locked}

@@ -266,8 +266,10 @@ p { line-height: 1.55; }
 .practice-grid { max-width: 790px; margin: 18px auto 0; }
 
 .question-card { padding: clamp(16px, 3.2vw, 30px); min-width: 0; }
-.question-topic { display: flex; align-items: center; gap: 8px; color: var(--color-muted); font-size: .9rem; margin-bottom: 10px; }
+.question-topic { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: var(--color-muted); font-size: .9rem; margin-bottom: 10px; }
 .question-topic span { background: var(--color-brand-soft); color: var(--color-brand); border-radius: 7px; padding: 3px 7px; font-weight: 750; }
+.question-topic small { font-size: .82rem; border: 1px solid var(--color-border-strong); border-radius: 7px; padding: 2px 7px; }
+.question-card h2, .review-detail-body > h3 { white-space: pre-line; }
 .question-card h2 { font-size: clamp(1.15rem, 2.2vw, 1.47rem); font-weight: 740; line-height: 1.4; margin-bottom: 18px; }
 .question-figure { display: block; width: 100%; max-width: 670px; height: auto; border: 1px solid var(--color-border); border-radius: 10px; margin: 0 0 17px; }
 
@@ -280,6 +282,11 @@ p { line-height: 1.55; }
 .answer-letter { display: grid; place-items: center; width: 28px; height: 28px; background: var(--color-brand-soft); color: var(--color-brand); font-size: .8rem; font-weight: 740; border-radius: 6px; }
 .answer-option[data-selected="true"] .answer-letter { color: white; background: var(--color-primary); }
 .answer-check { color: var(--color-brand); font-weight: 750; }
+.answer-options[data-figural="true"] { grid-template-columns: repeat(auto-fit, minmax(min(112px, 100%), 1fr)); }
+.answer-option[data-figural="true"] { grid-template-columns: 1fr auto; grid-template-rows: auto 1fr; }
+.answer-option[data-figural="true"] .answer-check { grid-column: 2; grid-row: 1; }
+.answer-option-figure { grid-column: 1 / -1; justify-self: center; width: min(100%, 110px); height: auto; border-radius: 7px; }
+.answer-review .answer-option-figure { margin-block-start: 6px; }
 .form-actions, .result-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 9px; margin-top: 18px; }
 .practice-actions { justify-content: flex-end; }
 
@@ -300,6 +307,7 @@ p { line-height: 1.55; }
 .review-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 5px 12px; margin-bottom: 7px; }
 .review-heading h3, .review-heading strong { font-size: 1rem; font-weight: 760; }
 .answer-review p + p { margin-top: 5px; }
+.question-reference { color: inherit; text-decoration: underline; font-weight: 650; }
 .weight-list { margin-top: 11px; display: grid; gap: 8px; }
 .weight-list li { display: grid; grid-template-columns: auto 1fr; gap: 9px; border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); padding-top: 8px; }
 .weight-list strong { font-size: .93rem; }

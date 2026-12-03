@@ -70,13 +70,14 @@ export function matchesSessionComposition(bank: QuestionBank, session: Session):
 
   const request = session.request;
   const sessionIds = new Set(session.entries.map((entry) => entry.questionId));
+  const packs = session.bankVersion === bank.version ? bank.packs : bank.legacyPacks[session.bankVersion] ?? [];
   if ("packId" in request) {
-    const pack = bank.packs.find((item) => item.id === request.packId && item.mode === request.mode);
+    const pack = packs.find((item) => item.id === request.packId && item.mode === request.mode);
     return Boolean(pack && sessionIds.size === pack.questionIds.length &&
       pack.questionIds.every((id) => sessionIds.has(id)));
   }
 
-  const original = bank.packs.find((item) => item.id === "tryout-1");
+  const original = packs.find((item) => item.id === "tryout-1");
   if (!original || !session.entries.every(({ questionId }) => original.questionIds.includes(questionId))) {
     return false;
   }

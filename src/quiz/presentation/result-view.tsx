@@ -1,5 +1,5 @@
 import type { SessionResult } from "../application/session";
-import { getAnswerFeedback, getResultSections } from "../application/feedback";
+import { getAnswerFeedback, getQuestionTopic, getResultSections } from "../application/feedback";
 import type { Question } from "../domain/question";
 import { formatSessionDate, sessionLabel } from "./labels";
 import { AnswerReview, QuestionFigure } from "./question-card";
@@ -70,7 +70,7 @@ export function ResultView({ result, questions, canReview, canRetry, onRetry, on
               return (
                 <details className="review-detail" key={entry.questionId}>
                   <summary>
-                    <span>Soal {index + 1} <span className="muted">· {question.category} · {question.topic}</span></span>
+                    <span>Soal {index + 1} <span className="muted">· {question.category} · {getQuestionTopic(question)}</span></span>
                     <strong>{getAnswerFeedback(question, entry, selected).score} poin</strong>
                   </summary>
                   <div className="review-detail-body">

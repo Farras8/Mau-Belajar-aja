@@ -2,44 +2,58 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
-import { categories, type QuestionBank } from "../domain/question";
+import { categories, difficulties, type Category, type Question, type QuestionBank } from "../domain/question";
 import { skdRules } from "../domain/skd-rules";
+import { tiuTopics, type TiuSubtopic } from "../domain/tiu-topics";
 import objectiveTwk from "./data/twk.json";
 import objectiveTiu from "./data/tiu.json";
 import weightedTkp from "./data/tkp.json";
 import additionalTryouts from "./data/tryouts.json";
 import practicePacks from "./data/practice.json";
 import categoryPracticePacks from "./data/category-practice.json";
+import tiuRevision from "./data/tiu-revision.json";
+import twkTkpRevision from "./data/twk-tkp-revision.json";
 
 const nonemptyText = z.string().trim().min(1);
 const safeId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const figureSchema = z.object({
+  src: z.string().regex(/^\/questions\/(?:[a-z0-9-]+\/)?[a-z0-9-]+\.png$/),
+  alt: nonemptyText,
+  width: z.int().positive().optional(),
+  height: z.int().positive().optional(),
+});
 const option = z.object({ id: safeId, text: nonemptyText });
 const details = {
   id: safeId,
   topic: nonemptyText,
   prompt: nonemptyText,
   explanation: nonemptyText,
+  difficulty: z.enum(difficulties).optional(),
+  reference: z.object({ title: nonemptyText, url: z.url({ protocol: /^https$/ }) }).optional(),
 };
-const question = z.discriminatedUnion("category", [
-  z.object({
-    ...details,
-    category: z.enum(["TWK", "TIU"]),
-    options: z.array(option).length(5),
-    correctOptionId: safeId,
-    figure: z.object({
-      src: z.string().regex(/^\/questions\/[a-z0-9-]+\.png$/),
-      alt: nonemptyText,
-    }).optional(),
-  }).strict(),
-  z.object({
-    ...details,
-    category: z.literal("TKP"),
-    options: z.array(option.extend({
-      score: z.int().min(skdRules.minTkpOptionPoints).max(skdRules.maxPointsPerQuestion),
-      explanation: nonemptyText,
-    })).length(5),
-  }).strict(),
-]);
+const objective = z.object({
+  ...details,
+  category: z.enum(["TWK", "TIU"]),
+  options: z.array(option.extend({ figure: figureSchema.optional() })).length(5),
+  correctOptionId: safeId,
+  figure: figureSchema.optional(),
+}).strict();
+const weighted = z.object({
+  ...details,
+  category: z.literal("TKP"),
+  options: z.array(option.extend({
+    score: z.int().min(skdRules.minTkpOptionPoints).max(skdRules.maxPointsPerQuestion),
+    explanation: nonemptyText,
+  })).length(5),
+}).strict();
+const question = z.discriminatedUnion("category", [objective, weighted]);
+const revisedTwkQuestion = objective.extend({ category: z.literal("TWK"), difficulty: z.enum(difficulties) });
+const revisedTiuQuestion = objective.extend({
+  category: z.literal("TIU"),
+  subtopic: z.custom<TiuSubtopic>((value) => typeof value === "string" && Object.hasOwn(tiuTopics, value)),
+  difficulty: z.enum(difficulties),
+});
+const revisedTkpQuestion = weighted.extend({ difficulty: z.enum(difficulties) });
 
 const packDetails = {
   id: safeId,
@@ -56,21 +70,101 @@ const packInput = z.discriminatedUnion("mode", [
   }),
 ]);
 
+type PackInput = z.infer<typeof packInput>;
+
+const topicPackTitles: Record<string, string> = {
+  "twk-consensus": "Pilar Negara",
+  "twk-language": "Bahasa Negara",
+  "tkp-tech": "Teknologi Informasi dan Komunikasi",
+};
+
+function applyRevision(packs: PackInput[], category: Category, revision: Record<string, Question[]>): PackInput[] {
+  const revisedPacks = packs.map((pack) => {
+    const oldCount = pack.questions.filter((item) => item.category === category).length;
+    const revised = revision[pack.id] ?? [];
+    if (revised.length !== oldCount) throw new Error(`Wrong ${category} question count: ${pack.id}`);
+    if (oldCount === 0) return pack;
+
+    return { ...pack, questions: [...pack.questions.filter((item) => item.category !== category), ...revised] };
+  });
+
+  for (const id of Object.keys(revision)) {
+    if (!packs.some((pack) => pack.id === id)) throw new Error(`Unknown pack in ${category} revision: ${id}`);
+  }
+  return revisedPacks;
+}
+
+function listPackIds(packs: PackInput[]) {
+  return packs.map(({ questions, ...pack }) => ({
+    ...pack,
+    questionIds: questions.map((item) => item.id),
+  }));
+}
+
+function validateTopicCoverage(pack: PackInput, allPacks: PackInput[], category: "TWK" | "TKP") {
+  const all = allPacks.flatMap((candidate) =>
+    candidate.mode === "practice" && candidate.category === category && !candidate.combinedTopics
+      ? [candidate.title] : [],
+  );
+  const used = new Set(pack.questions.filter((item) => item.category === category).map((item) => item.topic));
+  if ([...used].some((topic) => !all.includes(topic)) ||
+      (pack.mode === "tryout" && all.some((topic) => !used.has(topic))) ||
+      (pack.mode === "practice" && pack.category === category && !pack.combinedTopics &&
+        (used.size !== 1 || !used.has(pack.title)))) {
+    throw new Error(`Invalid ${category} topic coverage: ${pack.id}`);
+  }
+}
+
 export function validateQuestionBank(input: unknown, readFigureHash: (path: string) => string): QuestionBank {
   const bank = z.object({
     version: nonemptyText,
-    compatibleVersions: z.array(nonemptyText),
     packs: z.array(packInput),
+    tiuRevision: z.record(safeId, z.array(revisedTiuQuestion)),
+    twkTkpRevision: z.object({
+      TWK: z.record(safeId, z.array(revisedTwkQuestion)),
+      TKP: z.record(safeId, z.array(revisedTkpQuestion)),
+    }),
   }).parse(input);
   const seenPacks = new Set<string>();
   const seenIds = new Set<string>();
   const seenPrompts = new Set<string>();
   const seenFigures = new Set<string>();
-  const questions = bank.packs.flatMap((pack) => pack.questions);
+  const questions = [
+    ...bank.packs.flatMap((pack) => pack.questions),
+    ...Object.values(bank.tiuRevision).flat(),
+    ...Object.values(bank.twkTkpRevision.TWK).flat(),
+    ...Object.values(bank.twkTkpRevision.TKP).flat(),
+  ];
+  const previous = applyRevision(bank.packs, "TIU", bank.tiuRevision);
+  const withTwk = applyRevision(previous, "TWK", bank.twkTkpRevision.TWK);
+  const packs = applyRevision(withTwk, "TKP", bank.twkTkpRevision.TKP)
+    .map((pack) => ({ ...pack, title: topicPackTitles[pack.id] ?? pack.title }));
 
-  for (const pack of bank.packs) {
+  for (const pack of packs) {
+    const revised = bank.tiuRevision[pack.id] ?? [];
+    const subtopics = new Set(revised.map((item) => item.subtopic));
+    const coverage = Object.entries(tiuTopics).filter(([, topic]) => {
+      if (pack.mode === "tryout") return topic.official;
+      return pack.category === "TIU" && (pack.combinedTopics || topic.group === pack.title);
+    });
+    if (coverage.some(([key]) => !revised.some((item) => item.subtopic === key)) ||
+        (coverage.length > 0 && subtopics.size !== coverage.length)) {
+      throw new Error(`Invalid TIU subtopic coverage: ${pack.id}`);
+    }
+
+    for (const item of revised) {
+      const topic = tiuTopics[item.subtopic];
+      const visual = topic.group === "Penalaran Figural";
+      if (item.topic !== topic.group || (visual && !item.options.every((choice) => choice.figure)) ||
+          (visual && !item.figure && item.subtopic !== "ketidaksamaan")) {
+        throw new Error(`Invalid TIU material or visual choices: ${item.id}`);
+      }
+    }
+
     if (seenPacks.has(pack.id)) throw new Error(`Duplicate pack: ${pack.id}`);
     seenPacks.add(pack.id);
+    validateTopicCoverage(pack, packs, "TWK");
+    validateTopicCoverage(pack, packs, "TKP");
 
     const expected = pack.mode === "tryout" ? skdRules.tryoutQuestions :
       pack.category === "mixed" ? skdRules.mixedPractice : null;
@@ -83,7 +177,7 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     if (!valid) throw new Error(`Invalid composition for pack: ${pack.id}`);
 
     if (pack.mode === "practice" && pack.combinedTopics) {
-      const topics = bank.packs.flatMap((candidate) =>
+      const topics = packs.flatMap((candidate) =>
         candidate.mode === "practice" && candidate.category === pack.category && !candidate.combinedTopics
           ? [candidate.title]
           : [],
@@ -116,8 +210,9 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     }
 
     if (item.category === "TKP") {
-      if (!item.options.some((entry) => entry.score === skdRules.maxPointsPerQuestion)) {
-        throw new Error(`Missing maximum weight in ${item.id}`);
+      if (!item.options.some((entry) => entry.score === skdRules.maxPointsPerQuestion) ||
+          (item.difficulty && new Set(item.options.map((entry) => entry.score)).size !== item.options.length)) {
+        throw new Error(`Invalid TKP weights in ${item.id}`);
       }
     } else {
       if (!item.options.some((entry) => entry.id === item.correctOptionId)) {
@@ -128,30 +223,31 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
         if (seenFigures.has(figureHash)) throw new Error(`Duplicate figure: ${figure.src}`);
         seenFigures.add(figureHash);
       }
+      const choiceFigures = item.options.flatMap((choice) => choice.figure ? [readFigureHash(choice.figure.src)] : []);
+      if (new Set(choiceFigures).size !== choiceFigures.length) throw new Error(`Duplicate visual option: ${item.id}`);
     }
   }
 
+  const original = listPackIds(bank.packs);
   return {
     version: bank.version,
-    compatibleVersions: bank.compatibleVersions,
     questions,
-    packs: bank.packs.map(({ questions: packQuestions, ...pack }) => ({
-      ...pack,
-      questionIds: packQuestions.map((item) => item.id),
-    })),
+    packs: listPackIds(packs),
+    legacyPacks: { "2026.1": original, "2026.2": original, "2026.3": original, "2026.4": listPackIds(previous) },
   };
 }
 
 export function loadQuestionBank(): QuestionBank {
   return validateQuestionBank({
-    version: "2026.3",
-    compatibleVersions: ["2026.1", "2026.2"],
+    version: "2026.5",
     packs: [
       { id: "tryout-1", mode: "tryout", title: "Tryout 1", questions: [...objectiveTwk, ...objectiveTiu, ...weightedTkp] },
       ...additionalTryouts,
       ...practicePacks,
       ...categoryPracticePacks,
     ],
+    tiuRevision,
+    twkTkpRevision,
   }, (path) => createHash("sha256")
     .update(readFileSync(join(process.cwd(), "public", path.slice(1))))
     .digest("hex"));
