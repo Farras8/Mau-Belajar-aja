@@ -1,0 +1,452 @@
+[
+  {
+    "id": "twk-001",
+    "category": "TWK",
+    "topic": "Pancasila",
+    "prompt": "Warga berbeda agama sepakat merancang jadwal penggunaan balai RW agar semua perayaan mendapat kesempatan yang sama. Sikap yang paling langsung mencerminkan sila pertama adalah …",
+    "explanation": "Sila pertama tercermin dalam penghormatan terhadap kebebasan beragama dan beribadah. Transparansi, pemungutan suara, dan pemerataan memiliki fokus berbeda.",
+    "options": [
+      { "id": "o1", "text": "menghormati hak setiap warga untuk menjalankan ibadahnya" },
+      { "id": "o2", "text": "membagi jadwal menurut jumlah peserta terbanyak" },
+      { "id": "o3", "text": "menyediakan laporan biaya untuk setiap kegiatan" },
+      { "id": "o4", "text": "memilih ketua kegiatan melalui pemungutan suara" },
+      { "id": "o5", "text": "membatasi kegiatan pada acara yang diikuti seluruh warga" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-002",
+    "category": "TWK",
+    "topic": "Pancasila",
+    "prompt": "Petugas menemukan pemohon lanjut usia kesulitan membaca formulir. Tindakan yang paling langsung mencerminkan sila kedua adalah …",
+    "explanation": "Sila kedua mendorong perlakuan manusiawi dan penghormatan terhadap martabat. Membantu dengan menjaga privasi memenuhi keduanya.",
+    "options": [
+      { "id": "o1", "text": "membantu membacakan bagian formulir dengan tetap menjaga privasi" },
+      { "id": "o2", "text": "memberikan jalur khusus hanya kepada warga yang dikenal" },
+      { "id": "o3", "text": "meminta pemohon menandatangani formulir yang belum ia pahami" },
+      { "id": "o4", "text": "menyerahkan pengisian kepada pemohon berikutnya tanpa persetujuan" },
+      { "id": "o5", "text": "menolak permohonan karena formulir belum lengkap" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-003",
+    "category": "TWK",
+    "topic": "Pancasila",
+    "prompt": "Dalam rapat warga, beberapa pilihan lokasi pos ronda dipertimbangkan. Langkah yang paling sesuai dengan sila keempat adalah …",
+    "explanation": "Sila keempat menekankan permusyawaratan yang mempertimbangkan alasan dan kepentingan bersama.",
+    "options": [
+      { "id": "o1", "text": "mendengarkan alasan tiap pihak dan mengupayakan kesepakatan bersama" },
+      { "id": "o2", "text": "mengikuti pilihan ketua sebelum rapat dimulai" },
+      { "id": "o3", "text": "memilih lokasi yang paling dekat dengan rumah panitia" },
+      { "id": "o4", "text": "menyerahkan keputusan kepada kelompok dengan peserta terbanyak sejak awal" },
+      { "id": "o5", "text": "mengundi lokasi tanpa membahas dampaknya" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-004",
+    "category": "TWK",
+    "topic": "Pancasila",
+    "prompt": "Dua dusun memiliki akses air yang berbeda. Dana terbatas, sehingga pembangunan dapat dilakukan bertahap. Prinsip sila kelima paling tepat diterapkan dengan …",
+    "explanation": "Keadilan sosial mempertimbangkan kebutuhan dan hambatan yang nyata. Kriteria terbuka membuat prioritas dapat diperiksa.",
+    "options": [
+      { "id": "o1", "text": "memprioritaskan dusun yang paling kekurangan dan membuka kriteria penentuan" },
+      { "id": "o2", "text": "membagi anggaran sama rata tanpa menilai kebutuhan" },
+      { "id": "o3", "text": "mendahulukan dusun yang paling dekat dengan kantor" },
+      { "id": "o4", "text": "menunggu semua dusun dapat dibangun dalam satu waktu" },
+      { "id": "o5", "text": "memprioritaskan dusun yang paling sering mengajukan surat" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-005",
+    "category": "TWK",
+    "topic": "Pancasila",
+    "prompt": "Dua kelompok daerah membentuk tim bersama untuk memulihkan fasilitas umum setelah banjir. Mereka tetap memakai tradisi masing-masing. Sikap yang paling menonjol adalah …",
+    "explanation": "Sila ketiga mencakup persatuan melalui tindakan bersama dengan tetap menghargai perbedaan.",
+    "options": [
+      { "id": "o1", "text": "menjaga persatuan melalui kerja sama lintas kelompok" },
+      { "id": "o2", "text": "menetapkan keseragaman budaya sebagai syarat kerja sama" },
+      { "id": "o3", "text": "mengalihkan semua keputusan pada kelompok yang lebih besar" },
+      { "id": "o4", "text": "menilai kontribusi berdasarkan asal daerah" },
+      { "id": "o5", "text": "membatasi kegiatan yang melibatkan kelompok lain" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-006",
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "prompt": "Ketentuan bahwa Indonesia adalah negara hukum terutama berarti …",
+    "explanation": "Pasal 1 ayat (3) UUD 1945 menempatkan hukum sebagai dasar dan batas bagi penyelenggaraan kekuasaan.",
+    "options": [
+      { "id": "o1", "text": "penyelenggaraan kekuasaan tunduk pada hukum" },
+      { "id": "o2", "text": "pejabat dapat meniadakan aturan melalui keputusan informal" },
+      { "id": "o3", "text": "semua sengketa harus diselesaikan tanpa pengadilan" },
+      { "id": "o4", "text": "keputusan mayoritas selalu mengikat tanpa batas konstitusi" },
+      { "id": "o5", "text": "kebijakan yang didukung luas otomatis menjadi undang-undang" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-007",
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "prompt": "Lembaga yang berwenang menguji undang-undang terhadap UUD 1945 adalah …",
+    "explanation": "Pasal 24C ayat (1) UUD 1945 mengatur kewenangan Mahkamah Konstitusi untuk menguji undang-undang terhadap UUD.",
+    "options": [
+      { "id": "o1", "text": "Mahkamah Konstitusi" },
+      { "id": "o2", "text": "Mahkamah Agung" },
+      { "id": "o3", "text": "Dewan Perwakilan Rakyat" },
+      { "id": "o4", "text": "Komisi Yudisial" },
+      { "id": "o5", "text": "Majelis Permusyawaratan Rakyat" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-008",
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "prompt": "Ketentuan tentang anggaran pendidikan sekurang-kurangnya 20 persen tercantum dalam …",
+    "explanation": "Pasal 31 ayat (4) menetapkan prioritas anggaran pendidikan sekurang-kurangnya 20 persen dari APBN dan APBD.",
+    "options": [
+      { "id": "o1", "text": "Pasal 31 ayat (4) UUD 1945" },
+      { "id": "o2", "text": "Pasal 28D ayat (1) UUD 1945" },
+      { "id": "o3", "text": "Pasal 30 ayat (1) UUD 1945" },
+      { "id": "o4", "text": "Pasal 33 ayat (3) UUD 1945" },
+      { "id": "o5", "text": "Pasal 34 ayat (2) UUD 1945" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-009",
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "prompt": "Rumusan UUD 1945 tentang kedaulatan menyatakan bahwa kedaulatan berada di tangan rakyat dan dilaksanakan …",
+    "explanation": "Pasal 1 ayat (2) menggunakan frasa menurut Undang-Undang Dasar. Pembagian kewenangan mengikuti ketentuan konstitusi.",
+    "options": [
+      { "id": "o1", "text": "menurut Undang-Undang Dasar" },
+      { "id": "o2", "text": "sepenuhnya oleh Majelis Permusyawaratan Rakyat" },
+      { "id": "o3", "text": "menurut keputusan Presiden" },
+      { "id": "o4", "text": "oleh partai pemenang pemilu" },
+      { "id": "o5", "text": "oleh Dewan Perwakilan Rakyat secara eksklusif" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-010",
+    "category": "TWK",
+    "topic": "UUD 1945",
+    "prompt": "Dalam pembentukan undang-undang, rancangan dibahas oleh …",
+    "explanation": "Pasal 20 ayat (2) mengatur pembahasan rancangan undang-undang oleh DPR dan Presiden untuk memperoleh persetujuan bersama.",
+    "options": [
+      { "id": "o1", "text": "DPR dan Presiden untuk mendapat persetujuan bersama" },
+      { "id": "o2", "text": "DPR dan Mahkamah Konstitusi untuk mendapat putusan bersama" },
+      { "id": "o3", "text": "Presiden dan Mahkamah Agung untuk mendapat persetujuan bersama" },
+      { "id": "o4", "text": "MPR dan Presiden untuk mendapat persetujuan bersama" },
+      { "id": "o5", "text": "DPR dan Komisi Yudisial untuk mendapat persetujuan bersama" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-011",
+    "category": "TWK",
+    "topic": "NKRI",
+    "prompt": "Dalam bentuk Negara Kesatuan Republik Indonesia, otonomi daerah memungkinkan pemerintah daerah …",
+    "explanation": "Otonomi memberi ruang pengaturan urusan daerah dalam kerangka negara kesatuan, sesuai pembagian kewenangan yang berlaku.",
+    "options": [
+      { "id": "o1", "text": "mengatur urusan pemerintahan yang menjadi kewenangannya dalam kerangka negara kesatuan" },
+      { "id": "o2", "text": "menetapkan kedaulatan terpisah dari pemerintah pusat" },
+      { "id": "o3", "text": "membuat konstitusi yang menggantikan UUD 1945" },
+      { "id": "o4", "text": "menolak seluruh kewenangan yang diatur secara nasional" },
+      { "id": "o5", "text": "mengambil alih seluruh urusan hubungan luar negeri" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-012",
+    "category": "TWK",
+    "topic": "NKRI",
+    "prompt": "Warga di perbatasan sulit mengakses layanan administrasi. Kebijakan yang paling sesuai dengan semangat menjaga keutuhan NKRI adalah …",
+    "explanation": "Akses pelayanan yang setara membantu warga di seluruh wilayah memperoleh hak dan memperkuat keterhubungan dengan negara.",
+    "options": [
+      { "id": "o1", "text": "memperluas akses layanan agar warga perbatasan menerima layanan setara" },
+      { "id": "o2", "text": "memindahkan seluruh layanan ke ibu kota provinsi" },
+      { "id": "o3", "text": "mendahulukan layanan hanya untuk warga dekat pusat pemerintahan" },
+      { "id": "o4", "text": "membiarkan layanan bergantung pada bantuan informal" },
+      { "id": "o5", "text": "meminta warga perbatasan mencari layanan di negara tetangga" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-013",
+    "category": "TWK",
+    "topic": "Bhinneka Tunggal Ika",
+    "prompt": "Komunitas beragam bahasa daerah ingin menyusun panduan bersama. Langkah yang paling menggambarkan Bhinneka Tunggal Ika adalah …",
+    "explanation": "Bhinneka Tunggal Ika menggabungkan tujuan bersama dan penghargaan terhadap perbedaan. Bahasa penghubung membantu akses bersama.",
+    "options": [
+      { "id": "o1", "text": "menyusun panduan bersama dalam Bahasa Indonesia sambil memberi ruang penjelasan dalam bahasa daerah" },
+      { "id": "o2", "text": "melarang penggunaan bahasa daerah di semua kegiatan komunitas" },
+      { "id": "o3", "text": "meminta tiap kelompok membuat aturan yang saling bertentangan" },
+      { "id": "o4", "text": "menggunakan satu bahasa daerah tanpa pertimbangan akses kelompok lain" },
+      { "id": "o5", "text": "menunda panduan sampai seluruh anggota punya bahasa ibu yang sama" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-014",
+    "category": "TWK",
+    "topic": "Bhinneka Tunggal Ika",
+    "prompt": "Sekolah menyelenggarakan pekan budaya. Keputusan yang paling mencerminkan penghargaan pada keberagaman adalah …",
+    "explanation": "Perlakuan setara dan ruang bagi ekspresi budaya yang berbeda mendukung persatuan dalam keberagaman.",
+    "options": [
+      { "id": "o1", "text": "memberi semua kelompok kesempatan tampil dengan kriteria yang terbuka" },
+      { "id": "o2", "text": "memilih hanya budaya yang paling mudah didokumentasikan" },
+      { "id": "o3", "text": "membatasi penampilan pada budaya mayoritas" },
+      { "id": "o4", "text": "mengurutkan budaya dari yang dianggap paling tinggi nilainya" },
+      { "id": "o5", "text": "menyeragamkan seluruh isi penampilan" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-015",
+    "category": "TWK",
+    "topic": "Bhinneka Tunggal Ika",
+    "prompt": "Saat pembagian kelompok kerja, panitia menerima usulan agar peserta dipisah menurut suku. Sikap yang paling mendukung persatuan adalah …",
+    "explanation": "Kolaborasi lintas latar belakang mengakui keberagaman sekaligus mengutamakan tujuan dan peran bersama.",
+    "options": [
+      { "id": "o1", "text": "membentuk kelompok berdasarkan kebutuhan tugas dan mendorong kolaborasi lintas latar belakang" },
+      { "id": "o2", "text": "mengikuti pemisahan karena dianggap mengurangi perbedaan pendapat" },
+      { "id": "o3", "text": "memberi tugas inti hanya kepada kelompok mayoritas" },
+      { "id": "o4", "text": "membiarkan peserta minoritas bekerja tanpa dukungan" },
+      { "id": "o5", "text": "mengabaikan pembagian peran agar tidak perlu berdiskusi" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-016",
+    "category": "TWK",
+    "topic": "Nasionalisme",
+    "prompt": "Seorang warga mengetahui fasilitas publik rusak setelah dipakai bersama. Perilaku yang paling mencerminkan kepedulian kebangsaan adalah …",
+    "explanation": "Menjaga fasilitas publik menunjukkan tanggung jawab terhadap kepentingan bersama.",
+    "options": [
+      { "id": "o1", "text": "melaporkan kerusakan melalui kanal resmi dan ikut menjaga fasilitas" },
+      { "id": "o2", "text": "menunggu kerusakan menjadi berita sebelum bertindak" },
+      { "id": "o3", "text": "mengklaim fasilitas sebagai milik kelompoknya" },
+      { "id": "o4", "text": "menyalahkan pengguna berdasarkan daerah asal" },
+      { "id": "o5", "text": "menghindari pelaporan karena tidak memiliki fasilitas itu" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-017",
+    "category": "TWK",
+    "topic": "Nasionalisme",
+    "prompt": "Dalam forum internasional, perwakilan Indonesia melihat data negaranya keliru disampaikan. Respons yang paling mencerminkan nasionalisme bertanggung jawab adalah …",
+    "explanation": "Kepentingan negara dapat dibela melalui koreksi yang dapat dipertanggungjawabkan dan kerja sama yang saling menghormati.",
+    "options": [
+      { "id": "o1", "text": "menyampaikan koreksi berdasarkan data terverifikasi dan menghormati forum" },
+      { "id": "o2", "text": "membalas dengan klaim yang belum diperiksa" },
+      { "id": "o3", "text": "menolak menjawab semua pertanyaan tentang Indonesia" },
+      { "id": "o4", "text": "meminta forum menghapus semua kritik" },
+      { "id": "o5", "text": "menuduh pihak lain tanpa menunjukkan data pendukung" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-018",
+    "category": "TWK",
+    "topic": "Nasionalisme",
+    "prompt": "Sebuah desa ingin melestarikan produk lokal agar dapat bersaing. Langkah yang mendukung nasionalisme dalam kegiatan ekonomi adalah …",
+    "explanation": "Dukungan pada kapasitas produk lokal dapat memperkuat kemandirian dengan tetap menjunjung mutu dan persaingan yang adil.",
+    "options": [
+      { "id": "o1", "text": "mendukung pelaku lokal memperbaiki mutu dan memperluas pemasaran secara adil" },
+      { "id": "o2", "text": "mengabaikan mutu agar seluruh produknya cepat terjual" },
+      { "id": "o3", "text": "menutup akses informasi bagi produsen dari desa lain" },
+      { "id": "o4", "text": "mewajibkan pembelian tanpa menilai kebutuhan pembeli" },
+      { "id": "o5", "text": "menghapus kriteria kualitas dalam pengadaan" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-019",
+    "category": "TWK",
+    "topic": "Integritas",
+    "prompt": "Setelah laporan ditandatangani, seorang staf menyadari ada angka yang keliru. Tindakan yang paling menjaga integritas adalah …",
+    "explanation": "Integritas mencakup kejujuran, tanggung jawab, dan koreksi yang transparan.",
+    "options": [
+      { "id": "o1", "text": "memberitahukan kekeliruan dan mengajukan koreksi melalui prosedur resmi" },
+      { "id": "o2", "text": "mengganti dokumen secara diam-diam" },
+      { "id": "o3", "text": "menunggu pihak lain menemukan kekeliruan" },
+      { "id": "o4", "text": "menyalahkan sistem tanpa memeriksa penyebab" },
+      { "id": "o5", "text": "menghapus bukti untuk menghindari keterlambatan" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-020",
+    "category": "TWK",
+    "topic": "Integritas",
+    "prompt": "Penyedia yang sedang dinilai mengirim bingkisan kepada anggota tim evaluasi. Tindakan yang paling tepat adalah …",
+    "explanation": "Menolak dan mengikuti mekanisme yang berlaku menjaga independensi serta memastikan tindakan dapat ditelusuri.",
+    "options": [
+      { "id": "o1", "text": "menolak pemberian dan menanganinya melalui mekanisme yang berlaku" },
+      { "id": "o2", "text": "menerima lalu membagikannya kepada seluruh tim" },
+      { "id": "o3", "text": "menerima dengan janji penilaian akan tetap objektif" },
+      { "id": "o4", "text": "menyimpannya sampai proses penilaian selesai" },
+      { "id": "o5", "text": "meminta penyedia menyerahkannya kepada rekan lain" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-021",
+    "category": "TWK",
+    "topic": "Integritas",
+    "prompt": "Seorang panitia mengetahui bahwa kerabatnya ikut proses seleksi yang ia tangani. Sikap paling tepat adalah …",
+    "explanation": "Pengungkapan dan penanganan konflik kepentingan menjaga proses seleksi tetap adil serta dapat diaudit.",
+    "options": [
+      { "id": "o1", "text": "mengungkap potensi konflik kepentingan dan mengikuti pengaturan pengunduran diri dari penilaian" },
+      { "id": "o2", "text": "tetap menilai tanpa mengungkap hubungan selama merasa objektif" },
+      { "id": "o3", "text": "memberi tahu kerabat tentang kriteria yang belum dipublikasikan" },
+      { "id": "o4", "text": "meminta peserta lain menilai sendiri bagaimana kerabat itu diperlakukan" },
+      { "id": "o5", "text": "mengubah kriteria agar hubungan tersebut tidak dipersoalkan" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-022",
+    "category": "TWK",
+    "topic": "Integritas",
+    "prompt": "Atasan meminta petugas menandai semua target tercapai meskipun bukti baru mencakup sebagian. Respons paling tepat adalah …",
+    "explanation": "Pelaporan yang jujur mencerminkan integritas. Pekerjaan yang tertunda perlu dijelaskan agar dapat ditindaklanjuti.",
+    "options": [
+      { "id": "o1", "text": "melaporkan capaian yang didukung bukti dan menjelaskan pekerjaan yang masih tertunda" },
+      { "id": "o2", "text": "menyesuaikan angka demi menunjukkan kekompakan tim" },
+      { "id": "o3", "text": "mengisi target penuh dengan menyimpan catatan koreksi pribadi" },
+      { "id": "o4", "text": "mengosongkan seluruh laporan tanpa penjelasan" },
+      { "id": "o5", "text": "meminta rekan menandatangani laporan supaya tanggung jawab terbagi" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-023",
+    "category": "TWK",
+    "topic": "Bela negara",
+    "prompt": "Ketika beredar kabar provokatif tentang warga di wilayah lain, tindakan yang sesuai dengan bela negara di ruang digital adalah …",
+    "explanation": "Verifikasi dan pencegahan penyebaran kabar palsu membantu menjaga ketertiban serta persatuan.",
+    "options": [
+      { "id": "o1", "text": "memeriksa sumber resmi dan tidak menyebarkan kabar yang belum terverifikasi" },
+      { "id": "o2", "text": "meneruskan kabar ke banyak grup agar lebih cepat diketahui" },
+      { "id": "o3", "text": "membalas kabar dengan dugaan yang sama tajam" },
+      { "id": "o4", "text": "mengunggah data pribadi orang yang disebut dalam kabar" },
+      { "id": "o5", "text": "memaksa seluruh kontak menyetujui satu pendapat" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-024",
+    "category": "TWK",
+    "topic": "Bela negara",
+    "prompt": "Bencana memutus akses ke beberapa permukiman. Seorang warga nonpetugas paling tepat berperan dengan …",
+    "explanation": "Partisipasi sesuai kemampuan dan koordinasi dengan petugas mendukung keselamatan bersama.",
+    "options": [
+      { "id": "o1", "text": "berkoordinasi dengan posko dan membantu sesuai kemampuan serta kebutuhan" },
+      { "id": "o2", "text": "masuk tanpa koordinasi ke area yang dinyatakan berbahaya" },
+      { "id": "o3", "text": "menyebarkan identitas korban agar cepat mendapat perhatian" },
+      { "id": "o4", "text": "mengambil alih komando karena lebih dahulu berada di lokasi" },
+      { "id": "o5", "text": "membagi bantuan hanya kepada warga yang dikenalnya" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-025",
+    "category": "TWK",
+    "topic": "Bela negara",
+    "prompt": "Dalam layanan darurat, petugas menerima dua laporan yang belum lengkap. Sikap yang menjaga kepentingan umum adalah …",
+    "explanation": "Tanggung jawab terhadap keselamatan bersama menuntut verifikasi dan penentuan prioritas berdasarkan kebutuhan nyata.",
+    "options": [
+      { "id": "o1", "text": "memverifikasi informasi dan memprioritaskan berdasarkan tingkat kedaruratan" },
+      { "id": "o2", "text": "mendahulukan laporan dari kenalan" },
+      { "id": "o3", "text": "mengumumkan semua identitas pelapor sebelum memeriksa fakta" },
+      { "id": "o4", "text": "menunda semua laporan sampai jam kerja berikutnya" },
+      { "id": "o5", "text": "memprioritaskan laporan yang paling banyak dibagikan" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-026",
+    "category": "TWK",
+    "topic": "Bahasa Indonesia",
+    "prompt": "Kalimat yang paling efektif untuk pengumuman resmi adalah …",
+    "explanation": "Subjek dan predikat jelas, serta tidak ada pengulangan atau kata penghubung yang berlebihan.",
+    "options": [
+      { "id": "o1", "text": "Peserta wajib menunjukkan kartu ujian sebelum memasuki ruangan." },
+      { "id": "o2", "text": "Para peserta-peserta wajib menunjukkan kartu ujian sebelum masuk." },
+      { "id": "o3", "text": "Bagi peserta wajib untuk menunjukkan kartu ujian." },
+      { "id": "o4", "text": "Kepada peserta dimohon agar untuk menunjukkan kartu ujian." },
+      { "id": "o5", "text": "Peserta wajib menunjukkan kartu ujian adalah sebelum memasuki ruangan." }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-027",
+    "category": "TWK",
+    "topic": "Bahasa Indonesia",
+    "prompt": "Manakah penulisan kata depan dan imbuhan yang tepat?",
+    "explanation": "Imbuhan di- pada disimpan dirangkai dengan kata dasarnya. Kata depan di yang menyatakan tempat ditulis terpisah.",
+    "options": [
+      { "id": "o1", "text": "Formulir itu disimpan di ruang arsip." },
+      { "id": "o2", "text": "Formulir itu di simpan di ruang arsip." },
+      { "id": "o3", "text": "Formulir itu disimpan diruang arsip." },
+      { "id": "o4", "text": "Formulir itu di simpan diruang arsip." },
+      { "id": "o5", "text": "Formulir itu di simpan diruang Arsip." }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-028",
+    "category": "TWK",
+    "topic": "Bahasa Indonesia",
+    "prompt": "Kalimat yang paling jelas untuk menyampaikan ketentuan pengumpulan berkas adalah …",
+    "explanation": "Kalimat tersebut menyebut jenis dokumen dan batas waktu yang spesifik, sehingga pembaca dapat langsung bertindak.",
+    "options": [
+      { "id": "o1", "text": "Serahkan formulir dan salinan ijazah paling lambat Jumat pukul 15.00." },
+      { "id": "o2", "text": "Serahkan formulir dan salinan ijazah sampai hari Jumat nanti." },
+      { "id": "o3", "text": "Berkas dapat dikumpulkan setelah formulir dan dokumen lain selesai." },
+      { "id": "o4", "text": "Formulir serta berkas diserahkan pada waktu yang telah disebutkan." },
+      { "id": "o5", "text": "Mohon segera menyerahkan dokumen dengan kelengkapan yang sesuai." }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-029",
+    "category": "TWK",
+    "topic": "Bahasa Indonesia",
+    "prompt": "Baca pernyataan ini. Loket dibuka hingga pukul 16.00, tetapi nomor antrean terakhir diterbitkan pukul 15.30. Kesimpulan yang paling tepat adalah …",
+    "explanation": "Penerbitan nomor antrean dan jam buka loket memiliki dua batas berbeda. Pukul 15.45 melewati batas pertama.",
+    "options": [
+      { "id": "o1", "text": "pemohon yang datang pukul 15.45 sudah melewati batas penerbitan nomor antrean" },
+      { "id": "o2", "text": "loket berhenti melayani semua pemohon tepat pukul 15.30" },
+      { "id": "o3", "text": "nomor antrean baru tetap tersedia selama loket masih buka" },
+      { "id": "o4", "text": "seluruh pemohon harus selesai dilayani sebelum pukul 15.30" },
+      { "id": "o5", "text": "setiap pemohon pasti dapat dilayani meski datang setelah pukul 16.00" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "twk-030",
+    "category": "TWK",
+    "topic": "Bahasa Indonesia",
+    "prompt": "Manakah kalimat dengan bentuk baku yang tepat?",
+    "explanation": "Bentuk yang baku adalah mempersilakan, peserta, dan hadir.",
+    "options": [
+      { "id": "o1", "text": "Petugas mempersilakan peserta mengisi daftar hadir." },
+      { "id": "o2", "text": "Petugas mempersilahkan peserta mengisi daftar hadir." },
+      { "id": "o3", "text": "Petugas mempersilakan peserta mengisi daftar hadier." },
+      { "id": "o4", "text": "Petugas mempersilahkan peserta untuk mengisi daftar hadier." },
+      { "id": "o5", "text": "Petugas mempersilakan perserta mengisi daftar hadir." }
+    ],
+    "correctOptionId": "o1"
+  }
+]

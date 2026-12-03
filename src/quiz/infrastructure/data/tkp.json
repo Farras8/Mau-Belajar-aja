@@ -1,0 +1,632 @@
+[
+  {
+    "id": "tkp-001",
+    "category": "TKP",
+    "topic": "Pelayanan publik",
+    "prompt": "Seorang warga datang menjelang loket tutup dengan satu berkas yang kurang. Apa tindakanmu?",
+    "explanation": "Warga mendapat jalan keluar yang jelas dengan prosedur tetap terjaga.",
+    "options": [
+      { "id": "o1", "text": "Jelaskan berkas yang kurang, cara melengkapinya, dan kanal resmi untuk melanjutkan proses", "score": 5, "explanation": "Warga mendapat jalan keluar yang jelas dengan prosedur tetap terjaga." },
+      { "id": "o2", "text": "Tunjukkan daftar syarat dan jadwal loket berikutnya", "score": 4, "explanation": "Informasi pokok diberikan, namun bantuan belum disesuaikan dengan kendala warga." },
+      { "id": "o3", "text": "Minta warga membaca pengumuman sebelum kembali", "score": 3, "explanation": "Warga mendapat petunjuk umum dengan dukungan terbatas." },
+      { "id": "o4", "text": "Minta warga menghubungi petugas lain tanpa penjelasan", "score": 2, "explanation": "Perpindahan kontak membuat warga harus mengulang proses mencari informasi." },
+      { "id": "o5", "text": "Terima berkas sebagai lengkap agar antrean cepat selesai", "score": 1, "explanation": "Pemeriksaan persyaratan diabaikan dan pemohon lain dapat dirugikan." }
+    ]
+  },
+  {
+    "id": "tkp-002",
+    "category": "TKP",
+    "topic": "Pelayanan publik",
+    "prompt": "Sistem antrean mati dan beberapa pemohon mulai kecewa. Apa langkah pertama yang paling tepat?",
+    "explanation": "Transparansi dan prosedur cadangan menjaga keadilan serta layanan tetap berjalan.",
+    "options": [
+      { "id": "o1", "text": "Jelaskan gangguan, mulai prosedur antrean cadangan, dan catat urutan pemohon", "score": 5, "explanation": "Transparansi dan prosedur cadangan menjaga keadilan serta layanan tetap berjalan." },
+      { "id": "o2", "text": "Beritahukan gangguan dan minta bantuan teknis dengan perkiraan waktu pembaruan", "score": 4, "explanation": "Komunikasi baik, namun opsi layanan cadangan belum digunakan." },
+      { "id": "o3", "text": "Minta pemohon menunggu sambil mencari informasi dari rekan", "score": 3, "explanation": "Ada upaya mencari solusi, tetapi warga belum mendapat penjelasan yang cukup." },
+      { "id": "o4", "text": "Arahkan semua pemohon untuk kembali lain hari", "score": 2, "explanation": "Pengarahan terlalu cepat sebelum pilihan yang tersedia diperiksa." },
+      { "id": "o5", "text": "Layani siapa saja yang mendekati meja terlebih dahulu", "score": 1, "explanation": "Urutan kedatangan diabaikan dan sengketa antrean berpotensi muncul." }
+    ]
+  },
+  {
+    "id": "tkp-003",
+    "category": "TKP",
+    "topic": "Pelayanan publik",
+    "prompt": "Pemohon yang tuli datang untuk menanyakan alur pengurusan dokumen. Bagaimana kamu merespons?",
+    "explanation": "Pilihan warga dihargai dan akses informasi dapat disesuaikan.",
+    "options": [
+      { "id": "o1", "text": "Tanyakan cara komunikasi yang ia pilih, lalu jelaskan alur melalui cara tersebut", "score": 5, "explanation": "Pilihan warga dihargai dan akses informasi dapat disesuaikan." },
+      { "id": "o2", "text": "Tawarkan penjelasan tertulis yang lengkap", "score": 4, "explanation": "Bantuan mudah diakses, meski preferensi komunikasi warga belum diperiksa." },
+      { "id": "o3", "text": "Berikan tautan panduan umum", "score": 3, "explanation": "Ada sumber informasi, tetapi panduan tersebut belum tentu menjawab kebutuhan khususnya." },
+      { "id": "o4", "text": "Minta pemohon datang kembali dengan pendamping", "score": 2, "explanation": "Akses layanan bergantung pada orang lain tanpa memeriksa pilihan yang lebih langsung." },
+      { "id": "o5", "text": "Lewati penjelasan dan beri formulir saja", "score": 1, "explanation": "Pemohon kehilangan informasi yang diperlukan untuk menggunakan layanan." }
+    ]
+  },
+  {
+    "id": "tkp-004",
+    "category": "TKP",
+    "topic": "Pelayanan publik",
+    "prompt": "Keluhan seorang warga tentang waktu layanan berulang dua kali. Apa yang kamu lakukan?",
+    "explanation": "Masalah ditangani sampai tindak lanjut dapat dipantau.",
+    "options": [
+      { "id": "o1", "text": "Verifikasi riwayat kasus, jelaskan status, dan catat tindak lanjut dengan tenggat yang jelas", "score": 5, "explanation": "Masalah ditangani sampai tindak lanjut dapat dipantau." },
+      { "id": "o2", "text": "Periksa riwayat dan beri informasi terbaru kepada warga", "score": 4, "explanation": "Warga mendapat jawaban, tetapi tindak lanjut belum tercatat." },
+      { "id": "o3", "text": "Terima keluhan dan teruskan kepada bagian terkait", "score": 3, "explanation": "Ada eskalasi, tetapi belum ada verifikasi dan kepastian informasi bagi warga." },
+      { "id": "o4", "text": "Kirim jawaban umum tentang standar waktu layanan", "score": 2, "explanation": "Jawaban tidak menanggapi kondisi dan riwayat kasus yang spesifik." },
+      { "id": "o5", "text": "Tutup keluhan karena sebelumnya sudah pernah diajukan", "score": 1, "explanation": "Masalah berulang diabaikan." }
+    ]
+  },
+  {
+    "id": "tkp-005",
+    "category": "TKP",
+    "topic": "Pelayanan publik",
+    "prompt": "Kerabatmu meminta dipanggil lebih dahulu di antrean umum. Apa yang kamu lakukan?",
+    "explanation": "Layanan tetap adil sekaligus mengakomodasi prioritas yang sah.",
+    "options": [
+      { "id": "o1", "text": "Jelaskan aturan antrean, perlakukan ia seperti pemohon lain, dan arahkan ke jalur prioritas resmi bila memang memenuhi syarat", "score": 5, "explanation": "Layanan tetap adil sekaligus mengakomodasi prioritas yang sah." },
+      { "id": "o2", "text": "Persilakan kerabat mengambil nomor antrean umum dan jelaskan aturan", "score": 4, "explanation": "Adil dan transparan, meski tidak memeriksa apakah jalur prioritas resmi relevan." },
+      { "id": "o3", "text": "Minta rekan melayani kerabat sesuai urutan", "score": 3, "explanation": "Menghindari perlakuan istimewa, tetapi alasan dan aturan kurang dijelaskan langsung." },
+      { "id": "o4", "text": "Minta kerabat menunggu hingga loket lebih sepi tanpa nomor", "score": 2, "explanation": "Urutan dan penanganan menjadi kurang transparan." },
+      { "id": "o5", "text": "Sisipkan kerabat di antara dua nomor antrean", "score": 1, "explanation": "Hubungan pribadi memengaruhi prioritas layanan." }
+    ]
+  },
+  {
+    "id": "tkp-006",
+    "category": "TKP",
+    "topic": "Pelayanan publik",
+    "prompt": "Pemohon marah karena informasi dua loket berbeda. Respons terbaik adalah …",
+    "explanation": "Respons meredakan masalah sekaligus mengatasi sumber ketidakkonsistenan.",
+    "options": [
+      { "id": "o1", "text": "Dengarkan, periksa aturan yang berlaku, koordinasikan koreksi informasi, dan jelaskan langkah berikutnya", "score": 5, "explanation": "Respons meredakan masalah sekaligus mengatasi sumber ketidakkonsistenan." },
+      { "id": "o2", "text": "Dengarkan dan jelaskan informasi yang telah kamu konfirmasi", "score": 4, "explanation": "Pemohon mendapat kejelasan, tetapi perbedaan antarpetugas belum diperbaiki." },
+      { "id": "o3", "text": "Arahkan ke supervisor sambil menyampaikan pokok keluhan", "score": 3, "explanation": "Eskalasi bisa membantu, meski penyelesaian awal masih terbatas." },
+      { "id": "o4", "text": "Ulangi informasi loketmu tanpa menelusuri perbedaannya", "score": 2, "explanation": "Masalah komunikasi belum ditangani." },
+      { "id": "o5", "text": "Minta warga berhenti bertanya dan kembali ke loket pertama", "score": 1, "explanation": "Keluhan diabaikan dan warga harus mengulang proses." }
+    ]
+  },
+  {
+    "id": "tkp-007",
+    "category": "TKP",
+    "topic": "Pelayanan publik",
+    "prompt": "Evaluasi menunjukkan formulir daring sering salah di bagian alamat. Apa usulanmu?",
+    "explanation": "Perbaikan didasarkan pada sumber kesalahan dan dampaknya dapat dievaluasi.",
+    "options": [
+      { "id": "o1", "text": "Tinjau contoh kesalahan, uji petunjuk baru dengan pengguna, lalu ukur perubahannya", "score": 5, "explanation": "Perbaikan didasarkan pada sumber kesalahan dan dampaknya dapat dievaluasi." },
+      { "id": "o2", "text": "Tambahkan contoh pengisian berdasarkan kesalahan yang paling sering", "score": 4, "explanation": "Solusi langsung relevan, meski efektivitasnya belum diuji." },
+      { "id": "o3", "text": "Buat pengumuman umum agar pemohon lebih teliti", "score": 3, "explanation": "Ada komunikasi, tetapi penyebab utama belum diatasi." },
+      { "id": "o4", "text": "Tambahkan persyaratan pembuktian alamat bagi semua pemohon", "score": 2, "explanation": "Beban meningkat tanpa bukti bahwa syarat tambahan menyelesaikan kebingungan." },
+      { "id": "o5", "text": "Kembalikan semua permohonan salah tanpa petunjuk", "score": 1, "explanation": "Warga menghadapi hambatan berulang dan kualitas formulir tidak membaik." }
+    ]
+  },
+  {
+    "id": "tkp-008",
+    "category": "TKP",
+    "topic": "Pelayanan publik",
+    "prompt": "Pengguna di wilayah terpencil kesulitan mengunggah berkas karena koneksi lemah. Apa yang paling tepat?",
+    "explanation": "Masalah pengguna saat ini ditangani sambil membuka perbaikan jangka panjang.",
+    "options": [
+      { "id": "o1", "text": "Tawarkan jalur resmi alternatif dan laporkan pola kendala agar akses layanan diperbaiki", "score": 5, "explanation": "Masalah pengguna saat ini ditangani sambil membuka perbaikan jangka panjang." },
+      { "id": "o2", "text": "Jelaskan cara mengecilkan berkas dan cek apakah unggahan berhasil", "score": 4, "explanation": "Bantuan praktis dapat membantu, tetapi akses alternatif belum tersedia." },
+      { "id": "o3", "text": "Bagikan petunjuk teknis pengunggahan yang ada", "score": 3, "explanation": "Ada arahan, meski kendala koneksi belum dijawab." },
+      { "id": "o4", "text": "Sarankan mencoba terus pada jam yang berbeda", "score": 2, "explanation": "Memindahkan beban ke pengguna tanpa kepastian." },
+      { "id": "o5", "text": "Minta berkas pribadi dikirim ke akun pribadi petugas", "score": 1, "explanation": "Saluran pribadi menimbulkan risiko kerahasiaan dan pencatatan." }
+    ]
+  },
+  {
+    "id": "tkp-009",
+    "category": "TKP",
+    "topic": "Jejaring kerja",
+    "prompt": "Tim lain terlambat menyerahkan data yang perlu digabungkan hari ini. Apa pendekatanmu?",
+    "explanation": "Koordinasi menghasilkan langkah konkret, tanggung jawab, dan waktu yang jelas.",
+    "options": [
+      { "id": "o1", "text": "Hubungi penanggung jawab, cari penyebab, dan sepakati pengiriman bertahap serta tenggat yang realistis", "score": 5, "explanation": "Koordinasi menghasilkan langkah konkret, tanggung jawab, dan waktu yang jelas." },
+      { "id": "o2", "text": "Minta perkiraan waktu pengiriman agar jadwal internal dapat disesuaikan", "score": 4, "explanation": "Ada koordinasi, namun belum ada upaya membantu mengurangi hambatan." },
+      { "id": "o3", "text": "Kirim pengingat kepada tim lain tentang tenggat", "score": 3, "explanation": "Pengingat berguna, tetapi tidak menggali penyebab keterlambatan." },
+      { "id": "o4", "text": "Teruskan keluhan ke atasan tanpa menghubungi tim tersebut", "score": 2, "explanation": "Eskalasi mungkin diperlukan kemudian, tetapi kolaborasi awal dilewati." },
+      { "id": "o5", "text": "Isi bagian data yang belum diterima dengan perkiraan", "score": 1, "explanation": "Mengorbankan akurasi dan merusak kepercayaan lintas tim." }
+    ]
+  },
+  {
+    "id": "tkp-010",
+    "category": "TKP",
+    "topic": "Jejaring kerja",
+    "prompt": "Dua unit memakai definisi berbeda untuk angka yang sama. Bagaimana kamu menyiapkan laporan bersama?",
+    "explanation": "Angka menjadi dapat dibandingkan dan keputusan dapat ditelusuri.",
+    "options": [
+      { "id": "o1", "text": "Bandingkan definisi dengan kedua unit, sepakati dasar penghitungan, dan dokumentasikan keputusan", "score": 5, "explanation": "Angka menjadi dapat dibandingkan dan keputusan dapat ditelusuri." },
+      { "id": "o2", "text": "Minta kedua unit menjelaskan definisinya dan teruskan kepada penyusun laporan", "score": 4, "explanation": "Perbedaan teridentifikasi, tetapi kesepakatan belum dibuat." },
+      { "id": "o3", "text": "Pilih definisi yang paling sering dipakai dan beri catatan singkat", "score": 3, "explanation": "Pembaca diberi konteks, meski keputusan belum melibatkan kedua unit." },
+      { "id": "o4", "text": "Gabungkan angka kedua unit tanpa penyelarasan", "score": 2, "explanation": "Angka dapat bermakna berbeda walaupun judulnya sama." },
+      { "id": "o5", "text": "Gunakan angka yang terlihat terbaik bagi unitmu", "score": 1, "explanation": "Pelaporan diarahkan oleh kepentingan unit, bukan ketepatan data." }
+    ]
+  },
+  {
+    "id": "tkp-011",
+    "category": "TKP",
+    "topic": "Jejaring kerja",
+    "prompt": "Mitra luar mengundang timmu membangun program yang juga sedang dikerjakan unit lain. Apa yang kamu lakukan?",
+    "explanation": "Koordinasi mencegah pekerjaan ganda dan memperjelas kontribusi semua pihak.",
+    "options": [
+      { "id": "o1", "text": "Hubungi unit terkait, petakan peran, dan ajak mitra menyepakati pembagian kerja", "score": 5, "explanation": "Koordinasi mencegah pekerjaan ganda dan memperjelas kontribusi semua pihak." },
+      { "id": "o2", "text": "Teruskan undangan kepada unit terkait dan tawarkan pertemuan bersama", "score": 4, "explanation": "Kolaborasi dibuka, meski peran belum dipetakan." },
+      { "id": "o3", "text": "Hadiri pertemuan awal untuk mendengar kebutuhan mitra lalu laporkan", "score": 3, "explanation": "Ada pengumpulan informasi, tetapi kesempatan koordinasi dini belum dipakai." },
+      { "id": "o4", "text": "Arahkan mitra ke unit lain tanpa memberi konteks", "score": 2, "explanation": "Kontak didapat, tetapi informasi program dan potensi kerja sama hilang." },
+      { "id": "o5", "text": "Setujui semua tugas atas nama organisasi sebelum berkonsultasi", "score": 1, "explanation": "Komitmen melampaui koordinasi dan dapat menimbulkan tumpang tindih." }
+    ]
+  },
+  {
+    "id": "tkp-012",
+    "category": "TKP",
+    "topic": "Jejaring kerja",
+    "prompt": "Rekan baru belum memahami alur permintaan data dan mengirim permintaan berulang. Apa tindakanmu?",
+    "explanation": "Bantuan menyelesaikan kebutuhan saat ini sekaligus membangun kemandirian.",
+    "options": [
+      { "id": "o1", "text": "Peragakan alurnya, tunjukkan narahubung, dan bagikan panduan singkat yang bisa dipakai kembali", "score": 5, "explanation": "Bantuan menyelesaikan kebutuhan saat ini sekaligus membangun kemandirian." },
+      { "id": "o2", "text": "Jelaskan alur dan kirim tautan panduan", "score": 4, "explanation": "Arahan jelas, meski pengguna belum dibantu mencoba prosesnya." },
+      { "id": "o3", "text": "Terbitkan data yang ia minta sambil menyebut lokasi formulir", "score": 3, "explanation": "Permintaan selesai, tetapi konteks koordinasi kurang dijelaskan." },
+      { "id": "o4", "text": "Minta ia bertanya pada rekan lainnya", "score": 2, "explanation": "Terjadi pengalihan tanpa memastikan ia mendapat bantuan." },
+      { "id": "o5", "text": "Abaikan pesan karena permintaan sebelumnya sudah dijawab", "score": 1, "explanation": "Kolaborasi menurun dan masalah berulang tetap ada." }
+    ]
+  },
+  {
+    "id": "tkp-013",
+    "category": "TKP",
+    "topic": "Jejaring kerja",
+    "prompt": "Kesepakatan rapat lintas unit sering dipahami berbeda setelah rapat. Apa perbaikan terbaik?",
+    "explanation": "Kesepakatan dikonfirmasi bersama dan mudah ditindaklanjuti.",
+    "options": [
+      { "id": "o1", "text": "Simpulkan keputusan sebelum rapat berakhir dan kirim catatan dengan penanggung jawab serta tenggat", "score": 5, "explanation": "Kesepakatan dikonfirmasi bersama dan mudah ditindaklanjuti." },
+      { "id": "o2", "text": "Kirim notulensi yang memuat rangkuman keputusan", "score": 4, "explanation": "Ada rujukan tertulis, meski penanggung jawab atau tenggat mungkin belum jelas." },
+      { "id": "o3", "text": "Buat catatan pribadi agar unitmu konsisten", "score": 3, "explanation": "Membantu internal, tetapi tim lain tidak memiliki rujukan yang sama." },
+      { "id": "o4", "text": "Tambah frekuensi rapat tanpa memperbaiki pencatatan", "score": 2, "explanation": "Waktu bertambah tanpa menyelesaikan sumber salah paham." },
+      { "id": "o5", "text": "Mengandalkan ingatan ketua rapat saja", "score": 1, "explanation": "Kesepakatan sulit ditelusuri dan dapat ditafsirkan berbeda." }
+    ]
+  },
+  {
+    "id": "tkp-014",
+    "category": "TKP",
+    "topic": "Jejaring kerja",
+    "prompt": "Dua tim berselisih tentang tanggung jawab menangani keluhan. Warga menunggu jawaban. Apa langkahmu?",
+    "explanation": "Kebutuhan mendesak ditangani sambil memperbaiki koordinasi berikutnya.",
+    "options": [
+      { "id": "o1", "text": "Sepakati penanganan sementara untuk warga, lalu klarifikasi tanggung jawab dengan kedua tim", "score": 5, "explanation": "Kebutuhan mendesak ditangani sambil memperbaiki koordinasi berikutnya." },
+      { "id": "o2", "text": "Minta pertemuan singkat untuk menentukan penanggung jawab kasus saat ini", "score": 4, "explanation": "Ada koordinasi, meski pemberitahuan atau bantuan sementara belum disiapkan." },
+      { "id": "o3", "text": "Hubungi salah satu tim dan minta mereka meneruskan jika salah alamat", "score": 3, "explanation": "Ada pergerakan, tetapi risiko keluhan berpindah lagi masih tinggi." },
+      { "id": "o4", "text": "Tunggu keputusan tertulis sebelum memberi pembaruan kepada warga", "score": 2, "explanation": "Akuntabilitas diprioritaskan dengan mengorbankan komunikasi layanan." },
+      { "id": "o5", "text": "Menyalahkan tim lain kepada warga", "score": 1, "explanation": "Kepercayaan melemah dan belum ada penyelesaian konkret." }
+    ]
+  },
+  {
+    "id": "tkp-015",
+    "category": "TKP",
+    "topic": "Jejaring kerja",
+    "prompt": "Tugas mendesak membutuhkan keahlian yang hanya dimiliki unit lain. Apa yang kamu lakukan?",
+    "explanation": "Permintaan jelas dan menghargai beban serta tanggung jawab unit lain.",
+    "options": [
+      { "id": "o1", "text": "Sampaikan kebutuhan, batas waktu, dan hasil yang diminta melalui jalur kerja yang tepat, lalu sepakati kontribusi realistis", "score": 5, "explanation": "Permintaan jelas dan menghargai beban serta tanggung jawab unit lain." },
+      { "id": "o2", "text": "Tanya ketersediaan tenaga ahli sebelum menyampaikan rincian tugas", "score": 4, "explanation": "Pendekatan sopan, tetapi kurang informasi untuk menilai kapasitas." },
+      { "id": "o3", "text": "Kirim pesan umum ke grup agar siapa pun dapat menawarkan bantuan", "score": 3, "explanation": "Dapat menjaring bantuan, namun penanggung jawab belum jelas." },
+      { "id": "o4", "text": "Kirim tugas ke unit lain tanpa kesepakatan tenggat", "score": 2, "explanation": "Memindahkan pekerjaan tanpa koordinasi yang cukup." },
+      { "id": "o5", "text": "Mengaku tugas tetap dapat selesai sendiri lalu mengabaikan kebutuhan keahlian", "score": 1, "explanation": "Risiko mutu dan tenggat tidak ditangani." }
+    ]
+  },
+  {
+    "id": "tkp-016",
+    "category": "TKP",
+    "topic": "Sosial budaya",
+    "prompt": "Dalam rapat, ungkapan lokal dari pembicara membuat sebagian peserta kesulitan mengikuti. Apa yang kamu lakukan?",
+    "explanation": "Memperluas akses sambil menghormati cara pembicara menyampaikan gagasan.",
+    "options": [
+      { "id": "o1", "text": "Minta izin merangkum dengan bahasa yang dipahami bersama dan pastikan arti aslinya tetap tepat", "score": 5, "explanation": "Memperluas akses sambil menghormati cara pembicara menyampaikan gagasan." },
+      { "id": "o2", "text": "Tanyakan makna ungkapan agar pembicara bisa menjelaskannya", "score": 4, "explanation": "Mendorong pemahaman, meski belum memastikan semua peserta menangkap makna." },
+      { "id": "o3", "text": "Catat istilah itu untuk ditanyakan setelah rapat", "score": 3, "explanation": "Ada upaya belajar, tetapi kesulitan peserta saat rapat belum tertangani." },
+      { "id": "o4", "text": "Lewati bagian pembicaraan agar diskusi cepat selesai", "score": 2, "explanation": "Sebagian kontribusi hilang karena kendala komunikasi." },
+      { "id": "o5", "text": "Mengejek cara bicara untuk meminta peserta menggantinya", "score": 1, "explanation": "Merendahkan pembicara dan menghambat partisipasi." }
+    ]
+  },
+  {
+    "id": "tkp-017",
+    "category": "TKP",
+    "topic": "Sosial budaya",
+    "prompt": "Agenda kegiatan terjadwal bertepatan dengan perayaan penting bagi sejumlah peserta. Apa yang kamu usulkan?",
+    "explanation": "Keputusan mempertimbangkan partisipasi, keberagaman, dan kebutuhan kegiatan.",
+    "options": [
+      { "id": "o1", "text": "Tanyakan kebutuhan peserta dan sepakati jadwal alternatif dengan tujuan kegiatan terpenuhi", "score": 5, "explanation": "Keputusan mempertimbangkan partisipasi, keberagaman, dan kebutuhan kegiatan." },
+      { "id": "o2", "text": "Tawarkan cara mengikuti kegiatan secara asinkron kepada peserta yang berhalangan", "score": 4, "explanation": "Ada akomodasi, meski penyesuaian jadwal bersama belum diperiksa." },
+      { "id": "o3", "text": "Pertahankan jadwal dan bagikan rekaman jika tersedia", "score": 3, "explanation": "Sebagian akses dapat dipulihkan, tetapi partisipasi langsung terbatas." },
+      { "id": "o4", "text": "Minta peserta yang berhalangan mengirim catatan ketidakhadiran", "score": 2, "explanation": "Administrasi terjaga, tetapi kebutuhan akses tidak ditangani." },
+      { "id": "o5", "text": "Anggap kelompok tersebut tidak berkomitmen karena memilih perayaan", "score": 1, "explanation": "Penilaian mengabaikan keberagaman dan merugikan peserta." }
+    ]
+  },
+  {
+    "id": "tkp-018",
+    "category": "TKP",
+    "topic": "Sosial budaya",
+    "prompt": "Seorang kolega dijadikan bahan candaan karena logatnya. Apa respons terbaik?",
+    "explanation": "Perilaku dihentikan dan keselamatan serta kenyamanan kolega diperhatikan.",
+    "options": [
+      { "id": "o1", "text": "Hentikan candaan dengan tenang, tegaskan perilaku yang diharapkan, dan tawarkan dukungan kepada kolega", "score": 5, "explanation": "Perilaku dihentikan dan keselamatan serta kenyamanan kolega diperhatikan." },
+      { "id": "o2", "text": "Sampaikan kepada pelaku secara pribadi bahwa candaan tidak tepat", "score": 4, "explanation": "Ada koreksi perilaku, meski dampak langsung pada kolega belum diperiksa." },
+      { "id": "o3", "text": "Alihkan tema percakapan untuk menghentikan candaan saat itu", "score": 3, "explanation": "Mencegah kelanjutan sesaat, tetapi norma belum jelas." },
+      { "id": "o4", "text": "Tunggu kolega menyampaikan sendiri bahwa ia tidak nyaman", "score": 2, "explanation": "Beban menanggapi diletakkan pada orang yang terdampak." },
+      { "id": "o5", "text": "Ikut tertawa agar suasana tidak canggung", "score": 1, "explanation": "Respons dapat memperkuat perilaku yang merendahkan." }
+    ]
+  },
+  {
+    "id": "tkp-019",
+    "category": "TKP",
+    "topic": "Sosial budaya",
+    "prompt": "Tim akan menyampaikan program ke komunitas dengan kebiasaan komunikasi berbeda. Apa persiapan terbaik?",
+    "explanation": "Pendekatan menghormati konteks lokal dan mengecek pemahaman sebelum pelaksanaan.",
+    "options": [
+      { "id": "o1", "text": "Diskusikan cara komunikasi dengan perwakilan komunitas lalu uji penjelasan secara singkat", "score": 5, "explanation": "Pendekatan menghormati konteks lokal dan mengecek pemahaman sebelum pelaksanaan." },
+      { "id": "o2", "text": "Gunakan bahasa sederhana dan minta masukan setelah kegiatan", "score": 4, "explanation": "Meningkatkan akses, tetapi kesempatan menyesuaikan sejak awal terlewat." },
+      { "id": "o3", "text": "Terjemahkan materi yang biasa dipakai tanpa konsultasi", "score": 3, "explanation": "Bahasa bisa lebih dekat, namun kebutuhan konteks belum tentu terpenuhi." },
+      { "id": "o4", "text": "Gunakan materi kantor persis seperti biasanya demi konsistensi", "score": 2, "explanation": "Konsistensi dijaga, tetapi penghalang komunikasi tidak diperiksa." },
+      { "id": "o5", "text": "Putuskan warga tidak perlu dilibatkan karena prosesnya dianggap rumit", "score": 1, "explanation": "Menghilangkan partisipasi dan menurunkan relevansi program." }
+    ]
+  },
+  {
+    "id": "tkp-020",
+    "category": "TKP",
+    "topic": "Sosial budaya",
+    "prompt": "Satu anggota jarang berbicara dalam diskusi terbuka, tetapi memberi masukan rinci secara tertulis. Apa tindakanmu?",
+    "explanation": "Partisipasi diperluas tanpa memaksakan gaya komunikasi tertentu.",
+    "options": [
+      { "id": "o1", "text": "Sediakan jalur masukan tertulis dan beri kesempatan menyampaikan gagasannya dengan cara yang nyaman", "score": 5, "explanation": "Partisipasi diperluas tanpa memaksakan gaya komunikasi tertentu." },
+      { "id": "o2", "text": "Ajak anggota berbicara lebih awal dan beri waktu untuk menyiapkan jawaban", "score": 4, "explanation": "Kesempatan bertambah, meskipun pilihan cara menyampaikan belum tersedia." },
+      { "id": "o3", "text": "Bacakan masukan tertulisnya dengan izin tanpa mengubah format diskusi", "score": 3, "explanation": "Gagasan masuk, tetapi akses serupa belum tersedia untuk anggota lain." },
+      { "id": "o4", "text": "Abaikan masukan tertulis karena rapat menekankan diskusi lisan", "score": 2, "explanation": "Masukan relevan tersisih akibat format penyampaian." },
+      { "id": "o5", "text": "Anggap anggota tidak memiliki gagasan karena jarang berbicara", "score": 1, "explanation": "Penilaian didasarkan pada gaya komunikasi, bukan isi kontribusi." }
+    ]
+  },
+  {
+    "id": "tkp-021",
+    "category": "TKP",
+    "topic": "Sosial budaya",
+    "prompt": "Warga menyebut tradisi lokal yang belum kamu pahami dalam kegiatan penyuluhan. Bagaimana menanggapinya?",
+    "explanation": "Respons memadukan rasa hormat, pemahaman, dan kebutuhan layanan.",
+    "options": [
+      { "id": "o1", "text": "Tanyakan makna tradisi dengan sopan dan sesuaikan penyuluhan jika selaras dengan tujuan program", "score": 5, "explanation": "Respons memadukan rasa hormat, pemahaman, dan kebutuhan layanan." },
+      { "id": "o2", "text": "Dengarkan penjelasannya dan catat untuk persiapan berikutnya", "score": 4, "explanation": "Tradisi dihargai, meski penyesuaian saat ini belum dinilai." },
+      { "id": "o3", "text": "Akui belum memahami lalu lanjutkan materi yang direncanakan", "score": 3, "explanation": "Jujur, tetapi peluang belajar dan menyesuaikan terlewat." },
+      { "id": "o4", "text": "Terka makna tradisi berdasarkan daerah lain", "score": 2, "explanation": "Generalisasi dapat keliru karena konteks komunitas berbeda." },
+      { "id": "o5", "text": "Nilai tradisi itu tidak relevan tanpa mendengar penjelasan", "score": 1, "explanation": "Merendahkan perspektif warga dan menghambat dialog." }
+    ]
+  },
+  {
+    "id": "tkp-022",
+    "category": "TKP",
+    "topic": "Sosial budaya",
+    "prompt": "Sebuah kegiatan hanya menyediakan pendaftaran melalui ponsel pintar. Sebagian lansia ingin ikut. Apa solusi terbaik?",
+    "explanation": "Hambatan akses berkurang dengan aturan yang tetap adil.",
+    "options": [
+      { "id": "o1", "text": "Sediakan pilihan pendaftaran resmi dibantu petugas dan pertahankan kriteria yang sama", "score": 5, "explanation": "Hambatan akses berkurang dengan aturan yang tetap adil." },
+      { "id": "o2", "text": "Buat panduan sederhana dan buka sesi bantuan di lokasi", "score": 4, "explanation": "Membantu penggunaan teknologi, tetapi alternatif bagi yang tidak punya perangkat bisa masih terbatas." },
+      { "id": "o3", "text": "Sarankan meminta bantuan keluarga sesuai kebutuhan", "score": 3, "explanation": "Bisa membantu sebagian peserta, tetapi akses bergantung pada pihak lain." },
+      { "id": "o4", "text": "Perpanjang pendaftaran digital tanpa metode alternatif", "score": 2, "explanation": "Waktu bertambah sementara hambatan perangkat tetap ada." },
+      { "id": "o5", "text": "Batasi kegiatan bagi peserta yang mampu mendaftar sendiri", "score": 1, "explanation": "Akses terhalang oleh perangkat, bukan oleh persyaratan program." }
+    ]
+  },
+  {
+    "id": "tkp-023",
+    "category": "TKP",
+    "topic": "Adaptasi teknologi",
+    "prompt": "Tim diminta memakai aplikasi dokumen baru pekan depan. Beberapa rekan belum terbiasa. Apa yang kamu lakukan?",
+    "explanation": "Adopsi dibantu melalui latihan relevan dan dukungan yang dapat digunakan bersama.",
+    "options": [
+      { "id": "o1", "text": "Pelajari fungsi utama, siapkan latihan singkat, dan dampingi peralihan menggunakan contoh kerja sehari-hari", "score": 5, "explanation": "Adopsi dibantu melalui latihan relevan dan dukungan yang dapat digunakan bersama." },
+      { "id": "o2", "text": "Bagikan panduan resmi dan tawarkan sesi tanya jawab", "score": 4, "explanation": "Materi tersedia, meski belum ada pembelajaran langsung pada alur kerja." },
+      { "id": "o3", "text": "Pelajari aplikasi sendiri agar pekerjaan pribadimu tetap lancar", "score": 3, "explanation": "Kesiapan individu meningkat, tetapi kendala tim belum ditangani." },
+      { "id": "o4", "text": "Tunggu sampai ada pelatihan khusus sebelum mencoba fitur dasar", "score": 2, "explanation": "Persiapan tertunda walaupun sumber belajar tersedia." },
+      { "id": "o5", "text": "Pindahkan data pekerjaan ke aplikasi pribadi yang lebih dikenal", "score": 1, "explanation": "Solusi melewati persetujuan dan pengaturan pengelolaan data." }
+    ]
+  },
+  {
+    "id": "tkp-024",
+    "category": "TKP",
+    "topic": "Adaptasi teknologi",
+    "prompt": "Kamu menerima tautan yang meminta kata sandi akun kantor dari pengirim yang tidak dikenal. Apa yang kamu lakukan?",
+    "explanation": "Risiko dicegah dan petugas berwenang mendapat informasi untuk menangani percobaan serupa.",
+    "options": [
+      { "id": "o1", "text": "Jangan buka tautan, verifikasi melalui kanal resmi, dan laporkan pesan sesuai prosedur", "score": 5, "explanation": "Risiko dicegah dan petugas berwenang mendapat informasi untuk menangani percobaan serupa." },
+      { "id": "o2", "text": "Abaikan tautan dan laporkan kepada tim teknologi", "score": 4, "explanation": "Paparan dicegah dan insiden diangkat, meski verifikasi tambahan belum dilakukan." },
+      { "id": "o3", "text": "Hapus pesan untuk menghindari klik yang tidak disengaja", "score": 3, "explanation": "Paparan pribadi berkurang, tetapi organisasi kehilangan informasi penting." },
+      { "id": "o4", "text": "Balas pesan untuk menanyakan identitas pengirim", "score": 2, "explanation": "Interaksi dengan pihak yang belum terverifikasi dapat menambah risiko." },
+      { "id": "o5", "text": "Masukkan kata sandi untuk melihat apakah halaman itu benar", "score": 1, "explanation": "Kredensial berpotensi diserahkan kepada pihak yang tidak berwenang." }
+    ]
+  },
+  {
+    "id": "tkp-025",
+    "category": "TKP",
+    "topic": "Adaptasi teknologi",
+    "prompt": "Penyusunan laporan dapat dipercepat dengan otomasi lembar kerja. Data laporan sensitif. Apa pendekatanmu?",
+    "explanation": "Efisiensi digabungkan dengan perlindungan data dan pemeriksaan akurasi.",
+    "options": [
+      { "id": "o1", "text": "Gunakan alat yang disetujui, uji pada data contoh, lalu validasi hasil sebelum dipakai", "score": 5, "explanation": "Efisiensi digabungkan dengan perlindungan data dan pemeriksaan akurasi." },
+      { "id": "o2", "text": "Gunakan alat resmi dan periksa hasil pada sejumlah baris", "score": 4, "explanation": "Arah tepat, meski pengujian lebih menyeluruh sebelum memakai data nyata akan lebih baik." },
+      { "id": "o3", "text": "Pertahankan cara manual sambil mencari panduan otomasi", "score": 3, "explanation": "Data terlindungi, tetapi manfaat belum diuji pada contoh yang aman." },
+      { "id": "o4", "text": "Pakai templat yang belum dipahami dan percaya hasilnya", "score": 2, "explanation": "Ada efisiensi potensial, namun aturan penghitungan belum diperiksa." },
+      { "id": "o5", "text": "Unggah laporan lengkap ke situs anonim demi mendapat formula", "score": 1, "explanation": "Data sensitif dibagikan tanpa dasar pengelolaan yang jelas." }
+    ]
+  },
+  {
+    "id": "tkp-026",
+    "category": "TKP",
+    "topic": "Adaptasi teknologi",
+    "prompt": "Aplikasi layanan daring menampilkan beberapa status yang berbeda dari catatan resmi. Apa yang kamu lakukan?",
+    "explanation": "Masalah teknis ditangani tanpa mengorbankan ketepatan informasi layanan.",
+    "options": [
+      { "id": "o1", "text": "Catat kasus, verifikasi catatan resmi, laporkan gangguan, dan beri petunjuk sementara kepada pengguna terdampak", "score": 5, "explanation": "Masalah teknis ditangani tanpa mengorbankan ketepatan informasi layanan." },
+      { "id": "o2", "text": "Verifikasi status dan laporkan ketidaksesuaian kepada tim teknologi", "score": 4, "explanation": "Ada penanganan teknis, tetapi pengguna belum mendapat arahan sementara." },
+      { "id": "o3", "text": "Gunakan catatan resmi untuk kasus yang ditanyakan", "score": 3, "explanation": "Jawaban kasus dapat tepat, namun sumber masalah belum ditindaklanjuti." },
+      { "id": "o4", "text": "Minta pengguna refresh tanpa menyelidiki catatan pembanding", "score": 2, "explanation": "Solusi tidak didasarkan pada penyebab ketidaksesuaian." },
+      { "id": "o5", "text": "Ubah catatan resmi agar sama dengan layar aplikasi", "score": 1, "explanation": "Sumber data resmi diubah tanpa verifikasi yang memadai." }
+    ]
+  },
+  {
+    "id": "tkp-027",
+    "category": "TKP",
+    "topic": "Adaptasi teknologi",
+    "prompt": "Kamu ingin membuat folder bersama untuk berkas berisi data pemohon. Bagaimana menatanya?",
+    "explanation": "Kolaborasi tersedia dengan kendali akses yang proporsional.",
+    "options": [
+      { "id": "o1", "text": "Pakai penyimpanan resmi, beri akses sesuai peran, dan tinjau izin secara berkala", "score": 5, "explanation": "Kolaborasi tersedia dengan kendali akses yang proporsional." },
+      { "id": "o2", "text": "Pakai penyimpanan resmi dan batasi akses pada anggota tim saat ini", "score": 4, "explanation": "Keamanan dasar terjaga, meski izin perlu ditinjau saat peran berubah." },
+      { "id": "o3", "text": "Bagikan berkas khusus ketika diminta melalui saluran resmi", "score": 3, "explanation": "Data lebih terkendali, tetapi kolaborasi rutin belum tertata." },
+      { "id": "o4", "text": "Berikan akses ke seluruh organisasi supaya permintaan berkurang", "score": 2, "explanation": "Akses melampaui kebutuhan peran." },
+      { "id": "o5", "text": "Aktifkan tautan publik agar siapa pun dapat mengakses berkas", "score": 1, "explanation": "Data pribadi berpotensi terbuka kepada pihak yang tidak berwenang." }
+    ]
+  },
+  {
+    "id": "tkp-028",
+    "category": "TKP",
+    "topic": "Adaptasi teknologi",
+    "prompt": "Dashboard otomatis menunjukkan lonjakan aneh pada bulan terakhir. Apa yang kamu lakukan?",
+    "explanation": "Anomali diuji dari sumber dan pembaca mendapat konteks yang akurat.",
+    "options": [
+      { "id": "o1", "text": "Telusuri sumber data dan rumus, cocokkan sampel dengan catatan, lalu jelaskan hasil pemeriksaan", "score": 5, "explanation": "Anomali diuji dari sumber dan pembaca mendapat konteks yang akurat." },
+      { "id": "o2", "text": "Bandingkan angka dengan rekap manual dan minta pemilik sistem memeriksa selisih", "score": 4, "explanation": "Verifikasi awal dilakukan dengan koordinasi teknis." },
+      { "id": "o3", "text": "Tandai angka sebagai sementara agar tidak langsung dijadikan keputusan", "score": 3, "explanation": "Mengurangi risiko penggunaan, tetapi penyebab belum ditemukan." },
+      { "id": "o4", "text": "Hilangkan angka dari tampilan tanpa mencatat perubahannya", "score": 2, "explanation": "Masalah disembunyikan dan hasil tidak dapat ditelusuri." },
+      { "id": "o5", "text": "Sebarluaskan angka sebagai capaian sebelum verifikasi", "score": 1, "explanation": "Keputusan dapat dibuat berdasarkan data yang belum benar." }
+    ]
+  },
+  {
+    "id": "tkp-029",
+    "category": "TKP",
+    "topic": "Adaptasi teknologi",
+    "prompt": "Sebagian warga kesulitan membaca kode QR pada pengumuman layanan. Perbaikan terbaik adalah …",
+    "explanation": "Pilihan akses bertambah dan kemudahan pengguna diperiksa.",
+    "options": [
+      { "id": "o1", "text": "Tampilkan alamat singkat dan informasi pokok bersama kode QR, lalu uji keterbacaannya", "score": 5, "explanation": "Pilihan akses bertambah dan kemudahan pengguna diperiksa." },
+      { "id": "o2", "text": "Tambahkan alamat tertulis yang menuju halaman yang sama", "score": 4, "explanation": "Memberi alternatif yang berguna, meski keterbacaan belum diuji." },
+      { "id": "o3", "text": "Perbesar kode QR dengan ukuran yang lebih jelas", "score": 3, "explanation": "Membantu pemindaian, tetapi warga tanpa perangkat tetap terhambat." },
+      { "id": "o4", "text": "Minta warga mencari sendiri situs instansi", "score": 2, "explanation": "Arahan terlalu umum dan meningkatkan risiko salah alamat." },
+      { "id": "o5", "text": "Pindahkan seluruh informasi ke kode QR saja", "score": 1, "explanation": "Alternatif membaca informasi langsung semakin terbatas." }
+    ]
+  },
+  {
+    "id": "tkp-030",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Kamu menerima dua tugas penting dengan tenggat yang bentrok. Bagaimana menanganinya?",
+    "explanation": "Prioritas dapat dipertanggungjawabkan dan risiko keterlambatan disampaikan sejak awal.",
+    "options": [
+      { "id": "o1", "text": "Petakan dampak dan tenggat, sampaikan benturan kepada atasan, lalu sepakati prioritas dan pembagian waktu", "score": 5, "explanation": "Prioritas dapat dipertanggungjawabkan dan risiko keterlambatan disampaikan sejak awal." },
+      { "id": "o2", "text": "Kerjakan tugas berdampak terbesar dan beri kabar tentang perkiraan penyelesaian kedua", "score": 4, "explanation": "Ada prioritas dan komunikasi, namun belum ada kesepakatan dengan penanggung jawab." },
+      { "id": "o3", "text": "Kerjakan tugas sesuai urutan masuk sambil memantau sisa waktu", "score": 3, "explanation": "Praktis, tetapi dampak atau urgensi bisa terlewat." },
+      { "id": "o4", "text": "Berpindah-pindah tugas setiap kali menerima pengingat", "score": 2, "explanation": "Fokus dan kepastian penyelesaian melemah." },
+      { "id": "o5", "text": "Menyatakan keduanya selesai meskipun salah satu belum dikerjakan", "score": 1, "explanation": "Pelaporan keliru dan menghambat tindak lanjut." }
+    ]
+  },
+  {
+    "id": "tkp-031",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Kamu sadar lampiran yang salah sudah terkirim ke rekan internal. Apa responsmu?",
+    "explanation": "Kesalahan dikoreksi dengan jelas dan risiko dari lampiran lama turut ditangani.",
+    "options": [
+      { "id": "o1", "text": "Segera beri tahu penerima, kirim versi benar melalui kanal resmi, dan ikuti prosedur jika lampiran sensitif", "score": 5, "explanation": "Kesalahan dikoreksi dengan jelas dan risiko dari lampiran lama turut ditangani." },
+      { "id": "o2", "text": "Kirim lampiran benar dan nyatakan versi sebelumnya perlu diabaikan", "score": 4, "explanation": "Koreksi jelas, meski tindak lanjut untuk berkas sensitif belum dipertimbangkan." },
+      { "id": "o3", "text": "Hubungi penerima untuk meminta konfirmasi sebelum mengirim perbaikan", "score": 3, "explanation": "Ada usaha mengoreksi, tetapi perbaikan bisa tertunda." },
+      { "id": "o4", "text": "Ganti file di folder asal tanpa memberi tahu penerima", "score": 2, "explanation": "Penerima mungkin terus menggunakan salinan keliru." },
+      { "id": "o5", "text": "Tunggu penerima memprotes agar tidak perlu mengakui kesalahan", "score": 1, "explanation": "Risiko tetap terbuka dan integritas komunikasi menurun." }
+    ]
+  },
+  {
+    "id": "tkp-032",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Atasan meminta ringkasan rapat yang datanya belum sepenuhnya masuk. Apa yang kamu lakukan?",
+    "explanation": "Atasan mendapat informasi tepat waktu beserta tingkat kepastiannya.",
+    "options": [
+      { "id": "o1", "text": "Serahkan ringkasan dengan bagian terverifikasi, tandai data yang belum masuk, dan jelaskan jadwal pembaruan", "score": 5, "explanation": "Atasan mendapat informasi tepat waktu beserta tingkat kepastiannya." },
+      { "id": "o2", "text": "Serahkan temuan sementara dengan mencatat bahwa data belum lengkap", "score": 4, "explanation": "Keterbatasan diungkap, meski jadwal atau bagian yang terverifikasi bisa lebih jelas." },
+      { "id": "o3", "text": "Tunda hingga seluruh data terkumpul dan beri tahu atasan", "score": 3, "explanation": "Akurasi dijaga, tetapi nilai laporan sementara untuk keputusan bisa terlewat." },
+      { "id": "o4", "text": "Hilangkan semua bagian yang tidak lengkap tanpa penjelasan", "score": 2, "explanation": "Pembaca dapat mengira cakupan data sudah lengkap." },
+      { "id": "o5", "text": "Isi kekosongan dengan angka perkiraan tanpa penanda", "score": 1, "explanation": "Perkiraan dapat keliru dianggap sebagai fakta." }
+    ]
+  },
+  {
+    "id": "tkp-033",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Rekan meminta tanda tangan pemeriksaan yang belum kamu lakukan. Bagaimana menanggapi?",
+    "explanation": "Akuntabilitas dijaga sambil memberi solusi atas kebutuhan waktu.",
+    "options": [
+      { "id": "o1", "text": "Tolak menandatangani sebelum memeriksa dan tawarkan waktu penyelesaian yang realistis", "score": 5, "explanation": "Akuntabilitas dijaga sambil memberi solusi atas kebutuhan waktu." },
+      { "id": "o2", "text": "Tolak dan jelaskan bahwa tanda tangan membutuhkan pemeriksaan", "score": 4, "explanation": "Standar dijaga, tetapi jadwal penyelesaian belum ditawarkan." },
+      { "id": "o3", "text": "Minta rekan mengajukan ulang tanpa menjelaskan syarat pemeriksaan", "score": 3, "explanation": "Ada penundaan tanda tangan, namun penyelesaian tetap kabur." },
+      { "id": "o4", "text": "Tandatangani setelah rekan meyakinkan bahwa semua sudah benar", "score": 2, "explanation": "Tanggung jawab pemeriksaan dialihkan tanpa dasar." },
+      { "id": "o5", "text": "Tandatangani dengan tanggal mundur agar dokumen terlihat tepat waktu", "score": 1, "explanation": "Catatan menjadi tidak jujur dan sulit dipertanggungjawabkan." }
+    ]
+  },
+  {
+    "id": "tkp-034",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Penyedia layanan yang sedang kamu nilai meminta pertemuan informal berdua. Apa respons terbaik?",
+    "explanation": "Proses tetap transparan serta risiko pengaruh pribadi berkurang.",
+    "options": [
+      { "id": "o1", "text": "Arahkan komunikasi ke jalur resmi, libatkan pihak terkait, dan dokumentasikan pembicaraan yang relevan", "score": 5, "explanation": "Proses tetap transparan serta risiko pengaruh pribadi berkurang." },
+      { "id": "o2", "text": "Tolak pertemuan dan jelaskan bahwa komunikasi berlangsung melalui kanal resmi", "score": 4, "explanation": "Ketentuan dijaga, meski kejadian dan tindak lanjut belum dicatat." },
+      { "id": "o3", "text": "Tunda jawaban sambil menanyakan prosedur kepada atasan", "score": 3, "explanation": "Kehati-hatian tepat, namun respons ke penyedia belum jelas." },
+      { "id": "o4", "text": "Terima pertemuan dengan niat hanya berbicara umum", "score": 2, "explanation": "Batas informal dapat menyulitkan akuntabilitas." },
+      { "id": "o5", "text": "Bahas isi penilaian yang belum dipublikasikan untuk menjaga hubungan", "score": 1, "explanation": "Informasi internal diberikan secara tidak adil." }
+    ]
+  },
+  {
+    "id": "tkp-035",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Salah satu indikator proyek tidak tercapai meski kegiatan selesai tepat waktu. Apa yang kamu laporkan?",
+    "explanation": "Kinerja dipaparkan secara utuh dan masalah dapat ditangani.",
+    "options": [
+      { "id": "o1", "text": "Laporkan pencapaian dan kekurangan dengan bukti serta rencana tindak lanjut", "score": 5, "explanation": "Kinerja dipaparkan secara utuh dan masalah dapat ditangani." },
+      { "id": "o2", "text": "Laporkan angka sebenarnya dan sebutkan indikator yang belum tercapai", "score": 4, "explanation": "Akurat, namun langkah perbaikan belum dijelaskan." },
+      { "id": "o3", "text": "Sampaikan capaian utama dan beri tautan ke data rinci yang memuat kekurangan", "score": 3, "explanation": "Data tersedia, tetapi risiko penting kurang menonjol." },
+      { "id": "o4", "text": "Hilangkan indikator tersebut dari ringkasan karena kegiatan selesai", "score": 2, "explanation": "Ringkasan dapat memberi kesan seluruh target tercapai." },
+      { "id": "o5", "text": "Ubah definisi indikator setelah proyek selesai agar nilainya naik", "score": 1, "explanation": "Penilaian diubah untuk menutupi kekurangan." }
+    ]
+  },
+  {
+    "id": "tkp-036",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Kamu menerima tugas yang berada di luar pengalamanmu. Tenggat masih cukup untuk belajar. Apa langkahmu?",
+    "explanation": "Kesiapan ditingkatkan tanpa membiarkan risiko mutu muncul terlambat.",
+    "options": [
+      { "id": "o1", "text": "Klarifikasi hasil dan batas tugas, pelajari pedoman, lalu minta tinjauan awal dari rekan berpengalaman", "score": 5, "explanation": "Kesiapan ditingkatkan tanpa membiarkan risiko mutu muncul terlambat." },
+      { "id": "o2", "text": "Pelajari panduan lalu tanyakan hal yang belum jelas kepada rekan", "score": 4, "explanation": "Ada pembelajaran aktif, meski tinjauan pada hasil awal belum direncanakan." },
+      { "id": "o3", "text": "Kerjakan dengan meniru contoh lama sambil berharap formatnya cocok", "score": 3, "explanation": "Contoh membantu, tetapi kesesuaian tugas saat ini belum diperiksa." },
+      { "id": "o4", "text": "Minta pengalihan tugas sebelum mengetahui kebutuhan sebenarnya", "score": 2, "explanation": "Potensi belajar dilewatkan meski waktu masih tersedia." },
+      { "id": "o5", "text": "Klaim sudah berpengalaman agar tidak perlu meminta bantuan", "score": 1, "explanation": "Komunikasi tidak jujur dan risiko mutu tersembunyi." }
+    ]
+  },
+  {
+    "id": "tkp-037",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Seorang peserta menawarkan uang sebagai ucapan terima kasih setelah kamu membantu proses yang gratis. Apa tindakanmu?",
+    "explanation": "Batas layanan dijelaskan dan kejadian ditangani sesuai mekanisme.",
+    "options": [
+      { "id": "o1", "text": "Tolak dengan sopan, jelaskan bahwa layanan gratis, dan ikuti mekanisme pelaporan yang berlaku", "score": 5, "explanation": "Batas layanan dijelaskan dan kejadian ditangani sesuai mekanisme." },
+      { "id": "o2", "text": "Tolak pemberian dan informasikan bahwa layanan tidak dipungut biaya", "score": 4, "explanation": "Penolakan langsung tepat, meski tindak lanjut administratif belum diperiksa." },
+      { "id": "o3", "text": "Tolak tanpa menjelaskan alasan", "score": 3, "explanation": "Pemberian tidak diterima, tetapi peserta bisa tetap salah paham soal biaya." },
+      { "id": "o4", "text": "Minta uang ditaruh sebagai sumbangan informal tanpa pengaturan resmi", "score": 2, "explanation": "Penerimaan beralih bentuk dan sulit dipertanggungjawabkan." },
+      { "id": "o5", "text": "Terima karena proses sudah selesai dan uang diberikan sukarela", "score": 1, "explanation": "Pemberian tetap berkaitan dengan layanan yang telah diberikan." }
+    ]
+  },
+  {
+    "id": "tkp-038",
+    "category": "TKP",
+    "topic": "Antiradikalisme",
+    "prompt": "Di grup kerja muncul pesan yang mengajak mengucilkan warga karena keyakinannya. Apa respons terbaik?",
+    "explanation": "Prinsip pelayanan dijaga dan pesan ditangani tanpa memperluas penyebaran.",
+    "options": [
+      { "id": "o1", "text": "Tegaskan prinsip layanan setara, simpan informasi seperlunya, dan laporkan melalui mekanisme yang tepat", "score": 5, "explanation": "Prinsip pelayanan dijaga dan pesan ditangani tanpa memperluas penyebaran." },
+      { "id": "o2", "text": "Minta pengelola grup meninjau pesan dan tegaskan bahwa diskriminasi tidak bisa diterapkan", "score": 4, "explanation": "Ada koreksi dan moderasi, meski jalur tindak lanjut belum dipastikan." },
+      { "id": "o3", "text": "Ingatkan anggota agar berdiskusi secara sopan", "score": 3, "explanation": "Nada mungkin membaik, tetapi ajakan diskriminatif belum ditanggapi secara jelas." },
+      { "id": "o4", "text": "Diam dan berharap pesan tertutup oleh percakapan lain", "score": 2, "explanation": "Tidak ada tindakan untuk membatasi dampak pesan diskriminatif." },
+      { "id": "o5", "text": "Teruskan pesan agar lebih banyak orang dapat memutuskan sendiri", "score": 1, "explanation": "Penyebaran berulang memperluas jangkauan ajakan." }
+    ]
+  },
+  {
+    "id": "tkp-039",
+    "category": "TKP",
+    "topic": "Antiradikalisme",
+    "prompt": "Seorang peserta diskusi menyatakan perbedaan pendapat harus diakhiri dengan ancaman. Sebagai moderator, apa tindakanmu?",
+    "explanation": "Batas terhadap ancaman jelas dan keselamatan diprioritaskan.",
+    "options": [
+      { "id": "o1", "text": "Hentikan ancaman, lindungi pihak terdampak, dan gunakan mekanisme resmi bila situasi memerlukan", "score": 5, "explanation": "Batas terhadap ancaman jelas dan keselamatan diprioritaskan." },
+      { "id": "o2", "text": "Hentikan pernyataan dan ulangi aturan diskusi tanpa kekerasan", "score": 4, "explanation": "Norma ditegakkan, meski kondisi pihak terdampak perlu diperiksa." },
+      { "id": "o3", "text": "Jeda diskusi sambil meminta bantuan penyelenggara", "score": 3, "explanation": "Ketegangan dapat turun, tetapi penegasan terhadap perilaku masih diperlukan." },
+      { "id": "o4", "text": "Biarkan diskusi berlanjut agar semua pandangan mendapat waktu sama", "score": 2, "explanation": "Ancaman diperlakukan seperti pendapat biasa sehingga risiko tetap ada." },
+      { "id": "o5", "text": "Balas dengan ancaman agar pernyataan segera berhenti", "score": 1, "explanation": "Cara yang sama memperburuk ketegangan dan tidak melindungi peserta." }
+    ]
+  },
+  {
+    "id": "tkp-040",
+    "category": "TKP",
+    "topic": "Antiradikalisme",
+    "prompt": "Warga melapor menerima undangan yang memuat ajakan memaksa orang lain menganut suatu pandangan. Apa yang kamu lakukan?",
+    "explanation": "Pelapor mendapat jalur tindak lanjut tanpa memperluas penyebaran.",
+    "options": [
+      { "id": "o1", "text": "Dengarkan secara aman, arahkan ke kanal pelaporan yang tepat, dan hindari menyebarkan undangannya", "score": 5, "explanation": "Pelapor mendapat jalur tindak lanjut tanpa memperluas penyebaran." },
+      { "id": "o2", "text": "Sarankan pelapor menyimpan bukti seperlunya dan menghubungi petugas resmi", "score": 4, "explanation": "Ada arahan praktis, meski kebutuhan dukungan langsung pelapor belum digali." },
+      { "id": "o3", "text": "Minta pelapor memeriksa sumber dan kembali jika ada informasi tambahan", "score": 3, "explanation": "Verifikasi berguna, tetapi prosedur penanganan belum jelas bagi pelapor." },
+      { "id": "o4", "text": "Anggap undangan bukan urusan layanan tanpa mengarahkan ke kanal lain", "score": 2, "explanation": "Hambatan pelaporan bertambah dan pelapor tidak memiliki rujukan." },
+      { "id": "o5", "text": "Unggah undangan dan identitas pelapor agar ramai diperbincangkan", "score": 1, "explanation": "Publikasi memperluas pesan serta menimbulkan risiko privasi." }
+    ]
+  },
+  {
+    "id": "tkp-041",
+    "category": "TKP",
+    "topic": "Antiradikalisme",
+    "prompt": "Percakapan kerja menganggap semua anggota kelompok tertentu berbahaya karena perbuatan seorang individu. Apa tindakanmu?",
+    "explanation": "Respons menolak stigma tanpa menutup pemeriksaan terhadap perbuatan tertentu.",
+    "options": [
+      { "id": "o1", "text": "Koreksi generalisasi, arahkan pembahasan pada fakta dan perilaku individu, serta jaga perlakuan setara", "score": 5, "explanation": "Respons menolak stigma tanpa menutup pemeriksaan terhadap perbuatan tertentu." },
+      { "id": "o2", "text": "Minta rekan menyampaikan data yang dapat diperiksa sebelum menyimpulkan", "score": 4, "explanation": "Pendekatan berbasis bukti, meski prinsip perlakuan setara belum disebutkan." },
+      { "id": "o3", "text": "Alihkan pembahasan ke agenda utama agar suasana mereda", "score": 3, "explanation": "Ketegangan menurun sementara, tetapi stigma belum dikoreksi." },
+      { "id": "o4", "text": "Hindari berinteraksi dengan semua anggota kelompok sampai isu reda", "score": 2, "explanation": "Tindakan mempraktikkan generalisasi yang belum terbukti." },
+      { "id": "o5", "text": "Sebarkan daftar nama anggota kelompok sebagai peringatan", "score": 1, "explanation": "Stigma dan risiko terhadap privasi meningkat." }
+    ]
+  },
+  {
+    "id": "tkp-042",
+    "category": "TKP",
+    "topic": "Antiradikalisme",
+    "prompt": "Forum pemuda terbelah karena unggahan yang menuduh salah satu kelompok tanpa bukti. Apa langkah terbaik bagi fasilitator?",
+    "explanation": "Fakta dan keselamatan menjadi dasar untuk memulihkan komunikasi.",
+    "options": [
+      { "id": "o1", "text": "Verifikasi informasi, buka dialog dengan aturan yang aman, dan fokus pada masalah yang dapat dibuktikan", "score": 5, "explanation": "Fakta dan keselamatan menjadi dasar untuk memulihkan komunikasi." },
+      { "id": "o2", "text": "Jeda komentar sementara dan minta moderator meninjau unggahan", "score": 4, "explanation": "Eskalasi bisa tertahan, meski dialog dan verifikasi lanjutan belum ditata." },
+      { "id": "o3", "text": "Minta semua peserta menghindari topik sampai pertemuan berikutnya", "score": 3, "explanation": "Ketegangan berkurang sementara, tetapi tuduhan masih menggantung." },
+      { "id": "o4", "text": "Hapus kritik dari satu kelompok saja agar forum lebih tenang", "score": 2, "explanation": "Tindakan tidak konsisten dan bisa memperburuk ketidakpercayaan." },
+      { "id": "o5", "text": "Tanggapi dengan tuduhan balik terhadap pengunggah dan kelompoknya", "score": 1, "explanation": "Sengketa makin meluas dan bukti tetap tidak dibahas." }
+    ]
+  },
+  {
+    "id": "tkp-043",
+    "category": "TKP",
+    "topic": "Antiradikalisme",
+    "prompt": "Peserta mengusulkan agar panitia menolak sukarelawan berdasarkan keyakinan meskipun semua memenuhi syarat. Apa respons yang tepat?",
+    "explanation": "Aturan inklusif dijaga dengan kriteria yang relevan bagi tugas.",
+    "options": [
+      { "id": "o1", "text": "Tolak dasar pembatasan itu dan terapkan syarat perilaku serta kompetensi yang sama untuk semua", "score": 5, "explanation": "Aturan inklusif dijaga dengan kriteria yang relevan bagi tugas." },
+      { "id": "o2", "text": "Tanyakan dasar usul dan ajak panitia memeriksa kriteria yang berlaku", "score": 4, "explanation": "Membuka koreksi, meski batas terhadap pengecualian belum dinyatakan jelas." },
+      { "id": "o3", "text": "Tunda seleksi untuk meredakan perbedaan dalam panitia", "score": 3, "explanation": "Ketegangan bisa berkurang, tetapi hak peserta belum dipastikan." },
+      { "id": "o4", "text": "Izinkan tiap kelompok memilih peserta dari kelompoknya sendiri", "score": 2, "explanation": "Pemisahan berdasarkan keyakinan tetap diterapkan." },
+      { "id": "o5", "text": "Tolak peserta yang dipersoalkan agar panitia sepakat", "score": 1, "explanation": "Diskriminasi menjadi dasar keputusan walaupun mereka memenuhi syarat." }
+    ]
+  },
+  {
+    "id": "tkp-044",
+    "category": "TKP",
+    "topic": "Antiradikalisme",
+    "prompt": "Dalam sosialisasi, ada orang yang memaksa peserta menandatangani pernyataan keyakinan pribadi agar dapat pulang. Apa yang kamu lakukan?",
+    "explanation": "Kebebasan peserta dan keselamatan langsung dilindungi dengan tindak lanjut yang jelas.",
+    "options": [
+      { "id": "o1", "text": "Hentikan pemaksaan, pastikan peserta dapat keluar dengan aman, dan laporkan kejadian kepada penanggung jawab", "score": 5, "explanation": "Kebebasan peserta dan keselamatan langsung dilindungi dengan tindak lanjut yang jelas." },
+      { "id": "o2", "text": "Minta penanggung jawab segera datang dan tegaskan penandatanganan bersifat sukarela", "score": 4, "explanation": "Batas pemaksaan dinyatakan, meski akses keluar peserta belum dipastikan." },
+      { "id": "o3", "text": "Jeda acara sambil meminta bantuan dari panitia lain", "score": 3, "explanation": "Bantuan dapat mendukung penanganan, tetapi peserta masih menunggu keputusan." },
+      { "id": "o4", "text": "Biarkan peserta memilih menandatangani agar acara cepat selesai", "score": 2, "explanation": "Pilihan di bawah tekanan tetap mengandung pemaksaan." },
+      { "id": "o5", "text": "Bantu pihak tersebut mencatat peserta yang menolak", "score": 1, "explanation": "Tindakan turut memperkuat ancaman dan tekanan terhadap peserta." }
+    ]
+  },
+  {
+    "id": "tkp-045",
+    "category": "TKP",
+    "topic": "Profesionalisme",
+    "prompt": "Laporan bulanan akan dipublikasikan, tetapi seorang rekan baru menemukan selisih pada tabel. Apa yang kamu lakukan?",
+    "explanation": "Risiko informasi keliru ditekan sambil menjaga transparansi dan tenggat yang realistis.",
+    "options": [
+      { "id": "o1", "text": "Tahan bagian yang bermasalah, verifikasi selisih bersama, dan sampaikan jadwal koreksi kepada penanggung jawab", "score": 5, "explanation": "Risiko informasi keliru ditekan sambil menjaga transparansi dan tenggat yang realistis." },
+      { "id": "o2", "text": "Periksa data sumber dan beri tahu penanggung jawab jika selisih terbukti", "score": 4, "explanation": "Verifikasi baik, meski keputusan sementara soal publikasi belum dikomunikasikan." },
+      { "id": "o3", "text": "Tandai tabel sebagai sementara dan lanjutkan pembahasan internal", "score": 3, "explanation": "Pembaca internal mendapat konteks, namun penyebab tetap perlu diperiksa." },
+      { "id": "o4", "text": "Rilis laporan lalu berencana memperbaiki selisih tanpa catatan", "score": 2, "explanation": "Publik bisa memakai versi keliru tanpa mengetahui adanya koreksi." },
+      { "id": "o5", "text": "Minta rekan menghapus catatan selisih agar tenggat terpenuhi", "score": 1, "explanation": "Temuan penting disembunyikan dan akuntabilitas melemah." }
+    ]
+  }
+]

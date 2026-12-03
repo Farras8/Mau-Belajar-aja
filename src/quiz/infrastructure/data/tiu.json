@@ -1,0 +1,555 @@
+[
+  {
+    "id": "tiu-001",
+    "category": "TIU",
+    "topic": "Silogisme",
+    "prompt": "Semua analis menyusun laporan. Tidak ada penyusun laporan yang mengabaikan pemeriksaan data. Kesimpulan yang pasti benar adalah …",
+    "explanation": "Analis termasuk penyusun laporan. Karena tidak satu pun penyusun laporan mengabaikan pemeriksaan data, tidak satu pun analis melakukannya.",
+    "options": [
+      { "id": "o1", "text": "Tidak ada analis yang mengabaikan pemeriksaan data." },
+      { "id": "o2", "text": "Semua pemeriksa data adalah analis." },
+      { "id": "o3", "text": "Sebagian analis tidak menyusun laporan." },
+      { "id": "o4", "text": "Semua penyusun laporan adalah analis." },
+      { "id": "o5", "text": "Sebagian orang yang mengabaikan data adalah analis." }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-002",
+    "category": "TIU",
+    "topic": "Silogisme",
+    "prompt": "Sebagian petugas loket merupakan anggota tim pelatihan. Semua anggota tim pelatihan memiliki sertifikat. Kesimpulan yang pasti benar adalah …",
+    "explanation": "Petugas loket yang termasuk tim pelatihan pasti memiliki sertifikat. Informasi untuk petugas loket lainnya tidak diberikan.",
+    "options": [
+      { "id": "o1", "text": "Sebagian petugas loket memiliki sertifikat." },
+      { "id": "o2", "text": "Semua petugas loket memiliki sertifikat." },
+      { "id": "o3", "text": "Tidak ada petugas loket yang memiliki sertifikat." },
+      { "id": "o4", "text": "Semua pemilik sertifikat adalah petugas loket." },
+      { "id": "o5", "text": "Sebagian anggota tim pelatihan tidak memiliki sertifikat." }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-003",
+    "category": "TIU",
+    "topic": "Silogisme",
+    "prompt": "Jika rapat ditunda, undangan diperbarui. Undangan tidak diperbarui. Kesimpulan yang pasti benar adalah …",
+    "explanation": "Jika A mengakibatkan B, ketidakadaan B meniadakan A. Waktu pelaksanaan rapat tidak dapat disimpulkan dari premis.",
+    "options": [
+      { "id": "o1", "text": "Rapat tidak ditunda." },
+      { "id": "o2", "text": "Rapat pasti berlangsung hari ini." },
+      { "id": "o3", "text": "Rapat ditunda." },
+      { "id": "o4", "text": "Undangan diperbarui tetapi belum dikirim." },
+      { "id": "o5", "text": "Rapat pasti dibatalkan." }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-004",
+    "category": "TIU",
+    "topic": "Silogisme",
+    "prompt": "Semua pegawai divisi A mengikuti pelatihan daring. Beberapa peserta pelatihan daring bekerja di luar kota. Pernyataan yang pasti benar adalah …",
+    "explanation": "Premis pertama menetapkan keikutsertaan pegawai divisi A. Peserta di luar kota belum tentu berasal dari divisi tersebut.",
+    "options": [
+      { "id": "o1", "text": "Setiap pegawai divisi A mengikuti pelatihan daring." },
+      { "id": "o2", "text": "Sebagian pegawai divisi A pasti bekerja di luar kota." },
+      { "id": "o3", "text": "Semua peserta pelatihan adalah pegawai divisi A." },
+      { "id": "o4", "text": "Semua yang bekerja di luar kota adalah pegawai divisi A." },
+      { "id": "o5", "text": "Tidak ada pegawai divisi A yang bekerja di luar kota." }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-005",
+    "category": "TIU",
+    "topic": "Penalaran induktif",
+    "prompt": "Pada empat hari pengamatan, kedatangan kendaraan paling padat terjadi antara pukul 07.00 dan 08.00. Perkiraan paling beralasan untuk hari kerja berikutnya adalah …",
+    "explanation": "Pola berulang mendukung perkiraan untuk kondisi sejenis. Bukti terbatas tidak cukup untuk memastikan jumlah atau jam secara mutlak.",
+    "options": [
+      { "id": "o1", "text": "rentang 07.00–08.00 berpeluang kembali menjadi waktu terpadat" },
+      { "id": "o2", "text": "semua kendaraan pasti tiba dalam rentang itu" },
+      { "id": "o3", "text": "lalu lintas di luar rentang itu pasti kosong" },
+      { "id": "o4", "text": "kepadatan pasti sama persis dengan hari sebelumnya" },
+      { "id": "o5", "text": "jam kendaraan terpadat tidak dapat diperkirakan sama sekali" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-006",
+    "category": "TIU",
+    "topic": "Penalaran induktif",
+    "prompt": "Data tiga pekan menunjukkan keluhan berkurang setelah panduan dipasang. Kesimpulan awal yang paling masuk akal adalah …",
+    "explanation": "Data menunjukkan perubahan seiring pemasangan panduan. Untuk menyatakan sebab tunggal, perlu pembanding dan pemeriksaan faktor lain.",
+    "options": [
+      { "id": "o1", "text": "panduan mungkin membantu mengurangi keluhan dan pengaruh lain perlu diperiksa" },
+      { "id": "o2", "text": "panduan adalah satu-satunya penyebab turunnya keluhan" },
+      { "id": "o3", "text": "keluhan akan berhenti sepenuhnya pekan depan" },
+      { "id": "o4", "text": "panduan pasti berhasil sama baiknya di semua lokasi" },
+      { "id": "o5", "text": "keluhan berkurang karena seluruh petugas diganti" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-007",
+    "category": "TIU",
+    "topic": "Penalaran analitis",
+    "prompt": "Empat orang presentasi sekali. Dina tampil sebelum Beni. Citra tampil tepat setelah Beni. Arif tampil setelah Citra. Urutan yang memenuhi semua syarat adalah …",
+    "explanation": "Dina mendahului pasangan berurutan Beni–Citra. Arif berada setelah pasangan itu.",
+    "options": [
+      { "id": "o1", "text": "Dina, Beni, Citra, Arif" },
+      { "id": "o2", "text": "Beni, Citra, Dina, Arif" },
+      { "id": "o3", "text": "Dina, Citra, Beni, Arif" },
+      { "id": "o4", "text": "Arif, Dina, Beni, Citra" },
+      { "id": "o5", "text": "Dina, Beni, Arif, Citra" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-008",
+    "category": "TIU",
+    "topic": "Penalaran analitis",
+    "prompt": "Jadwal Senin, Selasa, dan Rabu masing-masing diisi satu orang. Rani tidak dapat Senin. Sita hanya dapat Selasa. Tegar bertugas satu hari sebelum Rani. Jadwal Tegar adalah …",
+    "explanation": "Sita harus Selasa. Rani tidak dapat Senin, sehingga ia harus Rabu. Tegar seharusnya Selasa, tetapi hari itu sudah diisi Sita.",
+    "options": [
+      { "id": "o1", "text": "Tidak ada jadwal yang memenuhi syarat." },
+      { "id": "o2", "text": "Senin" },
+      { "id": "o3", "text": "Selasa" },
+      { "id": "o4", "text": "Rabu" },
+      { "id": "o5", "text": "Senin atau Rabu" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-009",
+    "category": "TIU",
+    "topic": "Penalaran analitis",
+    "prompt": "Rapat A wajib berlangsung sebelum rapat B. Rapat C wajib berlangsung setelah rapat B. Rapat D dapat berlangsung kapan saja. Susunan yang mungkin adalah …",
+    "explanation": "Urutan A–B–C wajib dipertahankan. D boleh diletakkan di awal sehingga D, A, B, C sah.",
+    "options": [
+      { "id": "o1", "text": "D, A, B, C" },
+      { "id": "o2", "text": "A, C, B, D" },
+      { "id": "o3", "text": "B, D, A, C" },
+      { "id": "o4", "text": "C, A, B, D" },
+      { "id": "o5", "text": "D, B, C, A" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-010",
+    "category": "TIU",
+    "topic": "Berhitung",
+    "prompt": "Berapa hasil 3/4 + 2/5?",
+    "explanation": "Samakan penyebut menjadi 20. 3/4 sama dengan 15/20 dan 2/5 sama dengan 8/20, sehingga jumlahnya 23/20.",
+    "options": [
+      { "id": "o1", "text": "23/20" },
+      { "id": "o2", "text": "5/9" },
+      { "id": "o3", "text": "11/20" },
+      { "id": "o4", "text": "19/20" },
+      { "id": "o5", "text": "5/20" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-011",
+    "category": "TIU",
+    "topic": "Berhitung",
+    "prompt": "Suatu nilai naik dari 160 menjadi 196. Persentase kenaikannya adalah …",
+    "explanation": "Selisihnya 36. Persentase kenaikan menggunakan nilai awal, sehingga 36 ÷ 160 × 100% = 22,5%.",
+    "options": [
+      { "id": "o1", "text": "22,5%" },
+      { "id": "o2", "text": "18%" },
+      { "id": "o3", "text": "20%" },
+      { "id": "o4", "text": "24%" },
+      { "id": "o5", "text": "36%" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-012",
+    "category": "TIU",
+    "topic": "Berhitung",
+    "prompt": "Berapa hasil 18² − 14²?",
+    "explanation": "Gunakan selisih kuadrat. (18 − 14)(18 + 14) = 4 × 32 = 128.",
+    "options": [
+      { "id": "o1", "text": "128" },
+      { "id": "o2", "text": "32" },
+      { "id": "o3", "text": "96" },
+      { "id": "o4", "text": "112" },
+      { "id": "o5", "text": "144" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-013",
+    "category": "TIU",
+    "topic": "Berhitung",
+    "prompt": "Berapa hasil 48 ÷ 6 × 3 − 5?",
+    "explanation": "Pembagian dan perkalian dihitung dari kiri ke kanan. 48 ÷ 6 = 8, 8 × 3 = 24, lalu 24 − 5 = 19.",
+    "options": [
+      { "id": "o1", "text": "19" },
+      { "id": "o2", "text": "3" },
+      { "id": "o3", "text": "11" },
+      { "id": "o4", "text": "21" },
+      { "id": "o5", "text": "24" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-014",
+    "category": "TIU",
+    "topic": "Berhitung",
+    "prompt": "Jika 4x − 7 = 2x + 9, berapakah x?",
+    "explanation": "Pindahkan 2x ke kiri dan −7 ke kanan. Diperoleh 2x = 16, sehingga x = 8.",
+    "options": [
+      { "id": "o1", "text": "8" },
+      { "id": "o2", "text": "1" },
+      { "id": "o3", "text": "4" },
+      { "id": "o4", "text": "7" },
+      { "id": "o5", "text": "16" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-015",
+    "category": "TIU",
+    "topic": "Deret angka",
+    "prompt": "Tentukan angka berikutnya. 4, 9, 19, 39, 79, …",
+    "explanation": "Setiap angka dikalikan 2 kemudian ditambah 1. Jadi 79 × 2 + 1 = 159.",
+    "options": [
+      { "id": "o1", "text": "159" },
+      { "id": "o2", "text": "119" },
+      { "id": "o3", "text": "149" },
+      { "id": "o4", "text": "158" },
+      { "id": "o5", "text": "161" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-016",
+    "category": "TIU",
+    "topic": "Deret angka",
+    "prompt": "Tentukan angka berikutnya. 3, 7, 13, 21, 31, …",
+    "explanation": "Selisih berturut-turut 4, 6, 8, dan 10. Selisih berikutnya 12, sehingga hasilnya 43.",
+    "options": [
+      { "id": "o1", "text": "43" },
+      { "id": "o2", "text": "39" },
+      { "id": "o3", "text": "41" },
+      { "id": "o4", "text": "44" },
+      { "id": "o5", "text": "46" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-017",
+    "category": "TIU",
+    "topic": "Deret angka",
+    "prompt": "Tentukan angka berikutnya. 2, 11, 4, 14, 8, 17, 16, …",
+    "explanation": "Posisi ganjil selalu dikali 2, sedangkan posisi genap bertambah 3. Angka berikutnya menempati posisi genap, yaitu 17 + 3.",
+    "options": [
+      { "id": "o1", "text": "20" },
+      { "id": "o2", "text": "18" },
+      { "id": "o3", "text": "19" },
+      { "id": "o4", "text": "24" },
+      { "id": "o5", "text": "32" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-018",
+    "category": "TIU",
+    "topic": "Deret angka",
+    "prompt": "Tentukan angka berikutnya. 1, 4, 10, 22, 46, …",
+    "explanation": "Selisihnya 3, 6, 12, dan 24. Selisih berikutnya 48, sehingga 46 + 48 = 94.",
+    "options": [
+      { "id": "o1", "text": "94" },
+      { "id": "o2", "text": "70" },
+      { "id": "o3", "text": "82" },
+      { "id": "o4", "text": "92" },
+      { "id": "o5", "text": "96" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-019",
+    "category": "TIU",
+    "topic": "Deret angka",
+    "prompt": "Tentukan angka berikutnya. 81, 27, 30, 10, 13, 13/3, …",
+    "explanation": "Operasi bergantian bagi 3 dan tambah 3. Setelah 13 dibagi 3, tambahkan 3 sehingga hasilnya 22/3.",
+    "options": [
+      { "id": "o1", "text": "22/3" },
+      { "id": "o2", "text": "16/3" },
+      { "id": "o3", "text": "19/3" },
+      { "id": "o4", "text": "26/3" },
+      { "id": "o5", "text": "13" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-020",
+    "category": "TIU",
+    "topic": "Perbandingan kuantitatif",
+    "prompt": "P = 35% dari 80. Q = 2/7 dari 98. Hubungan P dan Q adalah …",
+    "explanation": "P = 0,35 × 80 = 28. Q = 2 × 14 = 28. Kedua nilai sama.",
+    "options": [
+      { "id": "o1", "text": "P = Q" },
+      { "id": "o2", "text": "P > Q" },
+      { "id": "o3", "text": "P < Q" },
+      { "id": "o4", "text": "P = 2Q" },
+      { "id": "o5", "text": "P = Q/2" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-021",
+    "category": "TIU",
+    "topic": "Perbandingan kuantitatif",
+    "prompt": "P adalah luas persegi panjang 12 m × 8 m. Q adalah luas persegi dengan keliling 40 m. Hubungan P dan Q adalah …",
+    "explanation": "P = 96 m². Sisi persegi adalah 40 ÷ 4 = 10 m sehingga Q = 100 m².",
+    "options": [
+      { "id": "o1", "text": "P < Q" },
+      { "id": "o2", "text": "P > Q" },
+      { "id": "o3", "text": "P = Q" },
+      { "id": "o4", "text": "P = 2Q" },
+      { "id": "o5", "text": "P = Q/2" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-022",
+    "category": "TIU",
+    "topic": "Perbandingan kuantitatif",
+    "prompt": "Untuk x > 0, P = 5x/8 dan Q = 3x/5. Hubungan P dan Q adalah …",
+    "explanation": "Koefisien P adalah 25/40, sedangkan koefisien Q adalah 24/40. Karena x positif, P lebih besar.",
+    "options": [
+      { "id": "o1", "text": "P > Q" },
+      { "id": "o2", "text": "P < Q" },
+      { "id": "o3", "text": "P = Q" },
+      { "id": "o4", "text": "P = 2Q" },
+      { "id": "o5", "text": "P = Q/2" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-023",
+    "category": "TIU",
+    "topic": "Soal cerita",
+    "prompt": "Empat petugas memproses 96 berkas dalam 3 jam dengan kecepatan sama. Berapa berkas yang diproses enam petugas dalam 5 jam?",
+    "explanation": "Satu petugas memproses 96 ÷ (4 × 3) = 8 berkas per jam. Enam petugas selama lima jam memproses 6 × 5 × 8 = 240 berkas.",
+    "options": [
+      { "id": "o1", "text": "240" },
+      { "id": "o2", "text": "144" },
+      { "id": "o3", "text": "216" },
+      { "id": "o4", "text": "256" },
+      { "id": "o5", "text": "288" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-024",
+    "category": "TIU",
+    "topic": "Soal cerita",
+    "prompt": "Harga barang Rp250.000 diberi diskon 20%, kemudian diskon tambahan 10% atas harga setelah diskon pertama. Berapa harga akhirnya?",
+    "explanation": "Diskon dihitung bertahap. Rp250.000 × 0,80 × 0,90 = Rp180.000.",
+    "options": [
+      { "id": "o1", "text": "Rp180.000" },
+      { "id": "o2", "text": "Rp175.000" },
+      { "id": "o3", "text": "Rp185.000" },
+      { "id": "o4", "text": "Rp190.000" },
+      { "id": "o5", "text": "Rp200.000" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-025",
+    "category": "TIU",
+    "topic": "Soal cerita",
+    "prompt": "Dua kendaraan berangkat bersamaan dari tempat berjarak 210 km dan bergerak saling mendekat. Kecepatannya 60 km/jam dan 45 km/jam. Kapan keduanya bertemu?",
+    "explanation": "Kecepatan saling mendekat dijumlahkan menjadi 105 km/jam. Waktu tempuh 210 ÷ 105 = 2 jam.",
+    "options": [
+      { "id": "o1", "text": "2 jam" },
+      { "id": "o2", "text": "1 jam 45 menit" },
+      { "id": "o3", "text": "2 jam 15 menit" },
+      { "id": "o4", "text": "2 jam 20 menit" },
+      { "id": "o5", "text": "3 jam" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-026",
+    "category": "TIU",
+    "topic": "Soal cerita",
+    "prompt": "Rata-rata enam nilai adalah 72. Jika satu nilai 62 diganti dengan 80, berapa rata-rata yang baru?",
+    "explanation": "Jumlah nilai bertambah 18. Dengan enam nilai, rata-rata bertambah 18 ÷ 6 = 3 menjadi 75.",
+    "options": [
+      { "id": "o1", "text": "75" },
+      { "id": "o2", "text": "73" },
+      { "id": "o3", "text": "74" },
+      { "id": "o4", "text": "76" },
+      { "id": "o5", "text": "78" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-027",
+    "category": "TIU",
+    "topic": "Soal cerita",
+    "prompt": "Rasio berkas digital terhadap berkas kertas adalah 7 : 5. Dari total 144 berkas, berapa berkas digital?",
+    "explanation": "Total bagian 12. Satu bagian berisi 144 ÷ 12 = 12 berkas. Berkas digital berjumlah 7 × 12 = 84.",
+    "options": [
+      { "id": "o1", "text": "84" },
+      { "id": "o2", "text": "60" },
+      { "id": "o3", "text": "72" },
+      { "id": "o4", "text": "90" },
+      { "id": "o5", "text": "100" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-028",
+    "category": "TIU",
+    "topic": "Soal cerita",
+    "prompt": "Sebuah tangki terisi 3/8 dari kapasitasnya. Setelah ditambah 45 liter, isinya menjadi 3/4 dari kapasitas. Berapa kapasitas tangki?",
+    "explanation": "Kenaikan isi adalah 3/4 − 3/8 = 3/8 kapasitas. Jika 3/8 sama dengan 45 liter, kapasitasnya 45 × 8/3 = 120 liter.",
+    "options": [
+      { "id": "o1", "text": "120 liter" },
+      { "id": "o2", "text": "90 liter" },
+      { "id": "o3", "text": "105 liter" },
+      { "id": "o4", "text": "135 liter" },
+      { "id": "o5", "text": "160 liter" }
+    ],
+    "correctOptionId": "o1"
+  },
+  {
+    "id": "tiu-029",
+    "category": "TIU",
+    "topic": "Serial figural",
+    "prompt": "Pilih arah panah yang melengkapi serial pada gambar.",
+    "explanation": "Arah panah berputar 90° searah jarum jam setiap panel. Setelah kiri, panah kembali ke atas.",
+    "options": [
+      { "id": "o1", "text": "Atas" },
+      { "id": "o2", "text": "Kanan" },
+      { "id": "o3", "text": "Bawah" },
+      { "id": "o4", "text": "Kiri" },
+      { "id": "o5", "text": "Kanan atas" }
+    ],
+    "correctOptionId": "o1",
+    "figure": {
+      "src": "/questions/serial-arrows.png",
+      "alt": "Empat panel berurutan berisi panah: atas, kanan, bawah, kiri. Panel kelima kosong."
+    }
+  },
+  {
+    "id": "tiu-030",
+    "category": "TIU",
+    "topic": "Serial figural",
+    "prompt": "Pilih kombinasi bentuk dan isian untuk panel berikutnya.",
+    "explanation": "Bentuk berganti lingkaran dan persegi. Isian mengikuti pola terisi, kosong, kosong. Panel kelima adalah lingkaran kosong.",
+    "options": [
+      { "id": "o1", "text": "Lingkaran terisi" },
+      { "id": "o2", "text": "Persegi terisi" },
+      { "id": "o3", "text": "Persegi kosong" },
+      { "id": "o4", "text": "Lingkaran kosong" },
+      { "id": "o5", "text": "Segitiga terisi" }
+    ],
+    "correctOptionId": "o4",
+    "figure": {
+      "src": "/questions/serial-shapes.png",
+      "alt": "Empat panel berurutan: lingkaran terisi, persegi kosong, lingkaran kosong, persegi terisi. Panel kelima kosong."
+    }
+  },
+  {
+    "id": "tiu-031",
+    "category": "TIU",
+    "topic": "Analogi figural",
+    "prompt": "Lengkapi pasangan kedua dengan menerapkan perubahan pada pasangan pertama.",
+    "explanation": "Pada pasangan pertama, bentuk berpindah dari kiri ke kanan dan berubah dari garis tepi menjadi terisi. Terapkan perubahan yang sama pada segitiga.",
+    "options": [
+      { "id": "o1", "text": "Segitiga terisi di sisi kanan" },
+      { "id": "o2", "text": "Segitiga kosong di sisi kanan" },
+      { "id": "o3", "text": "Segitiga terisi di sisi kiri" },
+      { "id": "o4", "text": "Persegi terisi di sisi kanan" },
+      { "id": "o5", "text": "Lingkaran kosong di sisi kiri" }
+    ],
+    "correctOptionId": "o1",
+    "figure": {
+      "src": "/questions/analogy-fill.png",
+      "alt": "Pasangan pertama memperlihatkan lingkaran kosong di sisi kiri lalu lingkaran terisi di sisi kanan. Pasangan kedua diawali segitiga kosong di sisi kiri."
+    }
+  },
+  {
+    "id": "tiu-032",
+    "category": "TIU",
+    "topic": "Analogi figural",
+    "prompt": "Manakah gambar untuk melengkapi analogi posisi titik ini?",
+    "explanation": "Perubahan pertama adalah pencerminan kiri–kanan. Jika titik awal ada di kanan bawah, pencerminannya berada di kiri bawah.",
+    "options": [
+      { "id": "o1", "text": "Titik di sudut kiri bawah" },
+      { "id": "o2", "text": "Titik di sudut kanan bawah" },
+      { "id": "o3", "text": "Titik di sudut kiri atas" },
+      { "id": "o4", "text": "Titik di sudut kanan atas" },
+      { "id": "o5", "text": "Titik di tengah" }
+    ],
+    "correctOptionId": "o1",
+    "figure": {
+      "src": "/questions/analogy-mirror.png",
+      "alt": "Pasangan pertama menunjukkan titik di sudut kiri atas lalu di kanan atas. Pasangan kedua diawali titik di sudut kanan bawah."
+    }
+  },
+  {
+    "id": "tiu-033",
+    "category": "TIU",
+    "topic": "Penalaran matriks",
+    "prompt": "Lengkapi sel kanan bawah pada matriks bentuk.",
+    "explanation": "Tiap baris menggunakan bentuk yang sama. Kolom kiri menampilkan satu bentuk, sedangkan kolom kanan menampilkan dua.",
+    "options": [
+      { "id": "o1", "text": "Dua lingkaran" },
+      { "id": "o2", "text": "Satu lingkaran" },
+      { "id": "o3", "text": "Tiga lingkaran" },
+      { "id": "o4", "text": "Dua persegi" },
+      { "id": "o5", "text": "Satu segitiga" }
+    ],
+    "correctOptionId": "o1",
+    "figure": {
+      "src": "/questions/matrix-count.png",
+      "alt": "Matriks 2 × 2. Baris pertama berisi satu persegi dan dua persegi. Baris kedua berisi satu lingkaran dan sel kosong."
+    }
+  },
+  {
+    "id": "tiu-034",
+    "category": "TIU",
+    "topic": "Penalaran matriks",
+    "prompt": "Lengkapi sel kosong pada matriks arah panah.",
+    "explanation": "Arah panah berubah 90° searah jarum jam dari kiri ke kanan di setiap baris. Di baris bawah, kanan berubah menjadi bawah.",
+    "options": [
+      { "id": "o1", "text": "Bawah" },
+      { "id": "o2", "text": "Kiri" },
+      { "id": "o3", "text": "Atas" },
+      { "id": "o4", "text": "Kanan" },
+      { "id": "o5", "text": "Kiri atas" }
+    ],
+    "correctOptionId": "o1",
+    "figure": {
+      "src": "/questions/matrix-rotation.png",
+      "alt": "Matriks 2 × 2. Baris atas berisi panah kiri dan panah atas. Baris bawah dimulai dengan panah kanan, lalu sel kosong."
+    }
+  },
+  {
+    "id": "tiu-035",
+    "category": "TIU",
+    "topic": "Penalaran matriks",
+    "prompt": "Bentuk apa yang muncul di sel kosong apabila pola gabungan mengikuti baris atas?",
+    "explanation": "Kolom ketiga menggabungkan isi kolom pertama dan kedua pada baris yang sama. Baris bawah menggabungkan lingkaran dan segitiga.",
+    "options": [
+      { "id": "o1", "text": "Satu lingkaran dan satu segitiga" },
+      { "id": "o2", "text": "Dua lingkaran" },
+      { "id": "o3", "text": "Dua segitiga" },
+      { "id": "o4", "text": "Satu persegi dan satu segitiga" },
+      { "id": "o5", "text": "Satu lingkaran dan satu persegi" }
+    ],
+    "correctOptionId": "o1",
+    "figure": {
+      "src": "/questions/matrix-union.png",
+      "alt": "Matriks 2 × 3. Baris atas berisi persegi, lingkaran, lalu persegi dan lingkaran. Baris bawah berisi lingkaran, segitiga, dan sel kosong."
+    }
+  }
+]
