@@ -1,0 +1,1386 @@
+[
+  {
+    "id": "gabungan-twk-1",
+    "mode": "practice",
+    "category": "TWK",
+    "combinedTopics": true,
+    "title": "Gabungan TWK 1",
+    "questions": [
+      {
+        "id": "twk-gabungan-01",
+        "category": "TWK",
+        "topic": "Empat Konsensus Kebangsaan",
+        "prompt": "Wilayah kota ingin mengatur pengelolaan pasar sesuai kondisi setempat. Prinsip mana yang sesuai dengan otonomi dalam NKRI?",
+        "explanation": "Otonomi memberi ruang penyesuaian terhadap kebutuhan lokal dalam pembagian kewenangan negara kesatuan.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"Seluruh aturan pasar hanya dapat ditentukan oleh pedagang."},
+          {"id":"o2","text":"Pemerintah kota dapat mengabaikan aturan nasional jika pasar ramai."},
+          {"id":"o3","text":"Kewenangan kota otomatis berpindah ke negara tetangga jika pasar berada di pesisir."},
+          {"id":"o4","text":"Pemerintah kota dapat menyesuaikan pelaksanaan sesuai kewenangannya dalam kerangka hukum nasional."},
+          {"id":"o5","text":"Pemerintah kota harus membentuk kewarganegaraan sendiri untuk mengelola pasar."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-02",
+        "category": "TWK",
+        "topic": "Empat Konsensus Kebangsaan",
+        "prompt": "Dalam musyawarah warga, usulan peserta yang lebih muda belum dipertimbangkan. Tindakan mana yang paling mencerminkan sila keempat?",
+        "explanation": "Musyawarah memberi ruang bagi alasan dari semua peserta sebelum keputusan bersama diambil.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"Minta peserta menjelaskan usulannya dan nilai pilihan bersama berdasarkan alasan serta dampaknya."},
+          {"id":"o2","text":"Ulangi keputusan pengurus agar rapat lebih singkat."},
+          {"id":"o3","text":"Tunda pembahasan sampai pengusul lebih tua."},
+          {"id":"o4","text":"Tolak usulan karena belum mendapat dukungan kelompok terbesar."},
+          {"id":"o5","text":"Masukkan usulan ke catatan tanpa mendiskusikan isinya."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-03",
+        "category": "TWK",
+        "topic": "Empat Konsensus Kebangsaan",
+        "prompt": "Apa peran Bhinneka Tunggal Ika ketika sekolah merancang perayaan lintas komunitas?",
+        "explanation": "Persatuan dapat diwujudkan melalui tujuan bersama yang tetap menghargai keberagaman.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"Mengganti semua nama tradisi dengan nama yang sama."},
+          {"id":"o2","text":"Membatasi kerja sama pada peserta dengan latar yang identik."},
+          {"id":"o3","text":"Membangun kegiatan bersama sambil memberi ruang bagi tradisi setiap komunitas."},
+          {"id":"o4","text":"Menetapkan satu tradisi wajib agar penyelenggaraan seragam."},
+          {"id":"o5","text":"Menentukan jadwal berdasarkan jumlah pengikut tiap tradisi saja."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-07",
+        "category": "TWK",
+        "topic": "Nasionalisme",
+        "prompt": "Tim pemuda ingin memperkenalkan kerajinan lokal melalui katalog daring. Langkah mana yang paling menunjukkan nasionalisme bertanggung jawab?",
+        "explanation": "Kebanggaan atas karya Indonesia dapat ditunjukkan dengan atribusi, pemberian konteks, dan penghormatan kepada pembuatnya.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"Cantumkan asal kerajinan, beri kredit pada perajin, dan jelaskan nilai serta cara merawat produknya."},
+          {"id":"o2","text":"Beri nama asing pada karya dan hilangkan asal pembuatnya."},
+          {"id":"o3","text":"Tulis bahwa seluruh teknik kerajinan hanya ditemukan di satu daerah tanpa pemeriksaan."},
+          {"id":"o4","text":"Berikan kredit hanya kepada pemilik situs yang memuat katalog."},
+          {"id":"o5","text":"Unggah foto perajin tanpa persetujuan untuk membuktikan keaslian."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-08",
+        "category": "TWK",
+        "topic": "Nasionalisme",
+        "prompt": "Siswa dua wilayah membandingkan kondisi sekolah dalam program pertukaran. Kegiatan mana yang paling memperkuat rasa kebangsaan?",
+        "explanation": "Kolaborasi lintas wilayah memperkuat solidaritas sambil membuka ruang memahami perbedaan kebutuhan.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"Membatasi percakapan pada siswa yang sudah saling mengenal."},
+          {"id":"o2","text":"Menolak temuan yang memperlihatkan ketimpangan fasilitas."},
+          {"id":"o3","text":"Menyusun proyek bersama yang menggabungkan gagasan dari kedua wilayah untuk menyelesaikan masalah yang mereka hadapi."},
+          {"id":"o4","text":"Membuat peringkat wilayah berdasarkan fasilitas sekolah saja."},
+          {"id":"o5","text":"Menganggap kebiasaan dari satu wilayah harus diterapkan ke semua sekolah."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-09",
+        "category": "TWK",
+        "topic": "Nasionalisme",
+        "prompt": "Sebuah pameran mengklaim seluruh penemuan tim merupakan hasil satu institusi Indonesia, padahal ada beberapa mitra. Apa tindakan yang tepat?",
+        "explanation": "Representasi prestasi nasional yang dapat dibanggakan memerlukan pengakuan yang jujur terhadap kontribusi.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"Tahan informasi tentang kolaborasi agar prestasi nasional tampak lebih besar."},
+          {"id":"o2","text":"Cabut seluruh informasi tentang tim Indonesia."},
+          {"id":"o3","text":"Sebut semua mitra memiliki kontribusi sama tanpa meninjau bukti."},
+          {"id":"o4","text":"Pilih nama institusi yang paling dikenal untuk dicantumkan sendiri."},
+          {"id":"o5","text":"Perbaiki atribusi dan jelaskan secara akurat sumbangan tim Indonesia serta mitranya."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-13",
+        "category": "TWK",
+        "topic": "Integritas",
+        "prompt": "Tim menerima hasil pengukuran yang lebih baik dari target, tetapi satu alat ternyata salah pengaturan. Apa tindakan yang paling menjaga integritas?",
+        "explanation": "Hasil harus mencerminkan pengukuran yang dapat diuji dan perubahan perlu didokumentasikan.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"Perkirakan angka pengganti tanpa mengulang pengukuran."},
+          {"id":"o2","text":"Ubah target supaya hasil awal terlihat masuk akal."},
+          {"id":"o3","text":"Tandai hasil terdampak, lakukan pengukuran ulang, dan gunakan angka yang bisa dipertanggungjawabkan."},
+          {"id":"o4","text":"Gunakan angka awal karena sesuai harapan tim."},
+          {"id":"o5","text":"Hapus catatan tentang pengaturan alat agar laporan lebih ringkas."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-14",
+        "category": "TWK",
+        "topic": "Integritas",
+        "prompt": "Seorang penyusun rekap diminta menaruh satu biaya di dua program karena keduanya memperoleh manfaat. Apa respons yang paling tepat?",
+        "explanation": "Catatan yang tepat menjaga biaya dapat ditelusuri dan mencegah jumlah dilaporkan dua kali.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"Masukkan seluruh biaya pada kedua program agar manfaat terlihat setara."},
+          {"id":"o2","text":"Hapus bukti biaya setelah rekap dikirim."},
+          {"id":"o3","text":"Tunda pencatatan sampai biaya tidak lagi diperiksa."},
+          {"id":"o4","text":"Pilih satu program berdasarkan angka capaian yang diinginkan."},
+          {"id":"o5","text":"Catat biaya sesuai ketentuan alokasi dan jelaskan pembagiannya tanpa menggandakan total."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-15",
+        "category": "TWK",
+        "topic": "Integritas",
+        "prompt": "Pengelola lomba menerima karya setelah tenggat dari peserta yang ia kenal. Semua peserta sudah menerima aturan waktu yang sama. Apa yang harus dilakukan?",
+        "explanation": "Konsistensi pada aturan yang telah diumumkan mencegah hubungan pribadi menentukan perlakuan.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"Mintalah peserta lain menarik karya agar penambahan tidak terlihat."},
+          {"id":"o2","text":"Terapkan ketentuan tenggat yang sama dan dokumentasikan keputusan sesuai prosedur."},
+          {"id":"o3","text":"Catat karya sebagai tepat waktu karena identitas peserta sudah diketahui."},
+          {"id":"o4","text":"Terima karya dengan mengubah waktu sistem."},
+          {"id":"o5","text":"Terapkan tenggat hanya bagi peserta yang belum terkenal."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-19",
+        "category": "TWK",
+        "topic": "Bela Negara",
+        "prompt": "Sekolah memiliki rencana evakuasi yang belum disosialisasikan kepada guru pengganti. Apa yang paling tepat dilakukan?",
+        "explanation": "Kesiapsiagaan membutuhkan informasi yang dapat dipakai setiap orang sebelum muncul keadaan darurat.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"Biarkan guru baru mengikuti peserta ketika alarm berbunyi."},
+          {"id":"o2","text":"Sampaikan rute hanya kepada guru tetap agar instruksi lebih singkat."},
+          {"id":"o3","text":"Tunda pengarahan sampai terjadi gangguan nyata."},
+          {"id":"o4","text":"Berikan rute yang belum diperiksa agar ada petunjuk sementara."},
+          {"id":"o5","text":"Bagikan rute resmi, titik kumpul, dan peran guru pengganti sebelum kegiatan dimulai."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-20",
+        "category": "TWK",
+        "topic": "Bela Negara",
+        "prompt": "Sebuah taman kota memasang peringatan bahwa satu area ditutup sementara untuk pemeriksaan struktur. Apa perilaku yang menunjukkan tanggung jawab warga?",
+        "explanation": "Menghormati pembatasan keselamatan melindungi diri dan pengguna fasilitas umum lainnya.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"Sebarkan klaim area aman karena belum ada kecelakaan."},
+          {"id":"o2","text":"Hormati pembatasan dan laporkan jika penghalang atau tanda peringatan rusak."},
+          {"id":"o3","text":"Gunakan area yang ditutup ketika petugas tidak terlihat."},
+          {"id":"o4","text":"Pindahkan penghalang agar rute berjalan lebih singkat."},
+          {"id":"o5","text":"Ajak pengunjung mencoba struktur untuk menguji apakah masih kuat."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-21",
+        "category": "TWK",
+        "topic": "Bela Negara",
+        "prompt": "Relawan kesehatan hendak membagikan air minum setelah kegiatan lapangan terganggu. Apa cara yang paling mendukung keselamatan umum?",
+        "explanation": "Koordinasi dan keamanan pasokan membuat bantuan bermanfaat dan mengurangi risiko tambahan.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"Utamakan penerima yang paling dekat dengan pengurus."},
+          {"id":"o2","text":"Bagikan persediaan hingga habis di satu titik tanpa memeriksa lokasi lain."},
+          {"id":"o3","text":"Gunakan air yang sudah terbuka karena terlihat tidak keruh."},
+          {"id":"o4","text":"Gunakan pasokan yang aman, catat distribusi, dan ikuti prioritas dari petugas yang mengoordinasikan bantuan."},
+          {"id":"o5","text":"Gunakan pasokan apa pun tanpa informasi asalnya agar pembagian cepat."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-25",
+        "category": "TWK",
+        "topic": "Bahasa Indonesia",
+        "prompt": "Kalimat mana yang benar dalam penggunaan koma setelah keterangan pembuka berupa anak kalimat?",
+        "explanation": "Koma memisahkan anak kalimat pembuka Setelah pendaftaran ditutup dari induk kalimatnya.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"Setelah pendaftaran ditutup panitia memeriksa seluruh berkas."},
+          {"id":"o2","text":"Setelah pendaftaran ditutup, panitia memeriksa seluruh berkas."},
+          {"id":"o3","text":"Setelah pendaftaran ditutup panitia, memeriksa seluruh berkas."},
+          {"id":"o4","text":"Setelah, pendaftaran ditutup panitia memeriksa seluruh berkas."},
+          {"id":"o5","text":"Setelah pendaftaran ditutup panitia memeriksa, seluruh berkas."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-26",
+        "category": "TWK",
+        "topic": "Bahasa Indonesia",
+        "prompt": "Pilih bentuk baku yang melengkapi kalimat “Panitia harus menjelaskan … penilaian kepada peserta.”",
+        "explanation": "Kata baku kriteria digunakan untuk menyatakan ukuran atau dasar penilaian.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"kritéria"},
+          {"id":"o2","text":"kreteria"},
+          {"id":"o3","text":"kritera"},
+          {"id":"o4","text":"kriteria"},
+          {"id":"o5","text":"kriteriya"}
+        ]
+      },
+      {
+        "id": "twk-gabungan-27",
+        "category": "TWK",
+        "topic": "Bahasa Indonesia",
+        "prompt": "Pilih perincian yang memiliki bentuk kata sejajar.",
+        "explanation": "Ketiga unsur berbentuk verba aktif berimbuhan me-, sehingga struktur perincian sejajar.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"memeriksa bukti, mencatat temuan, dan menyusun usulan"},
+          {"id":"o2","text":"memeriksa bukti, pencatatan temuan, dan menyusun usulan"},
+          {"id":"o3","text":"pemeriksaan bukti, mencatat temuan, dan menyusun usulan"},
+          {"id":"o4","text":"memeriksa bukti, mencatat temuan, dan penyusunan usulan"},
+          {"id":"o5","text":"pemeriksaan bukti, pencatatan temuan, dan menyusun usulan"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gabungan-twk-2",
+    "mode": "practice",
+    "category": "TWK",
+    "combinedTopics": true,
+    "title": "Gabungan TWK 2",
+    "questions": [
+      {
+        "id": "twk-gabungan-04",
+        "category": "TWK",
+        "topic": "Empat Konsensus Kebangsaan",
+        "prompt": "Warga tidak setuju dengan isi surat edaran yang membatasi kegiatan mereka. Apa sikap yang paling sesuai dengan prinsip negara hukum?",
+        "explanation": "Negara hukum menuntut dasar kewenangan yang dapat diperiksa serta penyelesaian sengketa melalui mekanisme yang berlaku.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"Terima edaran semata-mata karena ditandatangani orang yang dikenal."},
+          {"id":"o2","text":"Ganti isi surat edaran secara pribadi lalu sebarkan versi baru."},
+          {"id":"o3","text":"Abaikan semua aturan sampai isi edaran diubah."},
+          {"id":"o4","text":"Tetapkan sanksi sendiri bagi orang yang menerbitkannya."},
+          {"id":"o5","text":"Periksa dasar kewenangan edaran dan ajukan keberatan melalui mekanisme yang sah."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-05",
+        "category": "TWK",
+        "topic": "Empat Konsensus Kebangsaan",
+        "prompt": "Rencana pembangunan balai komunitas menyisakan dana untuk memperbaiki akses masuk. Pilihan mana yang paling mencerminkan sila kelima?",
+        "explanation": "Keadilan sosial mempertimbangkan kebutuhan agar hasil pembangunan dapat diakses secara layak.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"Serahkan pilihan kepada kelompok pengguna dengan kemampuan membayar tertinggi."},
+          {"id":"o2","text":"Utamakan hambatan akses yang paling nyata dan jelaskan kriteria pembagian anggaran."},
+          {"id":"o3","text":"Bagi anggaran berdasarkan urutan orang yang mengajukan usul."},
+          {"id":"o4","text":"Gunakan dana hanya untuk bagian yang paling mudah difoto."},
+          {"id":"o5","text":"Tunda seluruh perbaikan sampai semua jenis kebutuhan sama persis."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-06",
+        "category": "TWK",
+        "topic": "Empat Konsensus Kebangsaan",
+        "prompt": "Unit layanan menemukan dua kelompok memakai bahasa ibu berbeda dan menerima informasi yang tidak setara. Pendekatan mana yang menjaga persatuan dalam keberagaman?",
+        "explanation": "Informasi inti bersama menjaga kesetaraan layanan dan dukungan pemahaman mengakomodasi perbedaan bahasa.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"Minta semua kelompok menerjemahkan aturan resmi secara terpisah tanpa rujukan."},
+          {"id":"o2","text":"Ganti aturan bagi setiap kelompok menurut bahasa ibu mereka."},
+          {"id":"o3","text":"Hilangkan saluran tanya jawab agar perbedaan bahasa tidak terlihat."},
+          {"id":"o4","text":"Gunakan informasi inti yang sama dalam bahasa penghubung dan sediakan bantuan pemahaman sesuai kebutuhan."},
+          {"id":"o5","text":"Publikasikan informasi lebih awal kepada kelompok yang bahasanya paling banyak digunakan."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-10",
+        "category": "TWK",
+        "topic": "Nasionalisme",
+        "prompt": "Warga ingin memanfaatkan bangunan lama untuk ruang belajar. Apa keputusan yang paling menjaga warisan bersama?",
+        "explanation": "Pemeliharaan warisan dapat berjalan bersama pemanfaatan yang bertanggung jawab dan partisipatif.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"Gunakan nama bangunan untuk promosi tanpa rencana perawatan."},
+          {"id":"o2","text":"Kaji nilai sejarah, libatkan masyarakat, dan rancang pemanfaatan yang menjaga bagian penting bangunan."},
+          {"id":"o3","text":"Ubah seluruh bangunan sebelum memeriksa bagian bersejarahnya."},
+          {"id":"o4","text":"Tutup bangunan selamanya agar masyarakat tidak dapat mempelajarinya."},
+          {"id":"o5","text":"Pindahkan artefak ke rumah pengurus untuk mengurangi pengawasan."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-11",
+        "category": "TWK",
+        "topic": "Nasionalisme",
+        "prompt": "Kelompok relawan kota menawarkan pelatihan kepada wilayah yang akses internetnya terbatas. Pendekatan mana yang mencerminkan solidaritas kebangsaan?",
+        "explanation": "Solidaritas lintas wilayah memperhatikan kebutuhan konkret dan membuat partisipasi dapat dijangkau.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"Pilih peserta menurut asal daerah relawan."},
+          {"id":"o2","text":"Syaratkan warga pindah lokasi untuk dapat mengikuti pelatihan."},
+          {"id":"o3","text":"Tentukan seluruh agenda tanpa menghubungi pihak setempat."},
+          {"id":"o4","text":"Tanyakan kebutuhan setempat dan siapkan format luring yang bisa dikelola bersama warga."},
+          {"id":"o5","text":"Gunakan aplikasi daring yang sama tanpa menilai koneksi."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-12",
+        "category": "TWK",
+        "topic": "Nasionalisme",
+        "prompt": "Penyelenggara lomba membuat piala dari bahan lokal. Langkah mana yang menghubungkan kebanggaan lokal dengan tanggung jawab terhadap kepentingan umum?",
+        "explanation": "Dukungan pada kegiatan ekonomi lokal tetap perlu menjaga kelestarian, mutu, dan proses yang adil.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"Pilih sumber bahan yang sah dan berkelanjutan serta transparan dalam menentukan pemasok."},
+          {"id":"o2","text":"Beli apa pun yang berlabel lokal tanpa mempertimbangkan mutu dan asal."},
+          {"id":"o3","text":"Hindari mencatat pemasok agar keputusan lebih cepat."},
+          {"id":"o4","text":"Naikkan biaya untuk mendukung pemasok yang memiliki hubungan pribadi."},
+          {"id":"o5","text":"Abaikan batas pelestarian karena bahannya berasal dari wilayah sendiri."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-16",
+        "category": "TWK",
+        "topic": "Integritas",
+        "prompt": "Seorang bendahara menerima tawaran potongan pribadi jika memakai dana organisasi untuk membeli barang dari pemasok tertentu. Apa langkah yang paling tepat?",
+        "explanation": "Dana organisasi harus dikelola untuk kepentingan organisasi dan bebas dari keuntungan pribadi yang memengaruhi pilihan.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"Pisahkan penerima potongan dari dokumen pembelian."},
+          {"id":"o2","text":"Pilih pemasok itu dan mintalah kerahasiaan transaksi."},
+          {"id":"o3","text":"Ubah harga yang dicatat untuk menutup nilai potongan."},
+          {"id":"o4","text":"Tolak manfaat pribadi dan periksa penawaran melalui proses pembelian yang transparan."},
+          {"id":"o5","text":"Terima potongan selama organisasi masih mendapat barang."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-17",
+        "category": "TWK",
+        "topic": "Integritas",
+        "prompt": "Dua penandatangan hendak menyetujui notulensi yang tidak memuat keberatan sebagaimana disampaikan saat rapat. Apa yang tepat?",
+        "explanation": "Dokumentasi yang jujur mencerminkan proses dan memberi dasar pertanggungjawaban atas keputusan.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"Minta notulensi diperbaiki untuk merekam keputusan serta keberatan sebelum disetujui."},
+          {"id":"o2","text":"Tandatangani catatan agar rapat cepat ditutup."},
+          {"id":"o3","text":"Hapus nama peserta yang menyampaikan keberatan."},
+          {"id":"o4","text":"Biarkan ringkasan memuat hasil yang hanya disepakati pengurus."},
+          {"id":"o5","text":"Sampaikan keberatan di luar catatan dan nyatakan tidak pernah ada perbedaan dalam rapat."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-18",
+        "category": "TWK",
+        "topic": "Integritas",
+        "prompt": "Kamu menerima draf laporan berisi nama seorang staf sebagai penanggung jawab pekerjaan yang sebenarnya kamu lakukan. Apa tindakan terbaik?",
+        "explanation": "Atribusi yang tepat memberi pengakuan dan membuat pihak yang bertanggung jawab dapat dikenali.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"Biarkan versi terbit dulu dan ubah diam-diam setelah diperiksa."},
+          {"id":"o2","text":"Hapus semua informasi tanggung jawab dari laporan."},
+          {"id":"o3","text":"Perbaiki atribusi berdasarkan pembagian tugas yang sebenarnya dan beri tahu staf terkait."},
+          {"id":"o4","text":"Pertahankan nama staf agar draf tidak perlu diperbarui."},
+          {"id":"o5","text":"Tambahkan nama lebih banyak orang agar salah atribusi tidak tampak."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-22",
+        "category": "TWK",
+        "topic": "Bela Negara",
+        "prompt": "Seorang peserta kegiatan mendapatkan dua versi instruksi penutupan jalur menuju gedung. Apa yang sebaiknya dilakukan sebelum memberi tahu orang lain?",
+        "explanation": "Informasi keselamatan perlu diperiksa melalui kanal yang berwenang sebelum diteruskan.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"Hubungi pengelola jalur untuk memastikan instruksi terbaru dan teruskan informasi yang terverifikasi."},
+          {"id":"o2","text":"Bagikan kedua versi dan minta orang memilih sendiri."},
+          {"id":"o3","text":"Ikuti versi yang dikirim lebih dulu tanpa mencari pembaruan."},
+          {"id":"o4","text":"Buang semua pesan sehingga tidak ada yang mendapat arahan."},
+          {"id":"o5","text":"Tentukan jalur sendiri dari perkiraan jarak paling pendek."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-23",
+        "category": "TWK",
+        "topic": "Bela Negara",
+        "prompt": "Komunitas menyusun rencana tindakan jika ruang serbaguna menjadi tempat istirahat pengungsi sementara. Apa kontribusi warga yang tepat?",
+        "explanation": "Kesiapan bersama melibatkan kebutuhan nyata, peran yang jelas, dan koordinasi dengan pihak berwenang.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"Tetapkan penggunaan gedung secara sepihak sebelum mendapat persetujuan."},
+          {"id":"o2","text":"Simpan seluruh informasi rencana agar hanya panitia yang tahu cara mengaksesnya."},
+          {"id":"o3","text":"Inventaris kebutuhan, tentukan pembagian peran yang disetujui, dan koordinasikan persiapan dengan pengelola."},
+          {"id":"o4","text":"Datangkan barang tanpa mengetahui ketersediaan tempat."},
+          {"id":"o5","text":"Atur biaya masuk bagi peserta berdasarkan jumlah barang bawaan."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-24",
+        "category": "TWK",
+        "topic": "Bela Negara",
+        "prompt": "Kamu mengetahui penggunaan fasilitas publik terganggu karena seseorang melepas perangkat peringatan. Apa langkah yang tepat?",
+        "explanation": "Melapor secara faktual dari posisi aman membantu pemulihan fasilitas dan menjaga keselamatan bersama.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"Pasang kembali perangkat tanpa mengetahui cara kerjanya."},
+          {"id":"o2","text":"Tuduh orang tertentu di media sosial sebelum meninjau faktanya."},
+          {"id":"o3","text":"Tunggu gangguan berikutnya karena peringatan belum dibutuhkan saat ini."},
+          {"id":"o4","text":"Hentikan seluruh kegiatan dengan tindakan sendiri tanpa berkoordinasi."},
+          {"id":"o5","text":"Jaga jarak dari potensi bahaya, beri tahu pengelola, dan sampaikan lokasi serta kondisi dengan faktual."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-28",
+        "category": "TWK",
+        "topic": "Bahasa Indonesia",
+        "prompt": "Bagaimana penulisan yang tepat ketika dari menunjukkan tempat asal dan dikirim merupakan verba pasif?",
+        "explanation": "Imbuhan di- dirangkaikan pada dikirim, sedangkan kata depan dari ditulis terpisah.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"Akun itu di-kirim darialamat resmi."},
+          {"id":"o2","text":"Akun itu di kirim dari-alamat resmi."},
+          {"id":"o3","text":"Akun itu dikirim dari alamat resmi."},
+          {"id":"o4","text":"Akun itu di kirim dari alamat resmi."},
+          {"id":"o5","text":"Akun itu dikirim darialamat resmi."}
+        ]
+      },
+      {
+        "id": "twk-gabungan-29",
+        "category": "TWK",
+        "topic": "Bahasa Indonesia",
+        "prompt": "Baca pemberitahuan ini. “Peminjaman koleksi dipindah ke gedung B pada Kamis. Pengembalian tetap dapat dilakukan di gedung A.” Di mana pengunjung bisa meminjam koleksi pada Kamis?",
+        "explanation": "Pemberitahuan menyatakan bahwa kegiatan peminjaman dipindah ke gedung B, sedangkan gedung A tetap menerima pengembalian.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"Gedung A"},
+          {"id":"o2","text":"Kedua gedung tanpa pembatasan"},
+          {"id":"o3","text":"Di luar gedung A dan B"},
+          {"id":"o4","text":"Loket pengembalian di gedung A"},
+          {"id":"o5","text":"Gedung B"}
+        ]
+      },
+      {
+        "id": "twk-gabungan-30",
+        "category": "TWK",
+        "topic": "Bahasa Indonesia",
+        "prompt": "Sebuah paragraf menyebut antrean dibagi menurut jenis layanan, petunjuk ditempel di pintu, dan petugas membantu pemohon memilih loket. Apa gagasan pokoknya?",
+        "explanation": "Semua rincian mendukung satu tujuan, yaitu membantu pemohon menuju layanan yang tepat.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"Pemisahan loket membuat petugas tidak perlu membantu pemohon."},
+          {"id":"o2","text":"Penataan antrean memudahkan pemohon menemukan layanan yang sesuai."},
+          {"id":"o3","text":"Semua petugas loket dipindahkan ke pintu."},
+          {"id":"o4","text":"Pemohon harus membaca semua petunjuk sebelum datang."},
+          {"id":"o5","text":"Antrean hanya tersedia bagi salah satu jenis layanan."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gabungan-tiu-1",
+    "mode": "practice",
+    "category": "TIU",
+    "combinedTopics": true,
+    "title": "Gabungan TIU 1",
+    "questions": [
+      {
+        "id": "tiu-gabungan-01",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Semua pengelola laboratorium diberi pelatihan keselamatan. Sebagian peserta pelatihan itu juga petugas malam. Kesimpulan yang dapat dipastikan tentang petugas malam adalah …",
+        "explanation": "Premis kedua menyatakan irisan antara peserta pelatihan dan petugas malam. Hubungan petugas malam dengan kelompok pengelola belum ditentukan.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"Tidak ada petugas malam yang menjadi pengelola laboratorium."},
+          {"id":"o2","text":"Semua pengelola laboratorium bertugas malam."},
+          {"id":"o3","text":"Ada petugas malam yang pasti tidak mengikuti pelatihan keselamatan."},
+          {"id":"o4","text":"Ada petugas malam yang mengikuti pelatihan keselamatan."},
+          {"id":"o5","text":"Semua petugas malam adalah pengelola laboratorium."}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-02",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Berkas boleh dipublikasikan hanya jika sudah melalui tinjauan. Berkas Q belum melalui tinjauan. Apa yang dapat disimpulkan?",
+        "explanation": "Tinjauan merupakan syarat perlu untuk publikasi. Tanpa tinjauan, izin untuk memublikasikan belum terpenuhi.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"Berkas Q belum boleh dipublikasikan."},
+          {"id":"o2","text":"Berkas Q pasti sudah dipublikasikan sebelumnya."},
+          {"id":"o3","text":"Berkas Q boleh dipublikasikan asal berukuran kecil."},
+          {"id":"o4","text":"Berkas Q tidak perlu disimpan."},
+          {"id":"o5","text":"Berkas Q pasti ditolak saat ditinjau."}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-03",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Di rak terdapat buku Merah, Hijau, Kuning, dan Biru. Merah berada di kiri Hijau. Kuning tepat di kanan Hijau. Biru tepat di kiri Merah. Buku mana yang berada paling dekat dengan kanan rak?",
+        "explanation": "Rangkaian yang memenuhi semua syarat dari kiri ke kanan adalah Biru, Merah, Hijau, Kuning.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"Biru"},
+          {"id":"o2","text":"Hijau dan Biru"},
+          {"id":"o3","text":"Kuning"},
+          {"id":"o4","text":"Hijau"},
+          {"id":"o5","text":"Merah"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-04",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Petugas 1 dan 2 bergantian pada dua loket untuk sesi pagi dan siang. Petugas 1 bekerja di loket A pada pagi hari. Pada siang hari, masing-masing harus pindah loket. Siapa yang menjaga loket A pada siang hari?",
+        "explanation": "Petugas 2 pagi hari berada di loket B. Aturan pindah loket menempatkannya di loket A pada siang hari.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"Petugas 1"},
+          {"id":"o2","text":"Keduanya"},
+          {"id":"o3","text":"Tidak ada petugas"},
+          {"id":"o4","text":"Tidak dapat diketahui"},
+          {"id":"o5","text":"Petugas 2"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-05",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Pusat layanan mengecek lima pekan dengan jam buka serupa. Dalam empat pekan, loket pengambilan lebih ramai daripada loket pendaftaran menjelang tutup. Prediksi apa yang paling masuk akal untuk pekan berikutnya?",
+        "explanation": "Empat dari lima pengamatan mendukung kecenderungan bersyarat pada waktu yang sama. Bukti belum menjamin pola akan selalu terjadi.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"Loket pengambilan pasti lebih ramai di setiap jam."},
+          {"id":"o2","text":"Jika kondisi serupa, loket pengambilan cenderung lebih ramai menjelang tutup."},
+          {"id":"o3","text":"Loket pendaftaran pasti kosong menjelang tutup."},
+          {"id":"o4","text":"Kedua loket akan selalu tepat sama ramai."},
+          {"id":"o5","text":"Jam buka pasti menyebabkan perbedaan tersebut."}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-11",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Harga alat Rp320.000. Toko memberi potongan Rp24.000, lalu cashback 5% dari harga setelah potongan. Berapa rupiah biaya bersih setelah cashback?",
+        "explanation": "Harga setelah potongan Rp296.000. Cashback 5% × Rp296.000 = Rp14.800. Biaya bersih Rp281.200.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"Rp296.000"},
+          {"id":"o2","text":"Rp304.000"},
+          {"id":"o3","text":"Rp305.200"},
+          {"id":"o4","text":"Rp281.200"},
+          {"id":"o5","text":"Rp280.000"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-12",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Sebuah tabung berisi 3/5 kapasitasnya. Setelah 18 liter dikeluarkan, tabung terisi 2/5 kapasitas. Berapa kapasitas tabung?",
+        "explanation": "Selisih isinya 3/5 − 2/5 = 1/5 kapasitas. Lima kali 18 liter menghasilkan 90 liter.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"90 liter"},
+          {"id":"o2","text":"36 liter"},
+          {"id":"o3","text":"54 liter"},
+          {"id":"o4","text":"60 liter"},
+          {"id":"o5","text":"108 liter"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-13",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Lengkapi deret 2, 9, 6, 13, 18, 17, 54, …. Apa suku kedelapannya?",
+        "explanation": "Suku ganjil berturut-turut 2, 6, 18, dan 54, masing-masing dikali tiga. Suku genap 9, 13, dan 17 bertambah empat, jadi suku berikutnya 21.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"58"},
+          {"id":"o2","text":"162"},
+          {"id":"o3","text":"21"},
+          {"id":"o4","text":"19"},
+          {"id":"o5","text":"23"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-14",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Satu kereta bergerak 72 km/jam. Berapa jarak yang ditempuh dalam 45 detik dengan kecepatan tetap?",
+        "explanation": "Konversi 72 km/jam menjadi 20 m/detik. Jarak dalam 45 detik adalah 20 × 45 = 900 m.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"720 m"},
+          {"id":"o2","text":"810 m"},
+          {"id":"o3","text":"1.080 m"},
+          {"id":"o4","text":"3.240 m"},
+          {"id":"o5","text":"900 m"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-15",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Sembilan orang mengemas 270 kotak dalam 5 jam. Jika setiap orang bekerja dengan laju yang sama, berapa kotak yang dapat dikemas enam orang dalam 4 jam?",
+        "explanation": "Laju satu orang 270 ÷ (9 × 5) = 6 kotak per jam. Enam orang selama empat jam mengemas 6 × 6 × 4 = 144 kotak.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"216"},
+          {"id":"o2","text":"144"},
+          {"id":"o3","text":"120"},
+          {"id":"o4","text":"135"},
+          {"id":"o5","text":"180"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-21",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Lengkapi panel terakhir dengan arah panah yang mengikuti pola putaran bergantian.",
+        "explanation": "Perubahan searah jarum jam bergantian 45° dan 90°. Setelah panah mengarah ke bawah, putaran berikutnya 90° menuju kiri.",
+        "correctOptionId": "o4",
+        "figure": {"src":"/questions/gabungan-figural-01.png","alt":"Dari kiri ke kanan, empat panah mengarah ke atas, kanan atas, kanan bawah, lalu bawah. Panel terakhir kosong."},
+        "options": [
+          {"id":"o1","text":"bawah"},
+          {"id":"o2","text":"kanan"},
+          {"id":"o3","text":"atas"},
+          {"id":"o4","text":"kiri"},
+          {"id":"o5","text":"kiri atas"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-22",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Di mana letak titik yang melanjutkan pola perpindahan pada gambar?",
+        "explanation": "Titik bergerak searah jarum jam dengan jarak bergantian satu dan dua posisi di sepanjang tepi. Setelah kanan bawah, dua langkah membawanya ke kiri bawah.",
+        "correctOptionId": "o1",
+        "figure": {"src":"/questions/gabungan-figural-02.png","alt":"Posisi titik dari kiri ke kanan: kiri atas, atas, kanan, kanan bawah. Kotak terakhir kosong."},
+        "options": [
+          {"id":"o1","text":"kiri bawah"},
+          {"id":"o2","text":"bawah"},
+          {"id":"o3","text":"kiri"},
+          {"id":"o4","text":"kanan bawah"},
+          {"id":"o5","text":"kanan atas"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-23",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Berapa jumlah lingkaran kosong pada panel berikutnya?",
+        "explanation": "Jumlah lingkaran kosong bertambah satu pada setiap panel. Setelah empat, panel berikutnya berisi lima.",
+        "correctOptionId": "o3",
+        "figure": {"src":"/questions/gabungan-figural-03.png","alt":"Empat panel pertama berisi satu, dua, tiga, lalu empat lingkaran kosong. Panel kelima kosong."},
+        "options": [
+          {"id":"o1","text":"3 lingkaran kosong"},
+          {"id":"o2","text":"6 lingkaran kosong"},
+          {"id":"o3","text":"5 lingkaran kosong"},
+          {"id":"o4","text":"4 lingkaran kosong"},
+          {"id":"o5","text":"5 lingkaran terisi"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-24",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Bentuk apa yang muncul berikutnya jika dua panel berurutan selalu memakai jenis bentuk yang sama?",
+        "explanation": "Dua belah ketupat diikuti dua persegi, lalu siklus tersebut mulai lagi. Isian seluruh bentuk tetap terisi.",
+        "correctOptionId": "o5",
+        "figure": {"src":"/questions/gabungan-figural-04.png","alt":"Empat panel berurutan berisi belah ketupat terisi, belah ketupat terisi, persegi terisi, persegi terisi. Panel berikutnya kosong."},
+        "options": [
+          {"id":"o1","text":"persegi terisi"},
+          {"id":"o2","text":"lingkaran terisi"},
+          {"id":"o3","text":"belah ketupat kosong"},
+          {"id":"o4","text":"persegi kosong"},
+          {"id":"o5","text":"belah ketupat terisi"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-25",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Apa isi kolom terakhir jika aturan jumlah di kedua baris sama?",
+        "explanation": "Kolom terakhir berisi jumlah bentuk pada dua kolom awal. Baris bawah memiliki dua lingkaran di setiap kolom awal sehingga hasilnya empat lingkaran.",
+        "correctOptionId": "o2",
+        "figure": {"src":"/questions/gabungan-figural-05.png","alt":"Baris atas: satu segitiga, dua segitiga, tiga segitiga. Baris bawah: dua lingkaran, dua lingkaran, lalu sel kosong."},
+        "options": [
+          {"id":"o1","text":"1 lingkaran"},
+          {"id":"o2","text":"4 lingkaran"},
+          {"id":"o3","text":"2 lingkaran"},
+          {"id":"o4","text":"3 lingkaran"},
+          {"id":"o5","text":"4 segitiga"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gabungan-tiu-2",
+    "mode": "practice",
+    "category": "TIU",
+    "combinedTopics": true,
+    "title": "Gabungan TIU 2",
+    "questions": [
+      {
+        "id": "tiu-gabungan-06",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Pergantian istilah pada formulir diikuti penurunan kesalahan pengisian dalam satu pekan. Data cuaca dan volume pemohon belum diperiksa. Apa simpulan yang paling tepat?",
+        "explanation": "Hubungan waktu mendukung dugaan awal. Untuk memastikan sebab, perlu melihat faktor lain serta bukti pembanding.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"Seluruh formulir dengan istilah lama pasti menimbulkan kesalahan."},
+          {"id":"o2","text":"Satu pekan cukup untuk membuktikan keberhasilan pada setiap lokasi."},
+          {"id":"o3","text":"Karena faktor lain belum diperiksa, perubahan istilah pasti tidak berpengaruh."},
+          {"id":"o4","text":"Perubahan istilah mungkin membantu, dan pengaruh faktor lain masih perlu diperiksa."},
+          {"id":"o5","text":"Perubahan istilah pasti satu-satunya penyebab."}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-07",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Untuk menerima penghargaan, seseorang harus menyelesaikan tugas dan menyerahkan laporan. Rina menyerahkan laporan tetapi belum menyelesaikan tugas. Apa kesimpulannya?",
+        "explanation": "Aturan menggunakan kata dan. Satu syarat yang terpenuhi belum cukup jika tugas masih belum selesai.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"Rina belum memenuhi persyaratan penghargaan."},
+          {"id":"o2","text":"Rina memenuhi semua persyaratan."},
+          {"id":"o3","text":"Rina tidak pernah menerima tugas."},
+          {"id":"o4","text":"Laporan Rina pasti tidak benar."},
+          {"id":"o5","text":"Penghargaan pasti sudah diberikan kepada Rina."}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-08",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Dalam sebuah jadwal, Asri hadir Selasa atau Rabu, tepat satu hari. Gani memilih hari yang berbeda dari Asri. Jika diketahui Gani hadir Selasa, kapan Asri hadir?",
+        "explanation": "Dari dua pilihan, Selasa sudah digunakan Gani dan hari keduanya harus berbeda. Asri hadir Rabu.",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"Asri tidak hadir"},
+          {"id":"o2","text":"Tidak ada informasi untuk menentukan hari Asri"},
+          {"id":"o3","text":"Rabu"},
+          {"id":"o4","text":"Selasa"},
+          {"id":"o5","text":"Keduanya bersama pada Selasa"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-09",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Semua dokumen kategori R masuk lemari baja. Sebagian isi lemari baja berbentuk peta. Pernyataan mana yang mungkin, tetapi belum dapat dipastikan?",
+        "explanation": "Peta yang tersimpan di lemari baja mungkin termasuk kategori R. Premis belum menghubungkan kedua kelompok itu secara langsung.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"Semua dokumen kategori R berada di lemari baja."},
+          {"id":"o2","text":"Ada isi lemari baja yang berbentuk peta."},
+          {"id":"o3","text":"Tidak ada peta di lemari baja."},
+          {"id":"o4","text":"Semua dokumen kategori R berada di luar lemari baja."},
+          {"id":"o5","text":"Sebagian dokumen kategori R berbentuk peta."}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-10",
+        "category": "TIU",
+        "topic": "Penalaran Verbal",
+        "prompt": "Sesi A selalu sebelum B. Sesi C selalu setelah A. B dan C boleh bertukar urutan. Jika hanya ada tiga sesi, sesi mana yang selalu pertama?",
+        "explanation": "Baik B maupun C harus sesudah A. Karena hanya ketiganya yang dijadwalkan, A pasti paling awal.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"Posisi pertama tidak bisa ditentukan"},
+          {"id":"o2","text":"A"},
+          {"id":"o3","text":"B"},
+          {"id":"o4","text":"C"},
+          {"id":"o5","text":"B atau C"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-16",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Tiga paket dan dua amplop beratnya 14 kg. Setiap amplop beratnya 1 kg dan semua paket sama berat. Berapa berat dua paket?",
+        "explanation": "Setelah berat dua amplop dikurangi, tiga paket berbobot 12 kg. Dua paket berbobot 2 × 4 = 8 kg.",
+        "correctOptionId": "o4",
+        "options": [
+          {"id":"o1","text":"9 kg"},
+          {"id":"o2","text":"10 kg"},
+          {"id":"o3","text":"12 kg"},
+          {"id":"o4","text":"8 kg"},
+          {"id":"o5","text":"6 kg"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-17",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Rata-rata empat nilai adalah 78. Satu peserta baru memperoleh nilai 88. Berapa rata-rata kelima nilai?",
+        "explanation": "Jumlah empat nilai awal 4 × 78 = 312. Tambahkan 88 dan bagi lima, sehingga rata-ratanya 80.",
+        "correctOptionId": "o1",
+        "options": [
+          {"id":"o1","text":"80"},
+          {"id":"o2","text":"76"},
+          {"id":"o3","text":"78"},
+          {"id":"o4","text":"82"},
+          {"id":"o5","text":"83"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-18",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Sisi persegi 14 cm. Persegi panjang berkeliling sama dengan persegi tersebut dan memiliki panjang 18 cm. Berapa luas persegi panjang?",
+        "explanation": "Keliling persegi 56 cm. Panjang ditambah lebar persegi panjang 28 cm, jadi lebarnya 10 cm. Luasnya 18 × 10 = 180 cm².",
+        "correctOptionId": "o3",
+        "options": [
+          {"id":"o1","text":"196 cm²"},
+          {"id":"o2","text":"252 cm²"},
+          {"id":"o3","text":"180 cm²"},
+          {"id":"o4","text":"144 cm²"},
+          {"id":"o5","text":"162 cm²"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-19",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Kapasitas ruangan naik dari 240 menjadi 276 orang, kemudian berkurang 15 orang karena perbaikan. Berapa persentase kenaikan akhir terhadap kapasitas awal?",
+        "explanation": "Kapasitas akhir 276 − 15 = 261, naik 21 dari 240. Persentasenya 21 ÷ 240 × 100% = 8,75%.",
+        "correctOptionId": "o5",
+        "options": [
+          {"id":"o1","text":"6,25%"},
+          {"id":"o2","text":"7,5%"},
+          {"id":"o3","text":"10%"},
+          {"id":"o4","text":"15%"},
+          {"id":"o5","text":"8,75%"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-20",
+        "category": "TIU",
+        "topic": "Kemampuan Numerik",
+        "prompt": "Sisa pembagian 43 dan 67 oleh suatu bilangan bulat positif sama. Bilangan itu lebih besar dari 8 dan kurang dari 14. Berapa bilangannya?",
+        "explanation": "Jika sisanya sama, selisih 67 − 43 = 24 harus habis dibagi bilangan tersebut. Dari 9 sampai 13, hanya 12 yang membagi 24.",
+        "correctOptionId": "o2",
+        "options": [
+          {"id":"o1","text":"13"},
+          {"id":"o2","text":"12"},
+          {"id":"o3","text":"9"},
+          {"id":"o4","text":"10"},
+          {"id":"o5","text":"11"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-26",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Apa yang mengisi sel kanan bawah jika perubahan kanan mengikuti baris atas?",
+        "explanation": "Dari kiri ke kanan, jumlah bertambah satu dan isian yang semula terisi menjadi kosong. Dua belah ketupat terisi berubah menjadi tiga belah ketupat kosong.",
+        "correctOptionId": "o4",
+        "figure": {"src":"/questions/gabungan-figural-06.png","alt":"Baris atas: satu persegi terisi, dua persegi kosong. Baris bawah: dua belah ketupat terisi dan satu sel kosong."},
+        "options": [
+          {"id":"o1","text":"3 belah ketupat terisi"},
+          {"id":"o2","text":"3 persegi kosong"},
+          {"id":"o3","text":"4 belah ketupat kosong"},
+          {"id":"o4","text":"3 belah ketupat kosong"},
+          {"id":"o5","text":"2 belah ketupat kosong"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-27",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Gunakan perubahan arah dari pasangan pertama untuk melengkapi pasangan kedua.",
+        "explanation": "Dari kanan atas ke kiri bawah adalah putaran 180°. Memutar panah yang mengarah ke kiri sebesar 180° menghasilkan arah kanan.",
+        "correctOptionId": "o1",
+        "figure": {"src":"/questions/gabungan-figural-07.png","alt":"Pasangan pertama memperlihatkan panah kanan atas lalu kiri bawah. Pasangan kedua dimulai dengan panah kiri."},
+        "options": [
+          {"id":"o1","text":"kanan"},
+          {"id":"o2","text":"kiri"},
+          {"id":"o3","text":"atas"},
+          {"id":"o4","text":"bawah"},
+          {"id":"o5","text":"kanan bawah"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-28",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Perubahan titik pada tiap pasangan berlangsung di sisi horizontal yang sama. Di mana posisi titik terakhir?",
+        "explanation": "Titik berpindah dari sudut ke tengah sisi horizontal yang sama. Dari sudut kiri bawah, hasilnya tengah sisi bawah.",
+        "correctOptionId": "o3",
+        "figure": {"src":"/questions/gabungan-figural-08.png","alt":"Pasangan pertama: titik di sudut kiri atas, lalu di tengah sisi atas. Pasangan kedua diawali titik di sudut kiri bawah."},
+        "options": [
+          {"id":"o1","text":"sudut kiri atas"},
+          {"id":"o2","text":"tengah sisi kiri"},
+          {"id":"o3","text":"tengah sisi bawah"},
+          {"id":"o4","text":"sudut kanan bawah"},
+          {"id":"o5","text":"tengah sisi atas"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-29",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Pilih panel berikutnya dengan memperhatikan bentuk, jumlah, dan isiannya.",
+        "explanation": "Pola bentuk berkelompok dua panel sejenis. Dalam kelompok berikutnya, satu bentuk kosong diikuti dua bentuk terisi. Setelah satu segitiga kosong, muncul dua segitiga terisi.",
+        "correctOptionId": "o5",
+        "figure": {"src":"/questions/gabungan-figural-09.png","alt":"Empat panel terlihat: dua lingkaran terisi, satu persegi kosong, dua persegi terisi, satu segitiga kosong. Panel kelima kosong."},
+        "options": [
+          {"id":"o1","text":"satu segitiga kosong"},
+          {"id":"o2","text":"dua persegi terisi"},
+          {"id":"o3","text":"dua segitiga kosong"},
+          {"id":"o4","text":"tiga segitiga terisi"},
+          {"id":"o5","text":"dua segitiga terisi"}
+        ]
+      },
+      {
+        "id": "tiu-gabungan-30",
+        "category": "TIU",
+        "topic": "Penalaran Figural",
+        "prompt": "Terapkan perubahan arah dari pasangan pertama pada panah yang mengarah ke kanan.",
+        "explanation": "Panah pertama mengarah ke atas lalu diputar 90° berlawanan arah jarum jam menjadi kiri. Putaran yang sama mengubah arah kanan menjadi atas.",
+        "correctOptionId": "o2",
+        "figure": {"src":"/questions/gabungan-figural-10.png","alt":"Pasangan pertama memuat panah atas lalu panah kiri. Pasangan kedua diawali panah kanan."},
+        "options": [
+          {"id":"o1","text":"kiri atas"},
+          {"id":"o2","text":"atas"},
+          {"id":"o3","text":"bawah"},
+          {"id":"o4","text":"kiri"},
+          {"id":"o5","text":"kanan"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gabungan-tkp-1",
+    "mode": "practice",
+    "category": "TKP",
+    "combinedTopics": true,
+    "title": "Gabungan TKP 1",
+    "questions": [
+      {
+        "id": "tkp-gabungan-01",
+        "category": "TKP",
+        "topic": "Pelayanan Publik",
+        "prompt": "Petugas menerima permintaan mengirim pengumuman hasil dalam format yang dapat dibaca aplikasi pembaca layar. Apa tindakan yang paling tepat?",
+        "explanation": "Pelayanan yang tepat menjaga akses, akurasi informasi, dan prosedur yang dapat diikuti pemohon. Konfirmasi apakah pemohon bisa mengakses berkas dan perbarui format penerbitan berikutnya.",
+        "options": [
+          {"id":"o1","text":"Sediakan versi teks terstruktur yang memuat informasi hasil yang sama.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, konfirmasi apakah pemohon bisa mengakses berkas dan perbarui format penerbitan berikutnya."},
+          {"id":"o2","text":"Bacakan hasil melalui saluran resmi dengan persetujuan pemohon.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o3","text":"Arahkan pemohon untuk meminta orang lain membaca tangkapan layar.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o4","text":"Tolak permintaan karena pengumuman sudah diterbitkan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o5","text":"Sediakan versi teks terstruktur yang memuat informasi hasil yang sama. Konfirmasi apakah pemohon bisa mengakses berkas dan perbarui format penerbitan berikutnya.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-02",
+        "category": "TKP",
+        "topic": "Pelayanan Publik",
+        "prompt": "Seorang warga menghubungi layanan untuk mengubah jadwal, tetapi petugas menemukan bahwa perubahan hanya dapat dilakukan sampai hari ini. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Pelayanan yang tepat menjaga akses, akurasi informasi, dan prosedur yang dapat diikuti pemohon. Bantu warga menyelesaikan perubahan dan menyimpan konfirmasinya.",
+        "options": [
+          {"id":"o1","text":"Minta warga menelepon kembali besok tanpa menyebut batas waktu.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o2","text":"Ubah jadwal melalui akun warga tanpa persetujuan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o3","text":"Jelaskan batas waktu dan cek slot yang dapat diubah melalui prosedur resmi. Bantu warga menyelesaikan perubahan dan menyimpan konfirmasinya.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o4","text":"Jelaskan batas waktu dan cek slot yang dapat diubah melalui prosedur resmi.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, bantu warga menyelesaikan perubahan dan menyimpan konfirmasinya."},
+          {"id":"o5","text":"Kirim panduan perubahan jadwal yang berlaku.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-03",
+        "category": "TKP",
+        "topic": "Pelayanan Publik",
+        "prompt": "Warga datang mengambil dokumen yang menurut pelacakan sudah siap, tetapi loket belum menerima bundelnya. Pilihan mana yang paling sesuai?",
+        "explanation": "Pelayanan yang tepat menjaga akses, akurasi informasi, dan prosedur yang dapat diikuti pemohon. Tawarkan pilihan pengambilan atau pengiriman resmi yang dapat dipastikan setelah dokumen ditemukan.",
+        "options": [
+          {"id":"o1","text":"Cocokkan nomor dokumen dengan unit penerbit sambil memberi tahu warga tentang perbedaan status. Tawarkan pilihan pengambilan atau pengiriman resmi yang dapat dipastikan setelah dokumen ditemukan.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o2","text":"Cocokkan nomor dokumen dengan unit penerbit sambil memberi tahu warga tentang perbedaan status.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, tawarkan pilihan pengambilan atau pengiriman resmi yang dapat dipastikan setelah dokumen ditemukan."},
+          {"id":"o3","text":"Catat nomor warga agar dapat dihubungi kembali.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o4","text":"Minta warga memeriksa status yang sama secara berkala.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o5","text":"Tandai dokumen sudah diambil agar antrean bisa ditutup.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-06",
+        "category": "TKP",
+        "topic": "Jejaring Kerja",
+        "prompt": "Tiga kantor menyusun kalender pelatihan, tetapi belum ada yang menghitung ketersediaan pengajar bersama. Pilihan mana yang paling sesuai?",
+        "explanation": "Koordinasi yang efektif melibatkan pihak yang memiliki informasi atau kewenangan dan memperjelas tindak lanjutnya. Sepakati pemilik kalender bersama dan cara menyetujui perubahan.",
+        "options": [
+          {"id":"o1","text":"Petakan jadwal pengajar dan kebutuhan tiap kantor dalam satu pertemuan.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, sepakati pemilik kalender bersama dan cara menyetujui perubahan."},
+          {"id":"o2","text":"Minta setiap kantor mengirim jadwal yang diinginkan.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o3","text":"Terbitkan jadwal satu kantor lalu minta kantor lain menyesuaikan.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o4","text":"Gunakan nama pengajar pada semua sesi tanpa konfirmasi.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o5","text":"Petakan jadwal pengajar dan kebutuhan tiap kantor dalam satu pertemuan. Sepakati pemilik kalender bersama dan cara menyetujui perubahan.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-07",
+        "category": "TKP",
+        "topic": "Jejaring Kerja",
+        "prompt": "Sebuah komunitas ingin memberi masukan pada panduan layanan, tetapi unit penyusun hanya berkomunikasi melalui bagian humas. Apa tindakan yang paling tepat?",
+        "explanation": "Koordinasi yang efektif melibatkan pihak yang memiliki informasi atau kewenangan dan memperjelas tindak lanjutnya. Atur cara menyampaikan tanggapan bersama serta waktu umpan balik bagi komunitas.",
+        "options": [
+          {"id":"o1","text":"Arahkan komunitas menghubungi setiap penulis secara pribadi.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o2","text":"Sampaikan bahwa semua masukan diterima tanpa membicarakannya dengan penyusun.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o3","text":"Sampaikan tujuan masukan kepada humas dan minta jalur pembahasan dengan penyusun. Atur cara menyampaikan tanggapan bersama serta waktu umpan balik bagi komunitas.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o4","text":"Sampaikan tujuan masukan kepada humas dan minta jalur pembahasan dengan penyusun.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, atur cara menyampaikan tanggapan bersama serta waktu umpan balik bagi komunitas."},
+          {"id":"o5","text":"Kumpulkan pertanyaan komunitas untuk diteruskan.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-11",
+        "category": "TKP",
+        "topic": "Sosial Budaya",
+        "prompt": "Sesi pembekalan memakai contoh yang mengandaikan semua peserta tumbuh di kota besar. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Respons yang inklusif mempertimbangkan kebutuhan dan konteks peserta agar kesempatan berpartisipasi tetap setara. Uji penjelasan tersebut dengan peserta dari beberapa latar sebelum pembekalan berikutnya.",
+        "options": [
+          {"id":"o1","text":"Undang peserta memberi contoh dari lingkungan mereka dan perbarui materi agar konteksnya beragam.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, uji penjelasan tersebut dengan peserta dari beberapa latar sebelum pembekalan berikutnya."},
+          {"id":"o2","text":"Jelaskan istilah perkotaan yang paling penting.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o3","text":"Pertahankan contoh lama dan minta peserta menyesuaikan diri.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o4","text":"Menilai peserta lebih rendah karena tidak mengenal konteks perkotaan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o5","text":"Undang peserta memberi contoh dari lingkungan mereka dan perbarui materi agar konteksnya beragam. Uji penjelasan tersebut dengan peserta dari beberapa latar sebelum pembekalan berikutnya.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-12",
+        "category": "TKP",
+        "topic": "Sosial Budaya",
+        "prompt": "Museum ingin menampilkan teks pengantar dalam bahasa daerah, tetapi penyusun mengabaikan variasi yang digunakan narasumber. Pilihan mana yang paling sesuai?",
+        "explanation": "Respons yang inklusif mempertimbangkan kebutuhan dan konteks peserta agar kesempatan berpartisipasi tetap setara. Sertakan penjelasan variasi yang relevan agar pengunjung memahami konteksnya.",
+        "options": [
+          {"id":"o1","text":"Pilih variasi satu penutur karena prosesnya paling cepat.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o2","text":"Nyatakan variasi lain keliru tanpa mempertimbangkan penggunaannya.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o3","text":"Bahas makna dengan para penutur yang terlibat sebelum memilih bentuk teks. Sertakan penjelasan variasi yang relevan agar pengunjung memahami konteksnya.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o4","text":"Bahas makna dengan para penutur yang terlibat sebelum memilih bentuk teks.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, sertakan penjelasan variasi yang relevan agar pengunjung memahami konteksnya."},
+          {"id":"o5","text":"Tahan cetakan sampai satu penutur memeriksa teks.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-13",
+        "category": "TKP",
+        "topic": "Sosial Budaya",
+        "prompt": "Penyelenggara ingin menetapkan kelompok berdasarkan kemampuan, tetapi beberapa peserta menilai kemampuan dari aksen masing-masing. Apa tindakan yang paling tepat?",
+        "explanation": "Respons yang inklusif mempertimbangkan kebutuhan dan konteks peserta agar kesempatan berpartisipasi tetap setara. Jelaskan penggunaan ukuran itu dan pastikan pembagian tidak mengikuti stereotip aksen.",
+        "options": [
+          {"id":"o1","text":"Susun ukuran kemampuan yang dapat diamati dari tugas. Jelaskan penggunaan ukuran itu dan pastikan pembagian tidak mengikuti stereotip aksen.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o2","text":"Susun ukuran kemampuan yang dapat diamati dari tugas.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, jelaskan penggunaan ukuran itu dan pastikan pembagian tidak mengikuti stereotip aksen."},
+          {"id":"o3","text":"Minta semua peserta mengisi formulir pengalaman.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o4","text":"Biarkan penilaian aksen menjadi salah satu kriteria.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o5","text":"Pisahkan peserta berdasar asal dialek tanpa menilai kemampuannya.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-16",
+        "category": "TKP",
+        "topic": "Adaptasi Teknologi",
+        "prompt": "Aplikasi laporan menampilkan template terbaru, tetapi pengguna masih menyimpan salinan luring versi lama. Apa tindakan yang paling tepat?",
+        "explanation": "Penggunaan teknologi yang bertanggung jawab memeriksa dampak perubahan dan memastikan hasil tetap akurat serta dapat diakses. Periksa bahwa informasi penting tetap tersimpan dan perbarui rujukan untuk pengguna.",
+        "options": [
+          {"id":"o1","text":"Tentukan cara mengenali versi resmi dan migrasikan contoh berkas melalui alur yang disetujui.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, periksa bahwa informasi penting tetap tersimpan dan perbarui rujukan untuk pengguna."},
+          {"id":"o2","text":"Kirim template terbaru melalui kanal resmi.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o3","text":"Terima semua versi tanpa mengecek perbedaan isian.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o4","text":"Hapus salinan pengguna dari perangkat mereka tanpa persetujuan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o5","text":"Tentukan cara mengenali versi resmi dan migrasikan contoh berkas melalui alur yang disetujui. Periksa bahwa informasi penting tetap tersimpan dan perbarui rujukan untuk pengguna.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-17",
+        "category": "TKP",
+        "topic": "Adaptasi Teknologi",
+        "prompt": "Gambar petunjuk di halaman layanan membutuhkan data yang besar untuk diunduh. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Penggunaan teknologi yang bertanggung jawab memeriksa dampak perubahan dan memastikan hasil tetap akurat serta dapat diakses. Cek keterbacaan di ponsel dengan koneksi terbatas dan perbaiki jika masih sulit.",
+        "options": [
+          {"id":"o1","text":"Kirim gambar penuh dengan kualitas lebih tinggi ke semua pengguna.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o2","text":"Hapus seluruh informasi yang bisa dibaca tanpa mengunduh gambar.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o3","text":"Buat versi ringan dan pertahankan teks yang memuat langkah penting. Cek keterbacaan di ponsel dengan koneksi terbatas dan perbaiki jika masih sulit.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o4","text":"Buat versi ringan dan pertahankan teks yang memuat langkah penting.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, cek keterbacaan di ponsel dengan koneksi terbatas dan perbaiki jika masih sulit."},
+          {"id":"o5","text":"Tambahkan versi teks pada satu bagian yang paling sering dibaca.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-21",
+        "category": "TKP",
+        "topic": "Profesionalisme",
+        "prompt": "Kamu menemukan satu catatan kunjungan disimpan pada tanggal yang salah sebelum laporan mingguan disusun. Pilihan mana yang paling sesuai?",
+        "explanation": "Tindakan profesional memakai informasi terverifikasi dan menjaga keputusan dapat dipertanggungjawabkan. Dokumentasikan alasan koreksi dan pastikan rekap memakai tanggal yang tepat.",
+        "options": [
+          {"id":"o1","text":"Verifikasi tanggal sebenarnya dengan bukti kunjungan dan koreksi catatan.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, dokumentasikan alasan koreksi dan pastikan rekap memakai tanggal yang tepat."},
+          {"id":"o2","text":"Tandai catatan agar diperiksa sebelum laporan.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o3","text":"Pertahankan tanggal karena kesalahan terlihat kecil.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o4","text":"Ubah tanggal tanpa jejak untuk membuat target mingguan tercapai.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o5","text":"Verifikasi tanggal sebenarnya dengan bukti kunjungan dan koreksi catatan. Dokumentasikan alasan koreksi dan pastikan rekap memakai tanggal yang tepat.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-22",
+        "category": "TKP",
+        "topic": "Profesionalisme",
+        "prompt": "Pekerjaan analisis belum pernah ditinjau, tetapi hasilnya diminta untuk keputusan sore ini. Apa tindakan yang paling tepat?",
+        "explanation": "Tindakan profesional memakai informasi terverifikasi dan menjaga keputusan dapat dipertanggungjawabkan. Minta peninjauan yang diperlukan dan beri jadwal pembaruan kepada pengambil keputusan.",
+        "options": [
+          {"id":"o1","text":"Tunda jawaban tanpa memberi tahu pengguna hasil.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o2","text":"Jelaskan bahwa analisis sudah disetujui agar keputusan segera diambil.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o3","text":"Sampaikan status analisis dan pisahkan temuan yang dapat dipastikan dari dugaan. Minta peninjauan yang diperlukan dan beri jadwal pembaruan kepada pengambil keputusan.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o4","text":"Sampaikan status analisis dan pisahkan temuan yang dapat dipastikan dari dugaan.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, minta peninjauan yang diperlukan dan beri jadwal pembaruan kepada pengambil keputusan."},
+          {"id":"o5","text":"Kirim ringkasan dengan label sementara.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-23",
+        "category": "TKP",
+        "topic": "Profesionalisme",
+        "prompt": "Satu rekan meminta salinan laporan lengkap untuk keperluan di luar tugasnya. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Tindakan profesional memakai informasi terverifikasi dan menjaga keputusan dapat dipertanggungjawabkan. Tawarkan bagian informasi yang boleh diberikan dan catat penggunaan melalui saluran resmi.",
+        "options": [
+          {"id":"o1","text":"Periksa kewenangan dan kebutuhan sebelum memberikan akses. Tawarkan bagian informasi yang boleh diberikan dan catat penggunaan melalui saluran resmi.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o2","text":"Periksa kewenangan dan kebutuhan sebelum memberikan akses.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, tawarkan bagian informasi yang boleh diberikan dan catat penggunaan melalui saluran resmi."},
+          {"id":"o3","text":"Arahkan rekan mengajukan permintaan ke pengelola.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o4","text":"Kirim sebagian dokumen berdasarkan penilaian pribadi tanpa memeriksa izin.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o5","text":"Berikan seluruh dokumen melalui akun pribadi.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-26",
+        "category": "TKP",
+        "topic": "Antiradikalisme",
+        "prompt": "Peserta diskusi menerima pesan yang meminta mereka menandai anggota dengan pandangan berbeda untuk dikeluarkan dari pertemuan. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Respons yang tepat mencegah pemaksaan atau pengucilan dan melindungi hak yang setara melalui mekanisme yang aman. Laporkan tekanan melalui mekanisme forum sambil menjaga identitas pihak terkait.",
+        "options": [
+          {"id":"o1","text":"Tolak penandaan berdasarkan pandangan dan tegakkan aturan partisipasi yang setara.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, laporkan tekanan melalui mekanisme forum sambil menjaga identitas pihak terkait."},
+          {"id":"o2","text":"Ingatkan bahwa peserta harus mengikuti tata tertib.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o3","text":"Pindahkan peserta yang ditandai ke ruang lain tanpa bertanya.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o4","text":"Kumpulkan identitas supaya kelompok tersebut bisa dikeluarkan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o5","text":"Tolak penandaan berdasarkan pandangan dan tegakkan aturan partisipasi yang setara. Laporkan tekanan melalui mekanisme forum sambil menjaga identitas pihak terkait.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-27",
+        "category": "TKP",
+        "topic": "Antiradikalisme",
+        "prompt": "Seseorang mengaitkan bantuan komunitas dengan kewajiban penerima mengikuti pernyataan keyakinan tertentu. Pilihan mana yang paling sesuai?",
+        "explanation": "Respons yang tepat mencegah pemaksaan atau pengucilan dan melindungi hak yang setara melalui mekanisme yang aman. Koordinasikan penanganan tekanan dan beri tahu penerima cara menyampaikan keberatan secara aman.",
+        "options": [
+          {"id":"o1","text":"Biarkan penerima menandatangani agar bantuan dapat segera dibagikan.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o2","text":"Tolak bantuan bagi warga yang memilih tidak menyatakan dukungan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o3","text":"Pisahkan pemberian bantuan dari dukungan pribadi dan gunakan kriteria kebutuhan yang sah. Koordinasikan penanganan tekanan dan beri tahu penerima cara menyampaikan keberatan secara aman.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o4","text":"Pisahkan pemberian bantuan dari dukungan pribadi dan gunakan kriteria kebutuhan yang sah.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, koordinasikan penanganan tekanan dan beri tahu penerima cara menyampaikan keberatan secara aman."},
+          {"id":"o5","text":"Tunda pembagian sampai syarat disampaikan secara tertulis.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gabungan-tkp-2",
+    "mode": "practice",
+    "category": "TKP",
+    "combinedTopics": true,
+    "title": "Gabungan TKP 2",
+    "questions": [
+      {
+        "id": "tkp-gabungan-04",
+        "category": "TKP",
+        "topic": "Pelayanan Publik",
+        "prompt": "Pemberi layanan menemukan beberapa pemohon membaca jam tutup di kartu lama yang masih dibagikan. Apa tindakan yang paling tepat?",
+        "explanation": "Pelayanan yang tepat menjaga akses, akurasi informasi, dan prosedur yang dapat diikuti pemohon. Hubungi pemohon yang terdampak jika memungkinkan dan perbarui semua sumber informasi.",
+        "options": [
+          {"id":"o1","text":"Tempel pengumuman jam baru di loket.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o2","text":"Pertahankan sebagian kartu lama sampai stok habis.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o3","text":"Gunakan jam berbeda secara diam-diam untuk pemohon yang membawa kartu lama.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o4","text":"Sampaikan jam yang berlaku dan tarik kartu lama dari titik pembagian. Hubungi pemohon yang terdampak jika memungkinkan dan perbarui semua sumber informasi.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o5","text":"Sampaikan jam yang berlaku dan tarik kartu lama dari titik pembagian.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, hubungi pemohon yang terdampak jika memungkinkan dan perbarui semua sumber informasi."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-05",
+        "category": "TKP",
+        "topic": "Pelayanan Publik",
+        "prompt": "Salah satu pemohon mencari prosedur untuk mendampingi orang lain yang kesulitan mengurus dokumen sendiri. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Pelayanan yang tepat menjaga akses, akurasi informasi, dan prosedur yang dapat diikuti pemohon. Tunjukkan langkah yang tetap dapat dilakukan oleh pemilik dokumen dan cara menyiapkan kuasa bila perlu.",
+        "options": [
+          {"id":"o1","text":"Ganti identitas pemohon dengan identitas pendamping agar proses cepat.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o2","text":"Jelaskan bentuk pendampingan dan persetujuan yang diperbolehkan. Tunjukkan langkah yang tetap dapat dilakukan oleh pemilik dokumen dan cara menyiapkan kuasa bila perlu.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o3","text":"Jelaskan bentuk pendampingan dan persetujuan yang diperbolehkan.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, tunjukkan langkah yang tetap dapat dilakukan oleh pemilik dokumen dan cara menyiapkan kuasa bila perlu."},
+          {"id":"o4","text":"Berikan tautan ke panduan pendampingan.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o5","text":"Minta pendamping mengisi semua data tanpa menjelaskan hak pemilik dokumen.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-08",
+        "category": "TKP",
+        "topic": "Jejaring Kerja",
+        "prompt": "Tim A menyimpan data awal dan tim B mengelola data terbaru. Keduanya diminta merangkum perkembangan program bersama. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Koordinasi yang efektif melibatkan pihak yang memiliki informasi atau kewenangan dan memperjelas tindak lanjutnya. Tentukan siapa yang menyusun dan meninjau ringkasan sebelum penyampaian.",
+        "options": [
+          {"id":"o1","text":"Sepakati unit acuan untuk setiap tahap data dan cocokkan variabel yang akan dibandingkan. Tentukan siapa yang menyusun dan meninjau ringkasan sebelum penyampaian.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o2","text":"Sepakati unit acuan untuk setiap tahap data dan cocokkan variabel yang akan dibandingkan.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, tentukan siapa yang menyusun dan meninjau ringkasan sebelum penyampaian."},
+          {"id":"o3","text":"Minta kedua tim mengirim data yang tersedia.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o4","text":"Gabungkan data tanpa menyelaraskan periode dan definisi.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o5","text":"Pilih angka yang berasal dari tim sendiri walau tahapnya berbeda.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-09",
+        "category": "TKP",
+        "topic": "Jejaring Kerja",
+        "prompt": "Mitra mengusulkan tempat tambahan untuk kegiatan yang dikelola dua koordinator wilayah. Pilihan mana yang paling sesuai?",
+        "explanation": "Koordinasi yang efektif melibatkan pihak yang memiliki informasi atau kewenangan dan memperjelas tindak lanjutnya. Sepakati peran di lokasi baru dan dampaknya pada lokasi lain sebelum mengumumkan.",
+        "options": [
+          {"id":"o1","text":"Teruskan usulan lokasi kepada kedua koordinator.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o2","text":"Janjikan tempat tambahan dengan mengandalkan lokasi lama.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o3","text":"Alihkan seluruh petugas tanpa membicarakan jadwal.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o4","text":"Pastikan kebutuhan tambahan serta kapasitas kedua koordinator. Sepakati peran di lokasi baru dan dampaknya pada lokasi lain sebelum mengumumkan.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o5","text":"Pastikan kebutuhan tambahan serta kapasitas kedua koordinator.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, sepakati peran di lokasi baru dan dampaknya pada lokasi lain sebelum mengumumkan."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-10",
+        "category": "TKP",
+        "topic": "Jejaring Kerja",
+        "prompt": "Seorang narahubung mengetahui hambatan lapangan tetapi tidak diundang ke rapat perubahan jadwal. Apa tindakan yang paling tepat?",
+        "explanation": "Koordinasi yang efektif melibatkan pihak yang memiliki informasi atau kewenangan dan memperjelas tindak lanjutnya. Pastikan keputusan akhir diteruskan dan dipahami oleh petugas terdampak.",
+        "options": [
+          {"id":"o1","text":"Nyatakan narahubung menyetujui perubahan tanpa meminta pendapatnya.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o2","text":"Undang narahubung atau minta ringkasan hambatan sebelum rapat. Pastikan keputusan akhir diteruskan dan dipahami oleh petugas terdampak.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o3","text":"Undang narahubung atau minta ringkasan hambatan sebelum rapat.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, pastikan keputusan akhir diteruskan dan dipahami oleh petugas terdampak."},
+          {"id":"o4","text":"Beri narahubung salinan rancangan jadwal.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o5","text":"Bahas hambatan hanya dari perkiraan rapat pusat.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-14",
+        "category": "TKP",
+        "topic": "Sosial Budaya",
+        "prompt": "Beberapa peserta konsultasi memerlukan waktu untuk membaca pertanyaan sebelum bersedia menanggapi. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Respons yang inklusif mempertimbangkan kebutuhan dan konteks peserta agar kesempatan berpartisipasi tetap setara. Berikan pilihan menanggapi secara bertahap agar semua peserta dapat berkontribusi.",
+        "options": [
+          {"id":"o1","text":"Sediakan jeda untuk membaca saat sesi berjalan.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o2","text":"Batasi waktu baca menjadi sama dengan kelompok tercepat.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o3","text":"Nilai peserta yang meminta waktu sebagai tidak serius.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o4","text":"Kirim pertanyaan lebih awal dalam format yang mudah diakses. Berikan pilihan menanggapi secara bertahap agar semua peserta dapat berkontribusi.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o5","text":"Kirim pertanyaan lebih awal dalam format yang mudah diakses.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, berikan pilihan menanggapi secara bertahap agar semua peserta dapat berkontribusi."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-15",
+        "category": "TKP",
+        "topic": "Sosial Budaya",
+        "prompt": "Seorang pedagang baru ingin bergabung dengan bazar, tetapi informasi syarat hanya beredar dalam kelompok warga lama. Pilihan mana yang paling sesuai?",
+        "explanation": "Respons yang inklusif mempertimbangkan kebutuhan dan konteks peserta agar kesempatan berpartisipasi tetap setara. Tinjau apakah ada penghalang lain bagi pendatang yang memenuhi kriteria.",
+        "options": [
+          {"id":"o1","text":"Tolak pedagang karena tidak mengikuti kelompok warga lama.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o2","text":"Publikasikan syarat dan alur yang dapat diakses semua calon pedagang. Tinjau apakah ada penghalang lain bagi pendatang yang memenuhi kriteria.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o3","text":"Publikasikan syarat dan alur yang dapat diakses semua calon pedagang.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, tinjau apakah ada penghalang lain bagi pendatang yang memenuhi kriteria."},
+          {"id":"o4","text":"Kirim salinan syarat kepada pedagang tersebut.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o5","text":"Bagikan informasi hanya kepada orang yang diperkenalkan warga lama.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-18",
+        "category": "TKP",
+        "topic": "Adaptasi Teknologi",
+        "prompt": "Sistem menerima file yang dibuat pada aplikasi lama tetapi kehilangan penomoran halaman setelah konversi. Pilihan mana yang paling sesuai?",
+        "explanation": "Penggunaan teknologi yang bertanggung jawab memeriksa dampak perubahan dan memastikan hasil tetap akurat serta dapat diakses. Atur konversi yang mempertahankan penomoran dan cek salinan final sebelum diterbitkan.",
+        "options": [
+          {"id":"o1","text":"Bandingkan tampilan awal dan hasil konversi dengan satu berkas uji. Atur konversi yang mempertahankan penomoran dan cek salinan final sebelum diterbitkan.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o2","text":"Bandingkan tampilan awal dan hasil konversi dengan satu berkas uji.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, atur konversi yang mempertahankan penomoran dan cek salinan final sebelum diterbitkan."},
+          {"id":"o3","text":"Beritahukan bahwa penomoran perlu diperiksa.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o4","text":"Edit angka halaman secara manual tanpa memeriksa susunan isi.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o5","text":"Nyatakan bahwa semua penomoran sudah benar meski belum dibuka.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-19",
+        "category": "TKP",
+        "topic": "Adaptasi Teknologi",
+        "prompt": "Tim menggunakan fitur pencarian yang menampilkan dokumen lama di atas versi terbaru. Apa tindakan yang paling tepat?",
+        "explanation": "Penggunaan teknologi yang bertanggung jawab memeriksa dampak perubahan dan memastikan hasil tetap akurat serta dapat diakses. Tandai versi resmi dengan jelas dan verifikasi pengalaman pencarian dari akun pengguna.",
+        "options": [
+          {"id":"o1","text":"Tambahkan tanggal versi ke judul dokumen terbaru.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o2","text":"Minta pengguna membuka semua hasil satu per satu.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o3","text":"Hapus versi historis yang masih wajib disimpan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o4","text":"Atur metadata versi dan periksa aturan urutan pada hasil pencarian. Tandai versi resmi dengan jelas dan verifikasi pengalaman pencarian dari akun pengguna.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o5","text":"Atur metadata versi dan periksa aturan urutan pada hasil pencarian.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, tandai versi resmi dengan jelas dan verifikasi pengalaman pencarian dari akun pengguna."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-20",
+        "category": "TKP",
+        "topic": "Adaptasi Teknologi",
+        "prompt": "Tautan satu formulir dibagikan dengan izin sunting kepada pengguna publik. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Penggunaan teknologi yang bertanggung jawab memeriksa dampak perubahan dan memastikan hasil tetap akurat serta dapat diakses. Pulihkan bagian terdampak sesuai prosedur serta beri tahu pihak yang perlu mengetahui perubahan.",
+        "options": [
+          {"id":"o1","text":"Sebarkan salinan respons pribadi untuk menunjukkan siapa yang menyunting.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o2","text":"Batasi izin ke pengisian yang dibutuhkan dan periksa riwayat perubahan. Pulihkan bagian terdampak sesuai prosedur serta beri tahu pihak yang perlu mengetahui perubahan.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o3","text":"Batasi izin ke pengisian yang dibutuhkan dan periksa riwayat perubahan.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, pulihkan bagian terdampak sesuai prosedur serta beri tahu pihak yang perlu mengetahui perubahan."},
+          {"id":"o4","text":"Ganti tautan publik dengan tautan yang sudah dibatasi.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o5","text":"Biarkan izin lama dan minta pengguna tidak menyunting.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-24",
+        "category": "TKP",
+        "topic": "Profesionalisme",
+        "prompt": "Sebuah kegiatan dijadwalkan ulang, tetapi anggaran pemesanan hanya berlaku untuk tanggal awal. Pilihan mana yang paling sesuai?",
+        "explanation": "Tindakan profesional memakai informasi terverifikasi dan menjaga keputusan dapat dipertanggungjawabkan. Pilih tindakan yang disetujui lalu dokumentasikan penyesuaian biaya atau jadwal.",
+        "options": [
+          {"id":"o1","text":"Tunda pembayaran sambil meminta kejelasan dari penyedia.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o2","text":"Bayar biaya tambahan tanpa menyebut perubahan jadwal.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o3","text":"Catat seolah-olah kegiatan tetap pada tanggal awal.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o4","text":"Periksa ketentuan pemesanan dan informasi perubahan dengan penanggung jawab. Pilih tindakan yang disetujui lalu dokumentasikan penyesuaian biaya atau jadwal.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o5","text":"Periksa ketentuan pemesanan dan informasi perubahan dengan penanggung jawab.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, pilih tindakan yang disetujui lalu dokumentasikan penyesuaian biaya atau jadwal."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-25",
+        "category": "TKP",
+        "topic": "Profesionalisme",
+        "prompt": "Kamu diminta memakai temuan dari laporan lain yang dirangkum tanpa keterangan konteks. Apa tindakan yang paling tepat?",
+        "explanation": "Tindakan profesional memakai informasi terverifikasi dan menjaga keputusan dapat dipertanggungjawabkan. Cantumkan rujukan serta jelaskan kesesuaian atau keterbatasannya untuk kebutuhan saat ini.",
+        "options": [
+          {"id":"o1","text":"Sajikan temuan itu sebagai hasil pemeriksaanmu sendiri.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o2","text":"Periksa laporan sumber dan batas kesimpulan yang masih berlaku. Cantumkan rujukan serta jelaskan kesesuaian atau keterbatasannya untuk kebutuhan saat ini.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o3","text":"Periksa laporan sumber dan batas kesimpulan yang masih berlaku.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, cantumkan rujukan serta jelaskan kesesuaian atau keterbatasannya untuk kebutuhan saat ini."},
+          {"id":"o4","text":"Gunakan temuan sebagai catatan awal dengan keterangan sementara.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o5","text":"Pindahkan ringkasan lama tanpa memeriksa kondisi penerapan.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-28",
+        "category": "TKP",
+        "topic": "Antiradikalisme",
+        "prompt": "Satu rekaman yang belum terverifikasi dipakai untuk mengajak warga mengganggu suatu pertemuan umum. Apa tindakan yang paling tepat?",
+        "explanation": "Respons yang tepat mencegah pemaksaan atau pengucilan dan melindungi hak yang setara melalui mekanisme yang aman. Arahkan keberatan melalui cara yang sah dan aman.",
+        "options": [
+          {"id":"o1","text":"Cegah penyebaran ajakan, periksa konteks rekaman, dan sampaikan ancaman kepada pihak yang berwenang. Arahkan keberatan melalui cara yang sah dan aman.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o2","text":"Cegah penyebaran ajakan, periksa konteks rekaman, dan sampaikan ancaman kepada pihak yang berwenang.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, arahkan keberatan melalui cara yang sah dan aman."},
+          {"id":"o3","text":"Tanyakan sumber rekaman kepada pengirim.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o4","text":"Teruskan rekaman tanpa memeriksa konteks agar orang lain menilai.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o5","text":"Bantu menghalangi peserta memasuki tempat pertemuan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-29",
+        "category": "TKP",
+        "topic": "Antiradikalisme",
+        "prompt": "Dalam diskusi warga, seseorang menggunakan rumor tentang suatu kelompok sebagai alasan untuk menolak semua keluhan dari kelompok itu. Bagaimana sebaiknya situasi ini ditangani?",
+        "explanation": "Respons yang tepat mencegah pemaksaan atau pengucilan dan melindungi hak yang setara melalui mekanisme yang aman. Pastikan setiap keluhan tetap diproses dan koreksi rumor jika terdapat bukti yang jelas.",
+        "options": [
+          {"id":"o1","text":"Minta pengusul menyampaikan sumber rumor sebelum melanjutkan.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o2","text":"Tunda penanganan semua keluhan kelompok tersebut.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."},
+          {"id":"o3","text":"Tutup keluhan berdasarkan identitas orang yang melapor.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o4","text":"Kembalikan pembahasan kepada fakta kasus dan aturan pengaduan yang sama. Pastikan setiap keluhan tetap diproses dan koreksi rumor jika terdapat bukti yang jelas.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o5","text":"Kembalikan pembahasan kepada fakta kasus dan aturan pengaduan yang sama.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, pastikan setiap keluhan tetap diproses dan koreksi rumor jika terdapat bukti yang jelas."}
+        ]
+      },
+      {
+        "id": "tkp-gabungan-30",
+        "category": "TKP",
+        "topic": "Antiradikalisme",
+        "prompt": "Panitia kelas menerima ancaman agar tidak memberi kesempatan bicara kepada seseorang karena pandangan yang ia pegang. Pilihan mana yang paling sesuai?",
+        "explanation": "Respons yang tepat mencegah pemaksaan atau pengucilan dan melindungi hak yang setara melalui mekanisme yang aman. Beri dukungan kepada orang yang diancam dan dokumentasikan penanganan secara terbatas.",
+        "options": [
+          {"id":"o1","text":"Sebarkan identitas orang itu untuk mengundang tekanan tambahan.","score":1,"explanation":"Pilihan ini mengabaikan hak, kewenangan, atau prosedur yang penting dalam situasi tersebut."},
+          {"id":"o2","text":"Utamakan keselamatan, gunakan jalur pelaporan, dan tegakkan kriteria giliran bicara berdasarkan perilaku. Beri dukungan kepada orang yang diancam dan dokumentasikan penanganan secara terbatas.","score":5,"explanation":"Pilihan ini menangani masalah utama dan memberi tindak lanjut sesuai situasi."},
+          {"id":"o3","text":"Utamakan keselamatan, gunakan jalur pelaporan, dan tegakkan kriteria giliran bicara berdasarkan perilaku.","score":4,"explanation":"Langkah ini menangani masalah utama. Untuk memperkuat tindak lanjut, beri dukungan kepada orang yang diancam dan dokumentasikan penanganan secara terbatas."},
+          {"id":"o4","text":"Tunda giliran sambil mencari bantuan penyelenggara.","score":3,"explanation":"Pilihan ini memberi bantuan awal. Penyebab masalah atau kebutuhan tindak lanjut masih perlu ditangani."},
+          {"id":"o5","text":"Cabut kesempatan bicara tanpa menjelaskan penanganan ancaman.","score":2,"explanation":"Pilihan ini hanya menangani sebagian kecil masalah dan berpotensi menunda penyelesaian."}
+        ]
+      }
+    ]
+  }
+]

@@ -9,6 +9,7 @@ import objectiveTiu from "./data/tiu.json";
 import weightedTkp from "./data/tkp.json";
 import additionalTryouts from "./data/tryouts.json";
 import practicePacks from "./data/practice.json";
+import categoryPracticePacks from "./data/category-practice.json";
 
 const nonemptyText = z.string().trim().min(1);
 const safeId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -51,6 +52,7 @@ const packInput = z.discriminatedUnion("mode", [
     ...packDetails,
     mode: z.literal("practice"),
     category: z.union([z.enum(categories), z.literal("mixed")]),
+    combinedTopics: z.literal(true).optional(),
   }),
 ]);
 
@@ -79,6 +81,22 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
       : pack.mode === "practice" && pack.questions.length === skdRules.practicePackLength &&
         pack.questions.every((item) => item.category === pack.category);
     if (!valid) throw new Error(`Invalid composition for pack: ${pack.id}`);
+
+    if (pack.mode === "practice" && pack.combinedTopics) {
+      const topics = bank.packs.flatMap((candidate) =>
+        candidate.mode === "practice" && candidate.category === pack.category && !candidate.combinedTopics
+          ? [candidate.title]
+          : [],
+      );
+      const questionsPerTopic = skdRules.practicePackLength / topics.length;
+      const coversAllTopics = pack.category !== "mixed" && topics.length > 0 &&
+        pack.questions.every((item) => topics.includes(item.topic)) &&
+        topics.every((topic) => {
+          const count = pack.questions.filter((item) => item.topic === topic).length;
+          return count > 0 && count >= Math.floor(questionsPerTopic) && count <= Math.ceil(questionsPerTopic);
+        });
+      if (!coversAllTopics) throw new Error(`Incomplete topic coverage in pack: ${pack.id}`);
+    }
   }
 
   for (const item of questions) {
@@ -126,12 +144,13 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
 
 export function loadQuestionBank(): QuestionBank {
   return validateQuestionBank({
-    version: "2026.2",
-    compatibleVersions: ["2026.1"],
+    version: "2026.3",
+    compatibleVersions: ["2026.1", "2026.2"],
     packs: [
       { id: "tryout-1", mode: "tryout", title: "Tryout 1", questions: [...objectiveTwk, ...objectiveTiu, ...weightedTkp] },
       ...additionalTryouts,
       ...practicePacks,
+      ...categoryPracticePacks,
     ],
   }, (path) => createHash("sha256")
     .update(readFileSync(join(process.cwd(), "public", path.slice(1))))

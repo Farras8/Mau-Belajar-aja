@@ -43,7 +43,7 @@ export type QuestionPack = {
   id: string;
   title: string;
   questionIds: string[];
-} & ({ mode: "tryout" } | { mode: "practice"; category: Category | "mixed" });
+} & ({ mode: "tryout" } | { mode: "practice"; category: Category | "mixed"; combinedTopics?: true });
 
 export type QuestionBank = {
   version: string;

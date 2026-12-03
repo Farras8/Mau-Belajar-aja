@@ -43,7 +43,10 @@ function PackCard({ pack, symbol, theme, ready, onStart }: {
 export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeProps) {
   const [selectedCategory, setSelectedCategory] = useState<Category>("TWK");
   const activeCategory = categoryCards.find(({ category }) => category === selectedCategory) ?? categoryCards[0];
-  const topicPacks = bank.packs.filter((pack) => pack.mode === "practice" && pack.category === selectedCategory);
+  const topicPacks = bank.packs.filter((pack) =>
+    pack.mode === "practice" && pack.category === selectedCategory && !pack.combinedTopics);
+  const combinedPacks = bank.packs.filter((pack) =>
+    pack.mode === "practice" && pack.category === selectedCategory && pack.combinedTopics);
   const mixedPacks = bank.packs.filter((pack) => pack.mode === "practice" && pack.category === "mixed");
   const tryoutPacks = bank.packs.filter((pack) => pack.mode === "tryout");
 
@@ -53,7 +56,7 @@ export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeP
         <div className="hero-content">
           <div className="hero-label"><span aria-hidden="true">✦</span> Persiapan CPNS</div>
           <h1 id="home-title">Latihan SKD</h1>
-          <p>Latih satu materi dalam 15 soal atau pilih satu paket simulasi SKD lengkap.</p>
+          <p>Latih satu materi, gabungkan materi dalam satu kategori, atau mulai simulasi SKD lengkap.</p>
           <div className="hero-actions">
             <a className="button hero-button" href="#materi">Pilih materi</a>
             <a className="button hero-link" href="#tryout">Pilih tryout</a>
@@ -86,7 +89,7 @@ export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeP
 
       <section id="materi" className="home-section" aria-labelledby="categories-title">
         <div className="section-heading">
-          <h2 id="categories-title">Latihan per materi</h2>
+          <h2 id="categories-title">Latihan per kategori</h2>
           <p>Pembahasan muncul setelah tiap jawaban.</p>
         </div>
         <div className="category-filters" aria-label="Pilih kategori" role="group">
@@ -95,6 +98,18 @@ export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeP
               aria-label={`${category} — ${title}`} aria-pressed={category === selectedCategory}
               onClick={() => setSelectedCategory(category)}>{category}</button>
           ))}
+        </div>
+        <div className="section-heading practice-group-heading">
+          <h3>Gabungan materi {selectedCategory}</h3>
+          <p>15 soal dari semua materi {selectedCategory}.</p>
+        </div>
+        <div className="category-grid">
+          {combinedPacks.map((pack) => (
+            <PackCard key={pack.id} pack={pack} symbol="≋" theme={activeCategory.theme} ready={ready} onStart={onStart} />
+          ))}
+        </div>
+        <div className="section-heading practice-group-heading">
+          <h3>Paket per materi {selectedCategory}</h3>
         </div>
         <div className="category-grid">
           {topicPacks.map((pack) => (
@@ -106,7 +121,7 @@ export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeP
 
       <section className="home-section" aria-labelledby="mixed-title">
         <div className="section-heading">
-          <h2 id="mixed-title">Latihan gabungan</h2>
+          <h2 id="mixed-title">Latihan gabungan TWK, TIU, dan TKP</h2>
           <p>5 TWK, 5 TIU, dan 5 TKP di setiap paket.</p>
         </div>
         <div className="category-grid">

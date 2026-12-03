@@ -200,6 +200,8 @@ p { line-height: 1.55; }
 .section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 13px; }
 .section-heading h2 { font-size: clamp(1.22rem, 2vw, 1.53rem); font-weight: 750; letter-spacing: -.025em; }
 .section-heading p { color: var(--color-muted); font-size: .92rem; }
+.practice-group-heading { margin-top: 19px; }
+.practice-group-heading h3 { font-size: 1.06rem; font-weight: 750; }
 .category-filters { display: flex; gap: 8px; margin-bottom: 13px; }
 .category-filters .button { min-width: 64px; }
 .category-filters .button[aria-pressed="true"] { color: white; background: var(--color-primary); border-color: var(--color-primary); }
