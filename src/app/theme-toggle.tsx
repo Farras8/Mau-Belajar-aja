@@ -33,13 +33,13 @@ function setTheme(theme: Theme) {
 
 export function ThemeToggle() {
   const theme = useSyncExternalStore(subscribeToTheme, readTheme, () => defaultTheme);
-  const nextTheme = theme === "dark" ? "light" : "dark";
-  const nextLabel = nextTheme === "light" ? "terang" : "gelap";
+  const dark = theme === "dark";
 
   return (
-    <button className="button button-secondary theme-toggle" type="button"
-      aria-label={`Gunakan tema ${nextLabel}`} onClick={() => setTheme(nextTheme)}>
-      <span aria-hidden="true">{nextTheme === "light" ? "☀︎" : "☾"}</span> Tema {nextLabel}
+    <button className="theme-toggle" type="button" role="switch" aria-label="Tema gelap"
+      aria-checked={dark} onClick={() => setTheme(dark ? "light" : "dark")}>
+      <span className="theme-sun" aria-hidden="true">☀︎</span>
+      <span className="theme-moon" aria-hidden="true">☾</span>
     </button>
   );
 }
