@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { canReviewResult } from "../application/feedback";
 import type { ProgressNotice, ProgressStore } from "../application/progress";
@@ -108,7 +109,8 @@ export function QuizApp({ bank, store, themeControl }: {
     <div className="app-frame">
       <aside className="sidebar">
         <button className="brand" type="button" onClick={() => send({ type: "home" })}>
-          <span className="brand-mark" aria-hidden="true">✦</span>
+          <Image className="brand-mark" src="/ruang-skd-logo.png" alt="" width={44} height={44}
+            unoptimized loading="eager" />
           <span>Ruang SKD</span>
         </button>
         <nav className="site-nav" aria-label="Navigasi utama">

@@ -99,15 +99,6 @@ p { line-height: 1.55; }
 }
 
 .brand-mark {
-  display: grid;
-  width: 38px;
-  height: 38px;
-  place-items: center;
-  background: #a488ff;
-  color: #251548;
-  border-radius: 11px;
-  font-size: 1.45rem;
-  line-height: 1;
   flex: none;
 }
 
