@@ -1,0 +1,2414 @@
+{
+  "tryout-1": [
+    {
+      "id": "tiu-r7-analitis-01",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sulit",
+      "prompt": "Enam tahap untuk menyiapkan kotak kiriman dilakukan satu per satu: Bilas, Bungkus, Catat, Keringkan, Rapikan, dan Ukur. Catat dilakukan tepat dua posisi setelah Keringkan. Bilas dilakukan persis sebelum Keringkan. Bungkus dilakukan setelah Keringkan tetapi sebelum Catat. Di antara Ukur dan Keringkan ada tepat satu tahap, dengan Ukur lebih dahulu. Rapikan berlangsung sebelum Ukur. Tahap mana yang mengisi posisi kedua dan kelima?",
+      "explanation": "Bilas dan Keringkan berturutan. Ukur berada dua posisi sebelum Keringkan, dan Rapikan mendahului Ukur. Bungkus mengisi satu-satunya posisi antara Keringkan dan Catat. Urutannya Rapikan, Ukur, Bilas, Keringkan, Bungkus, Catat.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Ukur dan Bungkus"},
+        {"id": "o2", "text": "Bilas dan Bungkus"},
+        {"id": "o3", "text": "Keringkan dan Ukur"},
+        {"id": "o4", "text": "Ukur dan Catat"},
+        {"id": "o5", "text": "Rapikan dan Catat"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analitis-02",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sulit",
+      "prompt": "Sebuah taman bacaan memilih tepat empat dari tujuh kegiatan: diskusi, eksperimen, fotografi, kaligrafi, paduan suara, teater, dan videografi. Tepat satu dari fotografi dan videografi harus dipilih. Jika eksperimen dipilih, diskusi juga dipilih. Kaligrafi tidak boleh dipilih bersama teater. Paduan suara hanya boleh dipilih jika teater dipilih. Dalam satu rancangan, kaligrafi dan eksperimen sudah masuk. Pasangan kegiatan mana yang mungkin melengkapinya?",
+      "explanation": "Eksperimen mewajibkan diskusi. Kaligrafi menyingkirkan teater, sehingga paduan suara juga tersisih. Slot terakhir harus diisi salah satu dari fotografi dan videografi. Satu-satunya opsi yang cocok adalah diskusi dan videografi.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Fotografi dan videografi"},
+        {"id": "o2", "text": "Diskusi dan videografi"},
+        {"id": "o3", "text": "Fotografi dan paduan suara"},
+        {"id": "o4", "text": "Diskusi dan paduan suara"},
+        {"id": "o5", "text": "Diskusi dan teater"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analitis-03",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sedang",
+      "prompt": "Lima petugas menerima lima kiriman berbeda: batu, kain, logam, kayu, dan kaca. Arif menangani batu atau kain. Bela menangani kain atau logam. Damar menangani logam atau kayu. Gita menangani kayu atau kaca. Hadi menangani kaca atau batu. Jika Damar menangani kayu, kiriman apa yang ditangani Arif?",
+      "explanation": "Kayu yang ditangani Damar memaksa Gita menangani kaca. Hadi kemudian mengambil batu. Arif harus memilih kain, sehingga Bela mendapat logam.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Kain"},
+        {"id": "o2", "text": "Kaca"},
+        {"id": "o3", "text": "Batu"},
+        {"id": "o4", "text": "Logam"},
+        {"id": "o5", "text": "Kayu"}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-01",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sulit",
+      "prompt": "Semua panel lumut adalah benda uji lembap. Semua benda uji lembap memerlukan ruang tersendiri. Sebagian bahan kiriman pagi berupa panel lumut. Tidak ada bahan yang memerlukan ruang tersendiri yang boleh dimasukkan ke etalase. Manakah simpulan yang wajib benar?",
+      "explanation": "Ambil bahan kiriman pagi yang berupa panel lumut. Bahan itu lembap, perlu ruang tersendiri, dan tidak boleh masuk etalase. Premis tidak menentukan keadaan kiriman pagi yang lain.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Sebagian bahan kiriman pagi tidak boleh dimasukkan ke etalase."},
+        {"id": "o2", "text": "Sebagian bahan yang boleh masuk etalase adalah panel lumut."},
+        {"id": "o3", "text": "Semua panel lumut merupakan bahan kiriman pagi."},
+        {"id": "o4", "text": "Semua bahan kiriman pagi yang tidak boleh masuk etalase merupakan panel lumut."},
+        {"id": "o5", "text": "Semua bahan kiriman pagi memerlukan ruang tersendiri."}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-02",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sedang",
+      "prompt": "Semua rekaman latihan disimpan sebagai arsip audio. Tidak ada arsip audio yang tertata di rak cetak. Sebagian materi festival tertata di rak cetak. Apa simpulan yang pasti?",
+      "explanation": "Materi festival yang tertata di rak cetak bukan arsip audio. Karena semua rekaman latihan merupakan arsip audio, materi tadi juga bukan rekaman latihan. Premis ketiga menjamin materi tersebut ada.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Tidak ada materi festival yang termasuk arsip audio."},
+        {"id": "o2", "text": "Semua arsip audio adalah rekaman latihan."},
+        {"id": "o3", "text": "Sebagian materi festival bukan rekaman latihan."},
+        {"id": "o4", "text": "Semua benda yang bukan rekaman latihan tertata di rak cetak."},
+        {"id": "o5", "text": "Sebagian rekaman latihan termasuk materi festival."}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-03",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sedang",
+      "prompt": "Semua tas yang diperkuat masuk pilihan ekspedisi. Sebagian tas berlabel segitiga tidak masuk pilihan ekspedisi. Sebagian tas berlabel segitiga memakai lapisan tahan air. Manakah simpulan yang wajib benar?",
+      "explanation": "Tas berlabel segitiga yang tidak masuk pilihan ekspedisi tidak mungkin telah diperkuat karena penguatan mengharuskan tas masuk pilihan ekspedisi. Tas yang berlapis tahan air pada premis terakhir belum tentu merupakan tas yang sama.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "Semua tas yang memakai lapisan tahan air diperkuat."},
+        {"id": "o2", "text": "Sebagian tas berlapis tahan air tidak masuk pilihan ekspedisi."},
+        {"id": "o3", "text": "Semua tas berlabel segitiga masuk pilihan ekspedisi."},
+        {"id": "o4", "text": "Sebagian tas berlabel segitiga bukan tas yang diperkuat."},
+        {"id": "o5", "text": "Sebagian tas yang masuk pilihan ekspedisi memakai lapisan tahan air."}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-01",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sulit",
+      "prompt": "Pilih pasangan dengan hubungan paling sepadan dengan PEDAL REM : LAJU KENDARAAN.",
+      "explanation": "Perangkat pertama mengendalikan besaran kedua dengan cara menurunkannya. Pedal rem menurunkan laju kendaraan, sedangkan katup pengurang menurunkan tekanan aliran. Alat ukur memberi pembacaan dan pedal gas cenderung menaikkan laju.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "pengukur tekanan : tekanan aliran"},
+        {"id": "o2", "text": "katup pengurang : tekanan aliran"},
+        {"id": "o3", "text": "katup satu arah : arah aliran"},
+        {"id": "o4", "text": "pedal gas : laju kendaraan"},
+        {"id": "o5", "text": "speedometer : laju kendaraan"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-02",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sedang",
+      "prompt": "Pasangan mana yang paling sepadan dengan AKOR : NADA?",
+      "explanation": "Akor dibentuk oleh beberapa nada yang berbunyi bersamaan. Paduan suara dibentuk oleh beberapa penyanyi yang bernyanyi bersama. Hubungannya adalah kesatuan yang dihasilkan unsur-unsur yang berperan serentak.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "vokal : lirik"},
+        {"id": "o2", "text": "tangga nada : kunci dasar"},
+        {"id": "o3", "text": "orkestra : konduktor"},
+        {"id": "o4", "text": "paduan suara : penyanyi"},
+        {"id": "o5", "text": "melodi : keheningan"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-03",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sedang",
+      "prompt": "Hubungan FILTRASI : PENYARINGAN paling sepadan dengan pasangan mana?",
+      "explanation": "Filtrasi dan penyaringan menamai proses yang sama. Distilasi dan penyulingan juga dua sebutan untuk proses yang sama. Pasangan lain menunjuk proses yang berbeda.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "koagulasi : pembekuan cairan karena suhu rendah"},
+        {"id": "o2", "text": "sedimentasi : penguapan"},
+        {"id": "o3", "text": "oksidasi : penyaringan"},
+        {"id": "o4", "text": "distilasi : penyulingan"},
+        {"id": "o5", "text": "kristalisasi : peleburan"}
+      ]
+    },
+    {
+      "id": "tiu-r7-induktif-01",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "induktif",
+      "difficulty": "Sulit",
+      "prompt": "Perusahaan kereta menguji pengumuman peron pada empat stasiun. Dua stasiun memakai kalimat pendek dan juga menambah petugas. Dua lainnya mempertahankan kalimat lama dengan jumlah petugas tetap. Penumpang lebih jarang salah peron di dua stasiun pertama. Uji tambahan mana yang paling membantu memisahkan pengaruh kalimat dan jumlah petugas?",
+      "explanation": "Dalam uji awal, kalimat dan jumlah petugas berubah bersamaan. Menyamakan jumlah petugas sambil mengacak jenis kalimat membuat pengaruh jenis kalimat lebih mudah dipisahkan.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Tanya penumpang apakah mereka mengingat bunyi kalimat pendek."},
+        {"id": "o2", "text": "Acak jenis kalimat pada stasiun sebanding dengan jumlah petugas yang sama."},
+        {"id": "o3", "text": "Ulangi perubahan kalimat dan petugas di dua stasiun pertama."},
+        {"id": "o4", "text": "Bandingkan satu stasiun yang ramai dengan satu stasiun yang sepi."},
+        {"id": "o5", "text": "Hitung lagi kesalahan di stasiun yang sudah menambah petugas."}
+      ]
+    },
+    {
+      "id": "tiu-r7-induktif-02",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "induktif",
+      "difficulty": "Sedang",
+      "prompt": "Pada pelatihan kurator, 18 dari 20 peserta yang memilih sesi tatap muka lulus. Pada sesi daring, 42 dari 60 peserta lulus. Peserta bebas memilih sesi dan pengalaman awalnya tidak dicatat. Kesimpulan mana yang paling kuat?",
+      "explanation": "Laju kelulusan teramati adalah 90% dan 70%. Selisih 20 poin persentase menggambarkan peserta yang diamati. Karena mereka memilih sesi sendiri, efek metode belum terisolasi.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "Kedua tingkat kelulusan tidak dapat dibandingkan karena jumlah peserta berbeda."},
+        {"id": "o2", "text": "Pemilihan sesi oleh peserta membuktikan pengalaman awal sama pada kedua kelompok."},
+        {"id": "o3", "text": "Metode daring menghasilkan kelulusan lebih tinggi karena jumlah yang lulus lebih besar."},
+        {"id": "o4", "text": "Kelulusan teramati lebih tinggi pada sesi tatap muka, tetapi pengaruh metode belum dapat dipisahkan dari perbedaan peserta."},
+        {"id": "o5", "text": "Metode tatap muka pasti meningkatkan peluang lulus sebesar 20 poin persentase."}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-01",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sulit",
+      "prompt": "P adalah hasil menaikkan 240 sebesar 20%, lalu menurunkan hasilnya sebesar 15%. Q adalah hasil menurunkan 240 sebesar 10%, lalu menaikkan hasilnya sebesar 12%. Berapa P − Q?",
+      "explanation": "P = 240 × 1,20 × 0,85 = 244,8. Q = 240 × 0,90 × 1,12 = 241,92. Selisih berarahnya 2,88.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "4,80"},
+        {"id": "o2", "text": "2,88"},
+        {"id": "o3", "text": "1,92"},
+        {"id": "o4", "text": "7,20"},
+        {"id": "o5", "text": "−2,88"}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-02",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sedang",
+      "prompt": "Untuk 1 ≤ x ≤ 5, P = x² − 4x + 3 dan Q = 0. Bagaimana hubungan P dan Q?",
+      "explanation": "P = (x − 1)(x − 3). Pada x = 2, P bernilai negatif, sedangkan pada x = 4, P bernilai positif. Maka hubungan P terhadap 0 bergantung pada x.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "P selalu sama dengan Q."},
+        {"id": "o2", "text": "P selalu lebih kecil dari Q."},
+        {"id": "o3", "text": "P tidak pernah sama dengan Q."},
+        {"id": "o4", "text": "Bergantung pada nilai x."},
+        {"id": "o5", "text": "P selalu lebih besar dari Q."}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-03",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sedang",
+      "prompt": "P adalah luas daerah di antara dua lingkaran sepusat yang masing-masing berjari-jari 5 cm dan 13 cm. Q adalah luas satu lingkaran berjari-jari 12 cm. Berapa rasio P : Q?",
+      "explanation": "P = π(13² − 5²) = 144π cm², sedangkan Q = π × 12² = 144π cm². Rasionya 1 : 1.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "11 : 12"},
+        {"id": "o2", "text": "3 : 2"},
+        {"id": "o3", "text": "2 : 3"},
+        {"id": "o4", "text": "1 : 1"},
+        {"id": "o5", "text": "13 : 12"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-01",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sedang",
+      "prompt": "Tentukan nilai (7/12 − 5/18) ÷ (11/9 − 5/6).",
+      "explanation": "Dua selisihnya adalah 11/36 dan 7/18. Bagi keduanya dengan mengalikan 11/36 dengan 18/7 sehingga hasilnya 11/14.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "7/11"},
+        {"id": "o2", "text": "11/14"},
+        {"id": "o3", "text": "11/7"},
+        {"id": "o4", "text": "77/648"},
+        {"id": "o5", "text": "7/22"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-02",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sulit",
+      "prompt": "Berapa hasil (2¹¹ − 2⁸) ÷ (2⁶ + 2⁵)?",
+      "explanation": "Pembilangnya 2⁸(2³ − 1) = 2⁸ × 7. Penyebutnya 2⁵(2 + 1) = 2⁵ × 3. Rasionya 2³ × 7/3 = 56/3.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "28/3"},
+        {"id": "o2", "text": "64/3"},
+        {"id": "o3", "text": "56/3"},
+        {"id": "o4", "text": "7/3"},
+        {"id": "o5", "text": "56"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-03",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sulit",
+      "prompt": "Diketahui p + q = 17 dan 2p − 3q = 4. Tentukan p/q + q/p.",
+      "explanation": "Substitusi q = 17 − p memberi 5p = 55, jadi p = 11 dan q = 6. Jumlah kebalikan rasio adalah (121 + 36)/66 = 157/66.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "17/6"},
+        {"id": "o2", "text": "157/66"},
+        {"id": "o3", "text": "17/11"},
+        {"id": "o4", "text": "85/66"},
+        {"id": "o5", "text": "121/66"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-04",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sedang",
+      "prompt": "Tentukan hasil √(98/8) − √(18/32).",
+      "explanation": "Sederhanakan pecahan di bawah akar menjadi 49/4 dan 9/16. Selisih akarnya 7/2 − 3/4 = 11/4.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "17/4"},
+        {"id": "o2", "text": "13/4"},
+        {"id": "o3", "text": "11/4"},
+        {"id": "o4", "text": "5/2"},
+        {"id": "o5", "text": "23/8"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-01",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sulit",
+      "prompt": "Mesin pelipat menghasilkan 32 kotak per jam dan mesin pengepakan memproses 24 kotak per jam. Pelipatan mulai pukul 08.00. Pengepakan mulai pukul 09.00. Setelah tepat dua jam bekerja, mesin pelipat berhenti. Pengepakan terus berjalan hingga semua kotak selesai. Pukul berapa kotak terakhir selesai dikemas?",
+      "explanation": "Pelipatan menghasilkan 64 kotak. Pada pukul 10.00 pengepakan telah menangani 24 kotak, sehingga tersisa 40. Waktu untuk 40 kotak adalah 40/24 jam = 1 jam 40 menit. Selesai pukul 11.40.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "11.40"},
+        {"id": "o2", "text": "12.00"},
+        {"id": "o3", "text": "11.20"},
+        {"id": "o4", "text": "12.40"},
+        {"id": "o5", "text": "10.40"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-02",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sulit",
+      "prompt": "Sebuah tangki berisi 72 liter larutan berkadar 25%. Setelah diaduk rata, 18 liter dibuang dan diganti dengan air. Tim kemudian menambahkan 18 liter larutan lain berkadar 40%. Berapakah kadar campuran sekarang?",
+      "explanation": "Zat terlarut awal 18 liter. Pembuangan seperempat isi menyisakan 13,5 liter zat terlarut. Larutan tambahan memasok 7,2 liter. Kadar akhir = 20,7/90 × 100% = 23%.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "21,5%"},
+        {"id": "o2", "text": "23%"},
+        {"id": "o3", "text": "25%"},
+        {"id": "o4", "text": "18,75%"},
+        {"id": "o5", "text": "28,75%"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-03",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sedang",
+      "prompt": "Di sebuah bazar, 15 buku seharga Rp18.000 per buku terjual langsung setelah diberi diskon 10%. Sebanyak 25 buku lain terjual daring dengan harga Rp21.000 per buku dan dipotong komisi 8% dari nilai penjualan daring. Sesudah membayar biaya stan Rp56.000, berapa uang yang diterima penjual?",
+      "explanation": "Penjualan langsung bersih = 15 × 18.000 × 0,90 = Rp243.000. Penjualan daring bersih = 25 × 21.000 × 0,92 = Rp483.000. Kurangi Rp56.000 sehingga hasilnya Rp670.000.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "Rp697.000"},
+        {"id": "o2", "text": "Rp712.000"},
+        {"id": "o3", "text": "Rp628.000"},
+        {"id": "o4", "text": "Rp726.000"},
+        {"id": "o5", "text": "Rp670.000"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-01",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sulit",
+      "prompt": "Tentukan suku berikutnya pada deret 6, 10, 23, 51, 100, 176, …",
+      "explanation": "Selisih antarsuku adalah 4, 13, 28, 49, 76. Selisih kedua 9, 15, 21, 27 bertambah 6. Selisih kedua berikutnya 33, sehingga selisih pertama berikutnya 109 dan suku berikutnya 285.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "252"},
+        {"id": "o2", "text": "285"},
+        {"id": "o3", "text": "294"},
+        {"id": "o4", "text": "270"},
+        {"id": "o5", "text": "279"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-02",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sedang",
+      "prompt": "Tentukan suku berikutnya pada deret 5, 81, 9, 27, 17, 9, 33, …",
+      "explanation": "Suku genap 81, 27, 9 mengikuti pembagian tiga, sehingga suku ke-8 adalah 3. Suku ganjil memiliki pola berbeda, bertambah 4, 8, lalu 16.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "17"},
+        {"id": "o2", "text": "11"},
+        {"id": "o3", "text": "65"},
+        {"id": "o4", "text": "3"},
+        {"id": "o5", "text": "6"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-03",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sulit",
+      "prompt": "Tentukan suku berikutnya pada deret 3, 8, 15, 25, 39, 58, …",
+      "explanation": "Selisih pertama 5, 7, 10, 14, 19. Kenaikan antar-selisihnya 2, 3, 4, 5, sehingga selisih berikutnya bertambah 6 menjadi 25. Tambahkan ke 58 untuk mendapat 83.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "77"},
+        {"id": "o2", "text": "82"},
+        {"id": "o3", "text": "83"},
+        {"id": "o4", "text": "81"},
+        {"id": "o5", "text": "89"}
+      ]
+    },
+    {
+      "id": "tiu-r7-kecukupan-data-01",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "kecukupan-data",
+      "difficulty": "Sulit",
+      "prompt": "Berapakah luas sebuah jajargenjang?\n(1) Kelilingnya 60 cm.\n(2) Alasnya dua kali panjang sisi miring dan tinggi terhadap alasnya 8 cm.\nPilih penilaian kecukupan data.",
+      "explanation": "Dari (1), alas ditambah sisi miring adalah 30 cm. Dengan rasio dari (2), alasnya 20 cm dan tingginya 8 cm, jadi luasnya 160 cm². Pernyataan (1) sendiri belum menentukan sisi dan tinggi. Pernyataan (2) sendiri belum menentukan panjang alas.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup."},
+        {"id": "o2", "text": "Kedua pernyataan bersama-sama pun tidak cukup."},
+        {"id": "o3", "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup."},
+        {"id": "o4", "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup."},
+        {"id": "o5", "text": "Masing-masing pernyataan cukup jika digunakan sendiri."}
+      ]
+    },
+    {
+      "id": "tiu-r7-kecukupan-data-02",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "kecukupan-data",
+      "difficulty": "Sedang",
+      "prompt": "Jika m bilangan bulat, apakah m ganjil?\n(1) m² ganjil.\n(2) m + 7 genap.\nPilih penilaian kecukupan data.",
+      "explanation": "Kuadrat bilangan bulat genap tetap genap, sehingga (1) memastikan m ganjil. Pada (2), 7 ganjil dan hasil penjumlahannya genap, sehingga m juga harus ganjil. Masing-masing cukup.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup."},
+        {"id": "o2", "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup."},
+        {"id": "o3", "text": "Masing-masing pernyataan cukup jika digunakan sendiri."},
+        {"id": "o4", "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup."},
+        {"id": "o5", "text": "Kedua pernyataan bersama-sama pun tidak cukup."}
+      ]
+    },
+    {
+      "id": "tiu-r7-serial-01",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "serial",
+      "difficulty": "Sulit",
+      "prompt": "Ikuti urutan gambar dari kiri ke kanan pada baris atas, lalu pada baris bawah. Gambar mana yang menempati posisi ke-4?",
+      "explanation": "Jenis bentuk berulang dalam urutan persegi, belah ketupat, lalu segitiga. Panah bergantian maju 90° dan 45° searah jarum jam. Penanda bergeser satu sudut pada langkah ganjil, lalu tetap pada langkah genap. Arsiran berganti pada setiap panel.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "persegi bergaris, panah ke kanan, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-01-o1.png", "alt": "persegi bergaris, panah ke kanan, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "persegi bergaris, panah ke atas, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-01-o2.png", "alt": "persegi bergaris, panah ke atas, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "persegi terisi, panah ke atas, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-01-o3.png", "alt": "persegi terisi, panah ke atas, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "belah ketupat bergaris, panah ke atas, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-01-o4.png", "alt": "belah ketupat bergaris, panah ke atas, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "persegi bergaris, panah ke atas, penanda di sudut kiri atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-01-o5.png", "alt": "persegi bergaris, panah ke atas, penanda di sudut kiri atas", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-01-p.png", "alt": "Urutan delapan panel dibaca dari kiri ke kanan, baris atas lalu baris bawah. Baris luar 1: panel 1 (persegi terisi, panah ke kanan bawah, penanda di sudut kanan atas) | panel 2 (belah ketupat bergaris, panah ke kiri bawah, penanda di sudut kanan bawah) | panel 3 (segitiga terisi, panah ke kiri, penanda di sudut kanan bawah) | panel 4 (panel kosong bertanda tanya) Baris luar 2: panel 1 (belah ketupat terisi, panah ke kanan atas, penanda di sudut kiri bawah) | panel 2 (segitiga bergaris, panah ke kanan bawah, penanda di sudut kiri atas) | panel 3 (persegi terisi, panah ke bawah, penanda di sudut kiri atas) | panel 4 (belah ketupat bergaris, panah ke kiri, penanda di sudut kanan atas)", "width": 506, "height": 256}
+    },
+    {
+      "id": "tiu-r7-serial-02",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "serial",
+      "difficulty": "Sedang",
+      "prompt": "Ikuti urutan gambar dari kiri ke kanan pada baris atas, lalu pada baris bawah. Gambar mana yang menempati posisi ke-8?",
+      "explanation": "Kolom bergeser satu langkah ke kanan, kemudian baris bergeser satu langkah ke atas. Keduanya bergantian dan bagian yang melewati tepi muncul kembali di sisi seberang.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-02-o1.png", "alt": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kosong; baris 2: kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-02-o2.png", "alt": "baris 1: kosong; baris 2: kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kosong; baris 2: tengah; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-02-o3.png", "alt": "baris 1: kosong; baris 2: tengah; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-02-o4.png", "alt": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri; baris 2: kiri, tengah; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-02-o5.png", "alt": "baris 1: kiri; baris 2: kiri, tengah; baris 3: kosong", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-02-p.png", "alt": "Urutan delapan panel dibaca dari kiri ke kanan, baris atas lalu baris bawah. Baris luar 1: panel 1 (baris 1: kosong; baris 2: kiri; baris 3: kiri, tengah) | panel 2 (baris 1: kosong; baris 2: tengah; baris 3: tengah, kanan) | panel 3 (baris 1: tengah; baris 2: tengah, kanan; baris 3: kosong) | panel 4 (baris 1: kanan; baris 2: kiri, kanan; baris 3: kosong) Baris luar 2: panel 1 (baris 1: kiri, kanan; baris 2: kosong; baris 3: kanan) | panel 2 (baris 1: kiri, tengah; baris 2: kosong; baris 3: kiri) | panel 3 (baris 1: kosong; baris 2: kiri; baris 3: kiri, tengah) | panel 4 (panel kosong bertanda tanya)", "width": 506, "height": 256}
+    },
+    {
+      "id": "tiu-r7-matriks-01",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "matriks",
+      "difficulty": "Sedang",
+      "prompt": "Pada setiap baris, panel di kanan dibentuk dari panel kiri dan panel tengah dengan aturan yang sama. Lengkapi panel kanan bawah.",
+      "explanation": "Arsir posisi yang gelap pada panel pertama tetapi terang pada panel kedua. Arsiran yang bertumpuk dihapus. Terapkan aturan ini pada dua panel di baris terbawah.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-01-o1.png", "alt": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri, tengah, kanan; baris 2: tengah, kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-01-o2.png", "alt": "baris 1: kiri, tengah, kanan; baris 2: tengah, kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kosong; baris 2: tengah, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-01-o3.png", "alt": "baris 1: kosong; baris 2: tengah, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kanan; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-01-o4.png", "alt": "baris 1: kanan; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri, tengah; baris 2: kiri; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-01-o5.png", "alt": "baris 1: kiri, tengah; baris 2: kiri; baris 3: kosong", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-01-p.png", "alt": "Matriks dengan tiga baris dan tiga kolom. Baris luar 1: panel 1 (baris 1: tengah; baris 2: kanan; baris 3: kiri, tengah) | panel 2 (baris 1: kiri, tengah; baris 2: kiri, kanan; baris 3: kanan) | panel 3 (baris 1: kosong; baris 2: kosong; baris 3: kiri, tengah) Baris luar 2: panel 1 (baris 1: kanan; baris 2: kiri, kanan; baris 3: kiri) | panel 2 (baris 1: kanan; baris 2: tengah; baris 3: tengah) | panel 3 (baris 1: kosong; baris 2: kiri, kanan; baris 3: kiri) Baris luar 3: panel 1 (baris 1: kosong; baris 2: kiri, tengah, kanan; baris 3: tengah, kanan) | panel 2 (baris 1: kiri, tengah; baris 2: kiri; baris 3: kiri, tengah) | panel 3 (panel kosong bertanda tanya)", "width": 381, "height": 381}
+    },
+    {
+      "id": "tiu-r7-matriks-02",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "matriks",
+      "difficulty": "Sulit",
+      "prompt": "Pada setiap baris, panel di kanan dibentuk dari panel kiri dan panel tengah dengan aturan yang sama. Lengkapi panel kanan bawah.",
+      "explanation": "Geser baris pada panel pertama satu langkah ke atas secara melingkar. Setelah kedua pola ditumpangkan, arsir hanya kotak yang gelap di tepat satu pola. Terapkan aturan ini pada dua panel di baris terbawah.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-02-o1.png", "alt": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah; baris 2: kiri; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-02-o2.png", "alt": "baris 1: tengah; baris 2: kiri; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kanan; baris 2: kiri; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-02-o3.png", "alt": "baris 1: kanan; baris 2: kiri; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-02-o4.png", "alt": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kosong; baris 2: tengah; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-02-o5.png", "alt": "baris 1: kosong; baris 2: tengah; baris 3: tengah, kanan", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-02-p.png", "alt": "Matriks dengan tiga baris dan tiga kolom. Baris luar 1: panel 1 (baris 1: kosong; baris 2: kiri; baris 3: kiri, tengah, kanan) | panel 2 (baris 1: kosong; baris 2: kiri, kanan; baris 3: tengah, kanan) | panel 3 (baris 1: kiri; baris 2: tengah; baris 3: tengah, kanan) Baris luar 2: panel 1 (baris 1: kanan; baris 2: kiri; baris 3: kanan) | panel 2 (baris 1: kiri, kanan; baris 2: tengah; baris 3: tengah, kanan) | panel 3 (baris 1: kanan; baris 2: tengah, kanan; baris 3: tengah) Baris luar 3: panel 1 (baris 1: kiri, tengah; baris 2: tengah; baris 3: kiri, tengah, kanan) | panel 2 (baris 1: kosong; baris 2: tengah, kanan; baris 3: tengah, kanan) | panel 3 (panel kosong bertanda tanya)", "width": 381, "height": 381}
+    },
+    {
+      "id": "tiu-r7-analogi-gambar-01",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "analogi-gambar",
+      "difficulty": "Sedang",
+      "prompt": "Samakan hubungan dari panel kiri ke panel kanan pada baris pertama dengan hubungan pada baris kedua. Pilih panel yang mengisi tanda tanya.",
+      "explanation": "Kisi dicerminkan pada diagonal kiri atas–kanan bawah. Posisi baris dan kolom setiap kotak saling bertukar. Ulangi perubahan tersebut pada panel kiri di baris kedua.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-01-o1.png", "alt": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah; baris 2: kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-01-o2.png", "alt": "baris 1: tengah; baris 2: kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kanan; baris 2: kanan; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-01-o3.png", "alt": "baris 1: kanan; baris 2: kanan; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri; baris 2: kosong; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-01-o4.png", "alt": "baris 1: kiri; baris 2: kosong; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-01-o5.png", "alt": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kanan", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-01-p.png", "alt": "Dua pasangan panel. Baris luar 1: panel 1 (baris 1: kiri, kanan; baris 2: kanan; baris 3: tengah) | panel 2 (baris 1: kiri; baris 2: kanan; baris 3: kiri, tengah) Baris luar 2: panel 1 (baris 1: kiri; baris 2: kanan; baris 3: kanan) | panel 2 (panel kosong bertanda tanya)", "width": 256, "height": 256}
+    },
+    {
+      "id": "tiu-r7-analogi-gambar-02",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "analogi-gambar",
+      "difficulty": "Sulit",
+      "prompt": "Samakan hubungan dari panel kiri ke panel kanan pada baris pertama dengan hubungan pada baris kedua. Pilih panel yang mengisi tanda tanya.",
+      "explanation": "Putar seisi kisi 90° berlawanan arah jarum jam, kemudian balik status setiap kotak terang dan gelap. Ulangi perubahan tersebut pada panel kiri di baris kedua.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, kanan; baris 2: kosong; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-02-o1.png", "alt": "baris 1: kiri, kanan; baris 2: kosong; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kosong; baris 2: kiri, tengah, kanan; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-02-o2.png", "alt": "baris 1: kosong; baris 2: kiri, tengah, kanan; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, kanan; baris 2: kiri, kanan; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-02-o3.png", "alt": "baris 1: kiri, kanan; baris 2: kiri, kanan; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kanan; baris 2: kiri, kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-02-o4.png", "alt": "baris 1: kanan; baris 2: kiri, kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: tengah; baris 2: tengah; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-02-o5.png", "alt": "baris 1: tengah; baris 2: tengah; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-02-p.png", "alt": "Dua pasangan panel. Baris luar 1: panel 1 (baris 1: kosong; baris 2: tengah, kanan; baris 3: kiri, tengah) | panel 2 (baris 1: kiri, kanan; baris 2: kiri; baris 3: kiri, tengah) Baris luar 2: panel 1 (baris 1: tengah, kanan; baris 2: kosong; baris 3: kiri, tengah, kanan) | panel 2 (panel kosong bertanda tanya)", "width": 256, "height": 256}
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-01",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sedang",
+      "prompt": "Hitung kotak gelap pada dua baris terluar dari setiap kisi. Pada kisi mana jumlah kedua baris itu tidak sama?",
+      "explanation": "Empat kisi memiliki jumlah kotak gelap yang sama pada baris atas dan bawah. Hanya pada kisi terpilih kedua jumlah itu berbeda.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, tengah; baris 2: tengah; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-01-o1.png", "alt": "baris 1: kiri, tengah; baris 2: tengah; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri, tengah; baris 2: kiri; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-01-o2.png", "alt": "baris 1: kiri, tengah; baris 2: kiri; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-01-o3.png", "alt": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: tengah; baris 2: kiri, tengah, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-01-o4.png", "alt": "baris 1: tengah; baris 2: kiri, tengah, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri, kanan; baris 2: kiri; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-01-o5.png", "alt": "baris 1: kiri, kanan; baris 2: kiri; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ]
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-02",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sulit",
+      "prompt": "Catat tiga jumlah kotak gelap untuk baris, lalu tiga jumlah untuk kolom. Jika urutan setiap catatan diabaikan, hanya satu kisi yang menghasilkan dua daftar berbeda. Manakah kisi tersebut?",
+      "explanation": "Pada gambar terpilih, urutkan ketiga jumlah baris dan ketiga jumlah kolom dari kecil ke besar. Hasil kedua pengurutan tidak identik. Kisi lain menghasilkan daftar yang sama.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-02-o1.png", "alt": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kanan; baris 2: kiri, kanan; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-02-o2.png", "alt": "baris 1: kanan; baris 2: kiri, kanan; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: tengah; baris 2: kiri, tengah; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-02-o3.png", "alt": "baris 1: tengah; baris 2: kiri, tengah; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kanan; baris 2: kiri, tengah; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-02-o4.png", "alt": "baris 1: kanan; baris 2: kiri, tengah; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri; baris 2: kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-02-o5.png", "alt": "baris 1: kiri; baris 2: kanan; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ]
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-03",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sulit",
+      "prompt": "Pada kelompok utama, arsiran bentuk menentukan apakah panah mengarah ke sudut bertanda atau ke sudut seberangnya. Gambar mana yang tidak mengikuti pola empat lainnya?",
+      "explanation": "Pada gambar terisi, panah mengarah ke sudut yang diberi penanda. Pada gambar tanpa isi, panah mengarah ke sudut yang berseberangan dengan penanda. Pilihan terpilih melanggar hubungan itu.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "belah ketupat terisi, panah ke kiri bawah, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-03-o1.png", "alt": "belah ketupat terisi, panah ke kiri bawah, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "belah ketupat terisi, panah ke atas, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-03-o2.png", "alt": "belah ketupat terisi, panah ke atas, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "persegi terisi, panah ke kiri bawah, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-03-o3.png", "alt": "persegi terisi, panah ke kiri bawah, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "persegi bergaris, panah ke kanan bawah, penanda di sudut kiri atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-03-o4.png", "alt": "persegi bergaris, panah ke kanan bawah, penanda di sudut kiri atas", "width": 131, "height": 131}},
+        {"id": "o5", "text": "persegi bergaris, panah ke kiri atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-03-o5.png", "alt": "persegi bergaris, panah ke kiri atas, penanda di sudut kanan bawah", "width": 131, "height": 131}}
+      ]
+    }
+  ],
+  "tryout-2": [
+    {
+      "id": "tiu-r7-analitis-04",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sedang",
+      "prompt": "Gudang memiliki lima rak bernomor 1 sampai 5. Map nila berada tepat di sebelah kiri map hijau. Map hijau berada satu rak di sebelah kiri map perak. Map biru berada di kanan map perak. Map jingga berada di kiri map nila. Setiap rak memuat satu map. Map apa yang ada di tengah?",
+      "explanation": "Nila, hijau, dan perak mengisi tiga rak berturut-turut. Jingga harus diletakkan sebelum rangkaian itu dan biru sesudahnya. Urutan jingga, nila, hijau, perak, biru menempatkan hijau di rak 3.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Nila"},
+        {"id": "o2", "text": "Hijau"},
+        {"id": "o3", "text": "Biru"},
+        {"id": "o4", "text": "Jingga"},
+        {"id": "o5", "text": "Perak"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analitis-05",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sulit",
+      "prompt": "Sebuah lomba mengirim tiga dari enam prototipe: Awan, Bara, Cakra, Damar, Elang, dan Fajar. Jika Awan dikirim, Damar juga dikirim. Jika Damar dikirim, Elang tidak dikirim. Jika Cakra dikirim, Fajar juga dikirim. Tepat satu dari Bara dan Fajar dikirim. Jika Elang dikirim, prototipe mana yang harus ikut?",
+      "explanation": "Elang menyingkirkan Damar, sehingga Awan juga tersisih. Jika Bara masuk, Fajar tersisih dan Cakra ikut tersisih. Itu menyisakan hanya dua prototipe, Elang dan Bara, padahal jumlahnya harus tiga. Maka Fajar dan Cakra harus masuk bersama Elang.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Bara dan Cakra"},
+        {"id": "o2", "text": "Cakra dan Fajar"},
+        {"id": "o3", "text": "Damar dan Cakra"},
+        {"id": "o4", "text": "Bara dan Damar"},
+        {"id": "o5", "text": "Awan dan Fajar"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analitis-06",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sulit",
+      "prompt": "Empat editor mengulas masing-masing satu berkas pada empat slot berurutan. Ema tidak berada di slot pertama atau terakhir. Fina bekerja tepat sebelum editor naskah A. Gani menelaah naskah B pada slot pertama. Naskah D diperiksa sesudah naskah C. Hadid bekerja sesudah Ema. Fina tidak memeriksa naskah D. Berkas yang diperiksa Fina adalah ...",
+      "explanation": "Gani di slot 1. Jika Ema di slot 2 dan Fina di slot 3, naskah A ada di slot 4. Akibatnya naskah C dan D masing-masing berada di slot 2 dan 3, padahal Fina tidak mengulas D. Jika Fina di slot 4, tidak ada slot sesudahnya bagi naskah A. Jadi Fina di slot 2, Ema mengulas A di slot 3, dan Hadid ada di slot 4. Naskah C diperiksa sebelum D, sehingga Fina memeriksa C.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Tidak dapat ditentukan"},
+        {"id": "o2", "text": "A"},
+        {"id": "o3", "text": "C"},
+        {"id": "o4", "text": "B"},
+        {"id": "o5", "text": "D"}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-04",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sulit",
+      "prompt": "Semua peserta yang menyelesaikan rute jauh menerima gelang biru. Tidak seorang pun pemegang gelang biru pulang sebelum penutupan. Sebagian anggota regu pemetaan pulang sebelum penutupan. Semua anggota regu pemetaan membawa papan catat. Manakah yang pasti benar?",
+      "explanation": "Anggota pemetaan yang pulang lebih awal membawa papan catat dan tidak memegang gelang biru. Karena semua penyelesai rute jauh menerima gelang biru, orang itu bukan penyelesai rute jauh. Premis tidak menyatakan hal ini untuk semua anggota pemetaan.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Sebagian pembawa papan catat tidak menyelesaikan rute jauh."},
+        {"id": "o2", "text": "Tidak seorang pun anggota regu pemetaan menyelesaikan rute jauh."},
+        {"id": "o3", "text": "Semua anggota regu pemetaan menerima gelang biru."},
+        {"id": "o4", "text": "Sebagian penyelesai rute jauh tidak membawa papan catat."},
+        {"id": "o5", "text": "Semua pembawa papan catat pulang sebelum penutupan."}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-05",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sedang",
+      "prompt": "Tidak ada produksi percobaan yang siap dijual. Semua seri tanpa barcode merupakan produksi percobaan. Sebagian produk berkemasan baru merupakan seri tanpa barcode. Simpulan yang wajib benar adalah ...",
+      "explanation": "Premis menjamin ada produk berkemasan baru tanpa barcode. Seri itu merupakan produksi percobaan, dan tidak ada produksi percobaan yang siap dijual. Produk berkemasan baru lainnya tidak dijelaskan.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Semua produk berkemasan baru termasuk produksi percobaan."},
+        {"id": "o2", "text": "Sebagian produk berkemasan baru belum siap dijual."},
+        {"id": "o3", "text": "Semua produk yang belum siap dijual berkemasan baru."},
+        {"id": "o4", "text": "Sebagian produksi percobaan memiliki barcode."},
+        {"id": "o5", "text": "Tidak ada produk berkemasan baru yang siap dijual."}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-06",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sulit",
+      "prompt": "Sebagian peti yang diperiksa malam hari tidak disimpan di ruang tengah. Semua peti yang dikirim ke unit pemrosesan disimpan di ruang tengah. Semua peti yang diterima meja pemeriksaan diteruskan ke unit pemrosesan. Sebagian peti yang diterima meja pemeriksaan diperiksa malam hari. Apa simpulan yang tepat?",
+      "explanation": "Ada peti yang diperiksa malam hari dan tidak disimpan di ruang tengah. Ada pula peti malam hari yang diterima meja pemeriksaan, lalu diteruskan ke unit pemrosesan dan pasti disimpan di ruang tengah. Karena status penyimpanannya berbeda, keduanya harus merupakan peti yang berbeda.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Sedikitnya ada dua peti berbeda yang diperiksa malam hari."},
+        {"id": "o2", "text": "Tidak ada peti yang diperiksa malam hari yang dikirim ke unit pemrosesan."},
+        {"id": "o3", "text": "Semua peti di ruang tengah diterima meja pemeriksaan."},
+        {"id": "o4", "text": "Sebagian peti yang dikirim ke unit pemrosesan tidak disimpan di ruang tengah."},
+        {"id": "o5", "text": "Semua peti yang diperiksa malam hari diterima meja pemeriksaan."}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-04",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sulit",
+      "prompt": "Pilih pasangan yang relasinya paling sepadan dengan NEFRON : GINJAL.",
+      "explanation": "Nefron adalah unit kecil yang berulang dan menjalankan sebagian fungsi ginjal. Alveolus adalah struktur kecil berulang tempat pertukaran gas di paru-paru. Korteks adalah wilayah organ, bukan unit berulang seperti nefron.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "diafragma : pernapasan"},
+        {"id": "o2", "text": "alveolus : paru-paru"},
+        {"id": "o3", "text": "paru-paru : rongga dada"},
+        {"id": "o4", "text": "korteks : ginjal"},
+        {"id": "o5", "text": "katup : pembuluh darah"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-05",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sedang",
+      "prompt": "Pasangan manakah yang paling sepadan dengan ANALISIS : PENGURAIAN?",
+      "explanation": "Analisis memeriksa sesuatu dengan menguraikannya menjadi bagian. Sintesis menyusun bagian-bagian menjadi suatu kesatuan. Kata kedua pada pasangan benar menyatakan tindakan yang mencirikan proses pertama.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "sintesis : penggabungan"},
+        {"id": "o2", "text": "evaluasi : penghapusan"},
+        {"id": "o3", "text": "estimasi : pengukuran pasti"},
+        {"id": "o4", "text": "simulasi : pengesahan"},
+        {"id": "o5", "text": "validasi : perakitan"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-06",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sedang",
+      "prompt": "Satu bingkai adalah satu unsur pada rangkaian animasi. Pilih pasangan yang paling menjaga hubungan BINGKAI : ANIMASI.",
+      "explanation": "Bingkai adalah satu unsur yang memiliki posisi tertentu dalam urutan animasi. Suku juga satu unsur yang menempati posisi dalam urutan barisan bilangan. Panggung adalah lokasi lakon, bukan unsur yang diurutkan.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "tema : pameran"},
+        {"id": "o2", "text": "panggung : lakon"},
+        {"id": "o3", "text": "angka : nilai tempat"},
+        {"id": "o4", "text": "film : layar"},
+        {"id": "o5", "text": "suku : barisan bilangan"}
+      ]
+    },
+    {
+      "id": "tiu-r7-induktif-03",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "induktif",
+      "difficulty": "Sulit",
+      "prompt": "Katalog baru diuji pada 200 pencarian. Dari 80 pencarian menggunakan judul lengkap, 72 menemukan buku yang dimaksud. Dari 120 pencarian dengan kata kunci singkat, 60 berhasil. Laporan berikutnya akan melayani mayoritas pencarian berjudul lengkap. Implikasi mana yang paling beralasan bila tingkat keberhasilan tiap jenis pencarian tetap?",
+      "explanation": "Judul lengkap berhasil 90% dan kata kunci singkat 50%. Angka gabungan adalah rata-rata berbobot. Jika bobot kategori dengan keberhasilan 90% naik, angka gabungan naik meski angka dalam masing-masing kategori tetap.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "Tingkat keberhasilan gabungan cenderung turun karena judul lengkap lebih jarang digunakan dalam uji."},
+        {"id": "o2", "text": "Jumlah pencarian yang berhasil pasti setidaknya 132 meskipun volume pencarian belum diketahui."},
+        {"id": "o3", "text": "Tingkat keberhasilan kata kunci singkat pasti naik mendekati tingkat judul lengkap."},
+        {"id": "o4", "text": "Tingkat keberhasilan keseluruhan tetap karena sistem katalog tidak berubah."},
+        {"id": "o5", "text": "Tingkat keberhasilan gabungan cenderung naik karena pencarian berjudul lengkap memiliki tingkat keberhasilan lebih tinggi."}
+      ]
+    },
+    {
+      "id": "tiu-r7-induktif-04",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "induktif",
+      "difficulty": "Sedang",
+      "prompt": "Dalam empat uji lapangan, alat sederhana tetap berfungsi ketika gerimis. Satu uji hujan deras membuat alat berhenti. Tim hanya pernah menguji satu unit. Klaim mana yang paling didukung?",
+      "explanation": "Data langsung mendukung hasil untuk unit dan kondisi yang benar-benar diuji. Data itu belum cukup untuk menetapkan toleransi seluruh unit, penyebab teknis pasti, atau kinerja pada jenis cuaca lain.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "Hujan deras selalu menjadi satu-satunya penyebab alat ini berhenti."},
+        {"id": "o2", "text": "Semua unit dari model yang sama tahan pada semua gerimis."},
+        {"id": "o3", "text": "Kegagalan tunggal membuktikan alat tidak cocok dipakai di luar ruangan."},
+        {"id": "o4", "text": "Unit yang diuji tetap berfungsi pada gerimis yang diamati, tetapi telah gagal pada satu uji hujan deras."},
+        {"id": "o5", "text": "Empat hasil gerimis tidak memberi informasi karena satu hasil hujan deras berbeda."}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-04",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sulit",
+      "prompt": "P adalah persentase berkas lolos jika 18 dari 24 berkas di loket pertama dan 28 dari 40 berkas di loket kedua lolos. Q adalah persentase gabungan untuk dua loket lain dengan kelolosan 12 dari 15 dan 18 dari 25. Berapa Q − P dalam poin persentase?",
+      "explanation": "Gabungkan pembilang dan penyebut menurut kelompok. P = 46/64 × 100% = 71,875% dan Q = 30/40 × 100% = 75%. Selisihnya 3,125 poin persentase.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "−3,125"},
+        {"id": "o2", "text": "3,125"},
+        {"id": "o3", "text": "5,000"},
+        {"id": "o4", "text": "3,500"},
+        {"id": "o5", "text": "2,500"}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-05",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sedang",
+      "prompt": "P = (3/5)² × 25/12 dan Q = √(49/64) − 1/4. Berapa P/Q?",
+      "explanation": "P = 9/12 = 3/4. Q = 7/8 − 2/8 = 5/8. Rasionya (3/4) ÷ (5/8) = 6/5.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "1/8"},
+        {"id": "o2", "text": "9/10"},
+        {"id": "o3", "text": "3/2"},
+        {"id": "o4", "text": "6/5"},
+        {"id": "o5", "text": "5/6"}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-06",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sedang",
+      "prompt": "Mesin P memerlukan 12 menit persiapan, lalu menyelesaikan 24 salinan dalam 3 menit per salinan. Mesin Q memerlukan 8 menit persiapan, lalu menyelesaikan 18 salinan dalam 4 menit per salinan. Berapa rasio waktu total P terhadap Q?",
+      "explanation": "Waktu P = 12 + 24 × 3 = 84 menit, sedangkan Q = 8 + 18 × 4 = 80 menit. Jadi P : Q = 84 : 80 = 21 : 20.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "6 : 5"},
+        {"id": "o2", "text": "3 : 2"},
+        {"id": "o3", "text": "1 : 1"},
+        {"id": "o4", "text": "21 : 20"},
+        {"id": "o5", "text": "20 : 21"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-05",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sulit",
+      "prompt": "Jika x + 1/x = 7/2 dan x ≠ 0, berapa x⁴ + 1/x⁴?",
+      "explanation": "Pertama, x² + 1/x² = (7/2)² − 2 = 41/4. Kuadratkan lagi dan kurangi 2. Hasilnya 1681/16 − 32/16 = 1649/16.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "1713/16"},
+        {"id": "o2", "text": "1649/16"},
+        {"id": "o3", "text": "1681/16"},
+        {"id": "o4", "text": "2401/16"},
+        {"id": "o5", "text": "41/4"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-06",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sedang",
+      "prompt": "Berapa hasil (3/8 ÷ 5/12) + (7/15 ÷ 14/25)?",
+      "explanation": "Bagian pertama 3/8 × 12/5 = 9/10. Bagian kedua 7/15 × 25/14 = 5/6. Jumlahnya (27 + 25)/30 = 26/15.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "7/4"},
+        {"id": "o2", "text": "13/15"},
+        {"id": "o3", "text": "17/15"},
+        {"id": "o4", "text": "23/30"},
+        {"id": "o5", "text": "26/15"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-07",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sedang",
+      "prompt": "Hitung (17² − 13²)/(9² − 7²).",
+      "explanation": "Pecah selisih kuadrat menjadi hasil kali jumlah dan selisih. Pembilangnya 30 × 4 dan penyebutnya 16 × 2. Hasilnya 120/32 = 15/4.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "15/4"},
+        {"id": "o2", "text": "17/7"},
+        {"id": "o3", "text": "15/8"},
+        {"id": "o4", "text": "8/15"},
+        {"id": "o5", "text": "4"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-08",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sulit",
+      "prompt": "Hitung jumlah 41 + 42 + 43 + … + 64, lalu kurangi hasilnya dengan jumlah 1 + 2 + 3 + … + 19.",
+      "explanation": "Jumlah pertama punya 24 suku dengan rata-rata 52,5, sehingga 1.260. Jumlah kedua punya 19 suku dengan rata-rata 10, sehingga 190. Selisihnya 1.070.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "1.240"},
+        {"id": "o2", "text": "1.075"},
+        {"id": "o3", "text": "1.089"},
+        {"id": "o4", "text": "1.070"},
+        {"id": "o5", "text": "1.450"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-04",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sulit",
+      "prompt": "Sinta bersepeda 24 km ke lokasi acara dengan kecepatan 18 km/jam lalu beristirahat 20 menit. Ia pulang lewat jalan yang sama dengan kecepatan 24 km/jam. Berapa kecepatan rata-rata sejak berangkat sampai pulang, termasuk waktu istirahat?",
+      "explanation": "Jarak total 48 km. Waktu total = 24/18 + 1/3 + 24/24 = 8/3 jam. Rata-ratanya 48 ÷ (8/3) = 18 km/jam.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "21 km/jam"},
+        {"id": "o2", "text": "19,2 km/jam"},
+        {"id": "o3", "text": "18 km/jam"},
+        {"id": "o4", "text": "24 km/jam"},
+        {"id": "o5", "text": "20,57 km/jam"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-05",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sedang",
+      "prompt": "Pada peta berskala 1 : 2.500, sebidang halaman berbentuk persegi panjang berukuran 3,6 cm × 2,4 cm. Jalur selebar 8 m membentang dari tepi ke tepi sejajar dengan sisi pendek halaman. Berapa luas halaman yang tersisa di luar jalur?",
+      "explanation": "Satu cm di peta mewakili 25 m. Panjang dan lebar nyata 90 m dan 60 m. Luas halaman 5.400 m², dan luas jalur 8 × 60 = 480 m². Sisanya 4.920 m².",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "4.920 m²"},
+        {"id": "o2", "text": "5.200 m²"},
+        {"id": "o3", "text": "4.680 m²"},
+        {"id": "o4", "text": "5.880 m²"},
+        {"id": "o5", "text": "5.392 m²"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-06",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sedang",
+      "prompt": "Tiga rak mula-mula menampung 156 map. Rak pertama menampung dua kali isi rak kedua, sedangkan rak ketiga menampung 12 map lebih sedikit daripada rak kedua. Setelah 9 map dipindah dari rak pertama ke rak ketiga, berapa isi rak ketiga?",
+      "explanation": "Misalkan rak kedua berisi x. Persamaan 2x + x + (x − 12) = 156 memberi x = 42. Rak ketiga berawal dari 30 map dan menerima 9, sehingga berisi 39 map.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "30 map"},
+        {"id": "o2", "text": "39 map"},
+        {"id": "o3", "text": "54 map"},
+        {"id": "o4", "text": "51 map"},
+        {"id": "o5", "text": "42 map"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-04",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sulit",
+      "prompt": "Tentukan pecahan berikutnya pada deret 1/3, 2/7, 3/13, 4/21, 5/31, 6/43, …",
+      "explanation": "Pembilang naik satu. Selisih penyebut 4, 6, 8, 10, 12, sehingga penyebut berikutnya 43 + 14 = 57. Suku yang dicari 7/57.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "7/57"},
+        {"id": "o2", "text": "7/55"},
+        {"id": "o3", "text": "7/56"},
+        {"id": "o4", "text": "8/57"},
+        {"id": "o5", "text": "7/59"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-05",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sulit",
+      "prompt": "Manakah kelanjutan deret 20, 22, 19, 24, 17, 28, 15, …?",
+      "explanation": "Perubahannya +2, −3, +5, −7, +11, −13. Tanda bergantian dan besar perubahan memakai bilangan prima berurutan. Berikutnya +17, sehingga hasilnya 32.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "−2"},
+        {"id": "o2", "text": "26"},
+        {"id": "o3", "text": "28"},
+        {"id": "o4", "text": "30"},
+        {"id": "o5", "text": "32"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-06",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sedang",
+      "prompt": "Setiap suku pada deret 12, 23, 35, 58, 813, 1321, … menggabungkan dua bilangan bertetangga dari satu barisan. Manakah suku berikutnya?",
+      "explanation": "Pisahkan menjadi (1,2), (2,3), (3,5), (5,8), (8,13), (13,21). Bilangan berikutnya di barisan internal 13 + 21 = 34. Pasangan berikutnya (21,34), ditulis 2134.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "2134"},
+        {"id": "o2", "text": "2131"},
+        {"id": "o3", "text": "1328"},
+        {"id": "o4", "text": "3421"},
+        {"id": "o5", "text": "2133"}
+      ]
+    },
+    {
+      "id": "tiu-r7-kecukupan-data-03",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "kecukupan-data",
+      "difficulty": "Sulit",
+      "prompt": "Berapakah hasil kali a dan b, jika a dan b bilangan real?\n(1) a² + b² = 50.\n(2) (a − b)² = 36.\nPilih penilaian kecukupan data.",
+      "explanation": "Dari identitas (a − b)² = a² + b² − 2ab, kedua pernyataan memberi 2ab = 14, sehingga ab = 7. Masing-masing pernyataan masih mengizinkan beberapa hasil kali, misalnya (1,7) dan (5,5) untuk (1), serta (6,0) dan (7,1) untuk (2).",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "Kedua pernyataan bersama-sama pun tidak cukup."},
+        {"id": "o2", "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup."},
+        {"id": "o3", "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup."},
+        {"id": "o4", "text": "Masing-masing pernyataan cukup jika digunakan sendiri."},
+        {"id": "o5", "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup."}
+      ]
+    },
+    {
+      "id": "tiu-r7-kecukupan-data-04",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "kecukupan-data",
+      "difficulty": "Sedang",
+      "prompt": "Apakah volume kotak X lebih besar daripada volume kotak Y?\n(1) Luas alas X dua kali luas alas Y.\n(2) Tinggi X adalah separuh tinggi Y.\nPilih penilaian kecukupan data.",
+      "explanation": "Masing-masing pernyataan belum menentukan rasio volume. Jika digabungkan, rasio volume X terhadap Y adalah 2 × 1/2 = 1, sehingga jawabannya pasti tidak.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup."},
+        {"id": "o2", "text": "Kedua pernyataan bersama-sama pun tidak cukup."},
+        {"id": "o3", "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup."},
+        {"id": "o4", "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup."},
+        {"id": "o5", "text": "Masing-masing pernyataan cukup jika digunakan sendiri."}
+      ]
+    },
+    {
+      "id": "tiu-r7-serial-03",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "serial",
+      "difficulty": "Sedang",
+      "prompt": "Ikuti urutan gambar dari kiri ke kanan pada baris atas, lalu pada baris bawah. Gambar mana yang menempati posisi ke-7?",
+      "explanation": "Susunan bentuk berulang dari persegi ke segitiga, belah ketupat, dan segitiga. Panah maju 135° searah jarum jam, sedangkan penanda berpindah ke sudut yang berseberangan setiap langkah. Arsiran muncul setiap tiga panel.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "belah ketupat terisi, panah ke kanan atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-03-o1.png", "alt": "belah ketupat terisi, panah ke kanan atas, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "segitiga terisi, panah ke kanan atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-03-o2.png", "alt": "segitiga terisi, panah ke kanan atas, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "belah ketupat bergaris, panah ke kanan atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-03-o3.png", "alt": "belah ketupat bergaris, panah ke kanan atas, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "belah ketupat terisi, panah ke kanan bawah, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-03-o4.png", "alt": "belah ketupat terisi, panah ke kanan bawah, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "belah ketupat terisi, panah ke kanan atas, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-03-o5.png", "alt": "belah ketupat terisi, panah ke kanan atas, penanda di sudut kiri bawah", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-03-p.png", "alt": "Urutan delapan panel dibaca dari kiri ke kanan, baris atas lalu baris bawah. Baris luar 1: panel 1 (persegi terisi, panah ke kiri atas, penanda di sudut kanan bawah) | panel 2 (segitiga bergaris, panah ke kanan, penanda di sudut kiri atas) | panel 3 (belah ketupat bergaris, panah ke kiri bawah, penanda di sudut kanan bawah) | panel 4 (segitiga terisi, panah ke atas, penanda di sudut kiri atas) Baris luar 2: panel 1 (persegi bergaris, panah ke kanan bawah, penanda di sudut kanan bawah) | panel 2 (segitiga bergaris, panah ke kiri, penanda di sudut kiri atas) | panel 3 (panel kosong bertanda tanya) | panel 4 (segitiga bergaris, panah ke bawah, penanda di sudut kiri atas)", "width": 506, "height": 256}
+    },
+    {
+      "id": "tiu-r7-serial-04",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "serial",
+      "difficulty": "Sulit",
+      "prompt": "Ikuti urutan gambar dari kiri ke kanan pada baris atas, lalu pada baris bawah. Gambar mana yang menempati posisi ke-7?",
+      "explanation": "Siklusnya dua langkah. Cerminkan terhadap diagonal kiri atas–kanan bawah, lalu pada langkah berikutnya geser kolom satu ke kanan secara melingkar dan balik semua arsiran.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah; baris 2: kiri, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-04-o1.png", "alt": "baris 1: tengah; baris 2: kiri, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri; baris 2: tengah, kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-04-o2.png", "alt": "baris 1: kiri; baris 2: tengah, kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-04-o3.png", "alt": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: tengah, kanan; baris 2: kiri; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-04-o4.png", "alt": "baris 1: tengah, kanan; baris 2: kiri; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-04-o5.png", "alt": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-04-p.png", "alt": "Urutan delapan panel dibaca dari kiri ke kanan, baris atas lalu baris bawah. Baris luar 1: panel 1 (baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kiri) | panel 2 (baris 1: kiri, kanan; baris 2: kiri, tengah; baris 3: tengah) | panel 3 (baris 1: kanan; baris 2: kiri; baris 3: kiri, tengah) | panel 4 (baris 1: tengah, kanan; baris 2: kanan; baris 3: kiri) Baris luar 2: panel 1 (baris 1: tengah; baris 2: tengah, kanan; baris 3: kiri, kanan) | panel 2 (baris 1: kanan; baris 2: kiri, tengah; baris 3: tengah, kanan) | panel 3 (panel kosong bertanda tanya) | panel 4 (baris 1: tengah; baris 2: kiri, kanan; baris 3: kiri)", "width": 506, "height": 256}
+    },
+    {
+      "id": "tiu-r7-matriks-03",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "matriks",
+      "difficulty": "Sedang",
+      "prompt": "Pada setiap baris, panel di kanan dibentuk dari panel kiri dan panel tengah dengan aturan yang sama. Lengkapi panel kanan bawah.",
+      "explanation": "Salin arsiran panel kedua, lalu hapus dari salinan itu semua posisi yang sudah gelap pada panel pertama. Terapkan aturan ini pada dua panel di baris terbawah.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, tengah; baris 2: kiri; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-03-o1.png", "alt": "baris 1: kiri, tengah; baris 2: kiri; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-03-o2.png", "alt": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-03-o3.png", "alt": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: tengah, kanan; baris 2: tengah; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-03-o4.png", "alt": "baris 1: tengah, kanan; baris 2: tengah; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri; baris 2: kiri; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-03-o5.png", "alt": "baris 1: kiri; baris 2: kiri; baris 3: kiri", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-03-p.png", "alt": "Matriks dengan tiga baris dan tiga kolom. Baris luar 1: panel 1 (baris 1: kiri, kanan; baris 2: kosong; baris 3: tengah) | panel 2 (baris 1: kiri, kanan; baris 2: kiri, tengah; baris 3: kiri, kanan) | panel 3 (baris 1: kosong; baris 2: kiri, tengah; baris 3: kiri, kanan) Baris luar 2: panel 1 (baris 1: kiri, tengah; baris 2: kiri; baris 3: tengah, kanan) | panel 2 (baris 1: kanan; baris 2: kiri, tengah; baris 3: kiri, tengah, kanan) | panel 3 (baris 1: kanan; baris 2: tengah; baris 3: kiri) Baris luar 3: panel 1 (baris 1: kiri; baris 2: kiri, kanan; baris 3: kiri, tengah, kanan) | panel 2 (baris 1: tengah, kanan; baris 2: tengah, kanan; baris 3: tengah, kanan) | panel 3 (panel kosong bertanda tanya)", "width": 381, "height": 381}
+    },
+    {
+      "id": "tiu-r7-matriks-04",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "matriks",
+      "difficulty": "Sulit",
+      "prompt": "Pada setiap baris, panel di kanan dibentuk dari panel kiri dan panel tengah dengan aturan yang sama. Lengkapi panel kanan bawah.",
+      "explanation": "Putar panel kiri 180°. Pertahankan hanya posisi yang gelap pada hasil putaran dan juga gelap pada panel tengah. Terapkan aturan ini pada dua panel di baris terbawah.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "baris 1: kosong; baris 2: tengah; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-04-o1.png", "alt": "baris 1: kosong; baris 2: tengah; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kosong; baris 2: kosong; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-04-o2.png", "alt": "baris 1: kosong; baris 2: kosong; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-04-o3.png", "alt": "baris 1: kiri, tengah; baris 2: kosong; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kanan; baris 2: kiri, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-04-o4.png", "alt": "baris 1: kanan; baris 2: kiri, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kanan; baris 2: kiri, tengah, kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-04-o5.png", "alt": "baris 1: kanan; baris 2: kiri, tengah, kanan; baris 3: kiri, kanan", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-04-p.png", "alt": "Matriks dengan tiga baris dan tiga kolom. Baris luar 1: panel 1 (baris 1: kiri, kanan; baris 2: kanan; baris 3: tengah, kanan) | panel 2 (baris 1: kiri; baris 2: kanan; baris 3: tengah, kanan) | panel 3 (baris 1: kiri; baris 2: kosong; baris 3: kanan) Baris luar 2: panel 1 (baris 1: kanan; baris 2: kosong; baris 3: kiri, tengah) | panel 2 (baris 1: kiri, tengah, kanan; baris 2: kiri, tengah, kanan; baris 3: kosong) | panel 3 (baris 1: tengah, kanan; baris 2: kosong; baris 3: kosong) Baris luar 3: panel 1 (baris 1: kiri, tengah; baris 2: kosong; baris 3: tengah) | panel 2 (baris 1: kanan; baris 2: kiri, kanan; baris 3: tengah, kanan) | panel 3 (panel kosong bertanda tanya)", "width": 381, "height": 381}
+    },
+    {
+      "id": "tiu-r7-analogi-gambar-03",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "analogi-gambar",
+      "difficulty": "Sedang",
+      "prompt": "Samakan hubungan dari panel kiri ke panel kanan pada baris pertama dengan hubungan pada baris kedua. Pilih panel yang mengisi tanda tanya.",
+      "explanation": "Pantulkan kisi pada diagonal kanan atas–kiri bawah. Sel pada diagonal itu tetap pada tempatnya. Ulangi perubahan tersebut pada panel kiri di baris kedua.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah; baris 2: kiri, kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-03-o1.png", "alt": "baris 1: tengah; baris 2: kiri, kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri, kanan; baris 2: tengah; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-03-o2.png", "alt": "baris 1: kiri, kanan; baris 2: tengah; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kanan; baris 2: tengah; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-03-o3.png", "alt": "baris 1: kanan; baris 2: tengah; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kosong; baris 2: kiri, kanan; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-03-o4.png", "alt": "baris 1: kosong; baris 2: kiri, kanan; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri; baris 2: kanan; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-03-o5.png", "alt": "baris 1: kiri; baris 2: kanan; baris 3: kiri", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-03-p.png", "alt": "Dua pasangan panel. Baris luar 1: panel 1 (baris 1: kanan; baris 2: kanan; baris 3: tengah) | panel 2 (baris 1: tengah, kanan; baris 2: kiri; baris 3: kosong) Baris luar 2: panel 1 (baris 1: tengah; baris 2: kanan; baris 3: tengah) | panel 2 (panel kosong bertanda tanya)", "width": 256, "height": 256}
+    },
+    {
+      "id": "tiu-r7-analogi-gambar-04",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "analogi-gambar",
+      "difficulty": "Sulit",
+      "prompt": "Samakan hubungan dari panel kiri ke panel kanan pada baris pertama dengan hubungan pada baris kedua. Pilih panel yang mengisi tanda tanya.",
+      "explanation": "Geser ketiga kolom satu posisi ke kanan dengan kolom kanan kembali ke kiri. Setelah itu cerminkan kisi kiri–kanan. Ulangi perubahan tersebut pada panel kiri di baris kedua.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, tengah; baris 2: tengah; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-04-o1.png", "alt": "baris 1: kiri, tengah; baris 2: tengah; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri; baris 2: kiri, kanan; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-04-o2.png", "alt": "baris 1: kiri; baris 2: kiri, kanan; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, tengah, kanan; baris 2: kiri, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-04-o3.png", "alt": "baris 1: kiri, tengah, kanan; baris 2: kiri, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, tengah; baris 2: tengah; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-04-o4.png", "alt": "baris 1: kiri, tengah; baris 2: tengah; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-04-o5.png", "alt": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-04-p.png", "alt": "Dua pasangan panel. Baris luar 1: panel 1 (baris 1: tengah; baris 2: tengah, kanan; baris 3: tengah) | panel 2 (baris 1: kiri; baris 2: kiri, kanan; baris 3: kiri) Baris luar 2: panel 1 (baris 1: kiri, tengah; baris 2: kiri; baris 3: kiri, tengah, kanan) | panel 2 (panel kosong bertanda tanya)", "width": 256, "height": 256}
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-04",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sulit",
+      "prompt": "Bayangkan empat kisi bisa dijajarkan dengan memutar bingkainya, tanpa membalik permukaan. Manakah kisi yang tidak mungkin dijajarkan dengan keempatnya?",
+      "explanation": "Empat kisi adalah putaran dari susunan yang sama. Kisi terpilih memiliki orientasi cermin. Mencoba semua putaran seperempat lingkaran tidak menghasilkan susunan tersebut.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: kosong; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-04-o1.png", "alt": "baris 1: kosong; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah; baris 2: tengah, kanan; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-04-o2.png", "alt": "baris 1: tengah; baris 2: tengah, kanan; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: tengah; baris 2: kiri, tengah; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-04-o3.png", "alt": "baris 1: tengah; baris 2: kiri, tengah; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, tengah; baris 2: kiri, tengah; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-04-o4.png", "alt": "baris 1: kiri, tengah; baris 2: kiri, tengah; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: tengah, kanan; baris 2: kiri, tengah, kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-04-o5.png", "alt": "baris 1: tengah, kanan; baris 2: kiri, tengah, kanan; baris 3: kosong", "width": 131, "height": 131}}
+      ]
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-05",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sulit",
+      "prompt": "Putar setiap kisi setengah putaran dengan kotak tengah sebagai poros. Manakah yang tidak kembali ke susunan arsiran awalnya?",
+      "explanation": "Pada empat kisi, setiap kotak gelap di luar pusat memiliki pasangan gelap tepat di seberang titik tengah. Kisi terpilih melanggar pasangan tersebut.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah; baris 2: kiri, tengah, kanan; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-05-o1.png", "alt": "baris 1: tengah; baris 2: kiri, tengah, kanan; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri, kanan; baris 2: tengah; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-05-o2.png", "alt": "baris 1: kiri, kanan; baris 2: tengah; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: tengah, kanan; baris 2: tengah; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-05-o3.png", "alt": "baris 1: tengah, kanan; baris 2: tengah; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-05-o4.png", "alt": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: tengah, kanan; baris 2: tengah, kanan; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-05-o5.png", "alt": "baris 1: tengah, kanan; baris 2: tengah, kanan; baris 3: tengah", "width": 131, "height": 131}}
+      ]
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-06",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sedang",
+      "prompt": "Empat gambar memiliki hubungan tetap antara jenis bentuk dan apakah arah panahnya lurus atau diagonal. Manakah yang menyimpang?",
+      "explanation": "Pada empat gambar, segitiga selalu memakai panah diagonal. Persegi dan belah ketupat memakai arah atas, bawah, kiri, atau kanan. Gambar terpilih menyalahi pembagian tersebut.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "segitiga terisi, panah ke kiri bawah, penanda di sudut kiri atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-06-o1.png", "alt": "segitiga terisi, panah ke kiri bawah, penanda di sudut kiri atas", "width": 131, "height": 131}},
+        {"id": "o2", "text": "segitiga bergaris, panah ke kiri atas, penanda di sudut kanan atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-06-o2.png", "alt": "segitiga bergaris, panah ke kiri atas, penanda di sudut kanan atas", "width": 131, "height": 131}},
+        {"id": "o3", "text": "segitiga terisi, panah ke kiri bawah, penanda di sudut kanan atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-06-o3.png", "alt": "segitiga terisi, panah ke kiri bawah, penanda di sudut kanan atas", "width": 131, "height": 131}},
+        {"id": "o4", "text": "persegi terisi, panah ke bawah, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-06-o4.png", "alt": "persegi terisi, panah ke bawah, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "persegi terisi, panah ke kiri bawah, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-06-o5.png", "alt": "persegi terisi, panah ke kiri bawah, penanda di sudut kanan bawah", "width": 131, "height": 131}}
+      ]
+    }
+  ],
+  "tryout-3": [
+    {
+      "id": "tiu-r7-analitis-07",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sulit",
+      "prompt": "Pada tiga hari berturut-turut, setiap hari ada satu pengiriman pagi dan satu sore. Kode kiriman adalah Arus, Bukit, Cemara, Danau, Embun, dan Fajar. Arus dikirim sehari sebelum Embun dan keduanya pagi. Cemara dikirim sore hari yang sama dengan Embun. Fajar dikirim pagi hari. Danau dikirim sesudah Fajar tetapi sebelum Cemara, pada hari yang berbeda dari Arus. Kiriman apa yang harus dikirim pada sore hari pertama?",
+      "explanation": "Jika Embun dan Cemara dikirim pada hari kedua, Arus menempati pagi pertama dan tidak tersisa pengiriman pagi untuk Fajar sebelum Cemara. Jadi Embun dan Cemara berada pada hari ketiga, Arus pada pagi kedua, serta Fajar pada pagi pertama. Danau datang sesudah Fajar, sebelum Cemara, dan bukan pada hari Arus. Danau mengisi sore pertama dan Bukit mengisi sore kedua.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "Cemara"},
+        {"id": "o2", "text": "Fajar"},
+        {"id": "o3", "text": "Bukit"},
+        {"id": "o4", "text": "Danau"},
+        {"id": "o5", "text": "Arus"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analitis-08",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sedang",
+      "prompt": "Tim restorasi memilih tepat tiga dari enam kegiatan: Alur, Batas, Contoh, Daftar, Evaluasi, dan Formulir. Alur dan Daftar harus dipilih bersama atau sama-sama tidak dipilih. Contoh dan Evaluasi tidak boleh dipilih bersama. Jika Formulir dipilih, Contoh juga harus dipilih. Jika Evaluasi dipilih, susunan mana yang mungkin?",
+      "explanation": "Evaluasi menyingkirkan Contoh, sehingga Formulir juga tersisih. Memilih Alur bersama Daftar memenuhi dua slot tersisa. Pilihan lainnya melanggar kewajiban berpasangan atau larangan terkait Contoh.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Batas, Evaluasi, Formulir"},
+        {"id": "o2", "text": "Alur, Evaluasi, Formulir"},
+        {"id": "o3", "text": "Alur, Daftar, Evaluasi"},
+        {"id": "o4", "text": "Alur, Batas, Evaluasi"},
+        {"id": "o5", "text": "Daftar, Contoh, Evaluasi"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analitis-09",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sedang",
+      "prompt": "Peserta Nila, Oki, Prita, Rudi, dan Sani mendaftar pada lima hari berbeda dari Senin sampai Jumat. Oki mendaftar setelah Prita. Rudi mendaftar tepat sehari setelah Sani. Nila mendaftar pada Kamis. Antara hari daftar Prita dan hari daftar Oki ada tepat satu hari. Jika Oki tidak mendaftar pada Rabu, kapan Sani mendaftar?",
+      "explanation": "Selisih dua hari memberi kemungkinan pasangan Senin–Rabu, Selasa–Kamis, dan Rabu–Jumat untuk Prita–Oki. Pasangan pertama gugur karena Oki bukan Rabu, pasangan kedua berbenturan dengan Nila. Prita dan Oki berarti Rabu dan Jumat. Sani dan Rudi mengisi Senin dan Selasa secara berurutan.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Kamis"},
+        {"id": "o2", "text": "Senin"},
+        {"id": "o3", "text": "Rabu"},
+        {"id": "o4", "text": "Selasa"},
+        {"id": "o5", "text": "Jumat"}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-07",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sedang",
+      "prompt": "Semua perangkat portabel terdaftar di inventaris lapangan. Semua perangkat pinjaman dapat dibawa keluar ruangan. Tidak ada perangkat yang boleh dibawa keluar ruangan yang terdaftar di inventaris lapangan. Apa yang dapat disimpulkan?",
+      "explanation": "Perangkat pinjaman boleh dibawa keluar sehingga tidak tercatat dalam inventaris lapangan. Perangkat portabel selalu tercatat di inventaris itu. Kedua kelompok tidak dapat beririsan.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Semua perangkat yang tidak dipinjam bersifat portabel."},
+        {"id": "o2", "text": "Tidak ada perangkat pinjaman yang portabel."},
+        {"id": "o3", "text": "Sebagian perangkat pinjaman portabel."},
+        {"id": "o4", "text": "Semua perangkat nonportabel dipinjamkan."},
+        {"id": "o5", "text": "Tidak ada perangkat portabel yang dicatat di inventaris mana pun."}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-08",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sulit",
+      "prompt": "Seluruh kartu akses studio memiliki kode dua huruf. Kartu akses studio yang masih berlaku mempunyai tanggal kedaluwarsa tercetak. Tidak ada kartu bertanggal kedaluwarsa tercetak yang masuk kotak daur ulang. Sebagian kartu berkode dua huruf masuk kotak daur ulang. Manakah simpulan yang pasti?",
+      "explanation": "Ambil kartu dua huruf dalam kotak daur ulang. Kartu itu tidak bertanggal kedaluwarsa tercetak, sehingga tidak dapat menjadi kartu akses studio yang masih berlaku. Kartu itu masih mungkin merupakan kartu akses studio yang sudah kedaluwarsa.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Sebagian kartu berkode dua huruf bukan kartu akses studio yang masih berlaku."},
+        {"id": "o2", "text": "Semua kartu berkode dua huruf adalah kartu akses studio."},
+        {"id": "o3", "text": "Sebagian kartu akses studio yang masih berlaku masuk kotak daur ulang."},
+        {"id": "o4", "text": "Semua kartu yang tidak masuk kotak daur ulang memiliki tanggal kedaluwarsa tercetak."},
+        {"id": "o5", "text": "Tidak ada kartu akses studio yang masuk kotak daur ulang."}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-09",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sulit",
+      "prompt": "Tidak ada relawan radio yang sekaligus menjadi pengurus arsip. Sebagian peserta lokakarya menjadi relawan radio. Semua peserta lokakarya lolos pemeriksaan perangkat. Sebagian pengurus arsip juga lolos pemeriksaan perangkat. Manakah simpulan yang wajib benar?",
+      "explanation": "Peserta lokakarya yang juga relawan radio pasti lolos pemeriksaan perangkat, dan larangan rangkap peran memastikan ia bukan pengurus arsip. Premis terakhir menunjukkan pemeriksaan perangkat juga dapat dilalui kelompok lain.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "Semua orang yang lolos pemeriksaan perangkat bukan pengurus arsip."},
+        {"id": "o2", "text": "Semua orang yang lolos pemeriksaan perangkat merupakan peserta lokakarya."},
+        {"id": "o3", "text": "Ada peserta lokakarya yang menjadi pengurus arsip."},
+        {"id": "o4", "text": "Ada orang yang lolos pemeriksaan perangkat dan bukan pengurus arsip."},
+        {"id": "o5", "text": "Ada pengurus arsip yang sekaligus relawan radio."}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-07",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sulit",
+      "prompt": "Pilih hubungan yang setara dengan EPILOG : LAKON.",
+      "explanation": "Epilog berada di bagian penutup lakon. Koda adalah bagian penutup komposisi musik. Sampul dapat memuat bagian belakang buku, tetapi tidak menjadi bagian penutup cerita.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "simfoni : orkestra"},
+        {"id": "o2", "text": "babak pertama : drama"},
+        {"id": "o3", "text": "sampul : novel"},
+        {"id": "o4", "text": "koda : komposisi musik"},
+        {"id": "o5", "text": "jeda : pertunjukan"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-08",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sedang",
+      "prompt": "Manakah pasangan yang paling sepadan dengan SUHU : TERMOMETER?",
+      "explanation": "Besaran pertama diukur dengan alat pada unsur kedua. Termometer mengukur suhu, dan neraca mengukur massa. Liter dan jengkal adalah satuan, sedangkan kalender menyusun tanggal.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "waktu : kalender tahunan"},
+        {"id": "o2", "text": "berat : gaya tarik bumi"},
+        {"id": "o3", "text": "panjang : jengkal"},
+        {"id": "o4", "text": "massa : neraca"},
+        {"id": "o5", "text": "volume : liter"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-09",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sulit",
+      "prompt": "Hubungan TEROPONG : BENDA JAUH paling sepadan dengan pasangan mana?",
+      "explanation": "Teropong membuat benda jauh dapat diamati dengan jelas. Mikroskop melakukan hal serupa untuk benda yang terlalu kecil bagi pandangan biasa. Pasangan alat ukur, penentu arah, dan sumber cahaya tidak memiliki hubungan pengamatan optik yang sama.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "penggaris : panjang benda"},
+        {"id": "o2", "text": "kompas : posisi mata angin"},
+        {"id": "o3", "text": "kamera : salinan citra"},
+        {"id": "o4", "text": "mikroskop : objek terlalu kecil untuk dilihat jelas"},
+        {"id": "o5", "text": "lampu : ruang gelap"}
+      ]
+    },
+    {
+      "id": "tiu-r7-induktif-05",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "induktif",
+      "difficulty": "Sulit",
+      "prompt": "Sebuah kantor menilai sistem antrean baru. Selama masa percobaan, nomor yang terpanggil tetapi tidak hadir dikeluarkan dari perhitungan waktu tunggu. Sistem lama mencatat nomor seperti itu sampai loket tutup. Rata-rata yang dilaporkan turun sesudah pergantian. Langkah mana yang paling membantu menilai apakah layanan bagi orang yang benar-benar dilayani membaik?",
+      "explanation": "Angka lama dan baru dibentuk dari kelompok berbeda. Menghitung waktu tunggu untuk orang yang dilayani, dengan kriteria yang sama pada kedua periode, memperbaiki keterbandingan ukuran.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Hitung ulang dua periode menggunakan kriteria yang sama untuk nomor yang hadir dan dilayani."},
+        {"id": "o2", "text": "Bandingkan rata-rata baru dengan target waktu yang ditetapkan tahun berikutnya."},
+        {"id": "o3", "text": "Ambil jumlah seluruh nomor dari dua periode lalu bandingkan tanpa data waktu."},
+        {"id": "o4", "text": "Tambahkan seluruh nomor yang tidak hadir ke periode baru dan beri waktu tunggu nol."},
+        {"id": "o5", "text": "Tambah jumlah hari pengamatan tanpa mengubah definisi yang dipakai."}
+      ]
+    },
+    {
+      "id": "tiu-r7-induktif-06",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "induktif",
+      "difficulty": "Sedang",
+      "prompt": "Sebuah survei meminta pengunjung menilai kebersihan dan keramahan. Sebanyak 70% responden menilai bersih dan 60% menilai ramah. Jawaban dua pertanyaan dianalisis terpisah. Simpulan manakah yang didukung?",
+      "explanation": "Jumlah dua proporsi adalah 130%. Karena responden seluruhnya hanya 100%, minimal 30% responden harus masuk kedua kelompok. Hasil terpisah tidak menunjukkan besar irisan yang tepat.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "Tepat 42% responden memberi kedua penilaian positif."},
+        {"id": "o2", "text": "Sebanyak 10% responden tidak memberi salah satu pun penilaian positif."},
+        {"id": "o3", "text": "Kedua penilaian positif pasti diberikan oleh kelompok berbeda."},
+        {"id": "o4", "text": "Setidaknya 30% responden memberi kedua penilaian positif."},
+        {"id": "o5", "text": "Seluruh responden yang menilai ramah juga menilai bersih."}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-07",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sulit",
+      "prompt": "Untuk n bilangan bulat positif, P = 1/(n + 1) + 1/(n + 3) dan Q = 2/(n + 2). Hubungan mana yang selalu benar?",
+      "explanation": "P = 2(n + 2)/((n + 2)² − 1). Pembilangnya sama dengan Q bila Q ditulis sebagai 2(n + 2)/(n + 2)². Karena penyebut P lebih kecil dan keduanya positif, P > Q.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "P < Q"},
+        {"id": "o2", "text": "P > Q"},
+        {"id": "o3", "text": "Keduanya berganti urutan sesuai paritas n."},
+        {"id": "o4", "text": "P = Q hanya saat n = 1."},
+        {"id": "o5", "text": "P = Q"}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-08",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sedang",
+      "prompt": "P adalah rata-rata dari 12, 17, 21, 29, dan 31. Q adalah median dari 18, 22, 24, 25, dan 30. Berapa Q − P?",
+      "explanation": "Jumlah data pertama 110, sehingga P = 22. Median daftar kedua adalah suku tengah, yaitu 24. Maka Q − P = 2.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "3"},
+        {"id": "o2", "text": "−2"},
+        {"id": "o3", "text": "4"},
+        {"id": "o4", "text": "1"},
+        {"id": "o5", "text": "2"}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-09",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sulit",
+      "prompt": "P = 13⁴ × 3⁵ dan Q = 39⁴ × 9. Berapa P/Q?",
+      "explanation": "Ganti 39 dengan 13 × 3 dan 9 dengan 3². Maka Q = 13⁴ × 3⁶. Setelah faktor 13⁴ dicoret, P/Q = 3⁵/3⁶ = 1/3.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "1/9"},
+        {"id": "o2", "text": "3"},
+        {"id": "o3", "text": "1"},
+        {"id": "o4", "text": "1/3"},
+        {"id": "o5", "text": "9"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-09",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sedang",
+      "prompt": "Tentukan nilai (1/4)⁻² − (1/3)⁻³ + (−2)⁴.",
+      "explanation": "Pangkat negatif membalik pecahan, sehingga dua suku pertama adalah 16 dan 27. Pangkat genap suku terakhir menghasilkan 16. Hasilnya 16 − 27 + 16 = 5.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "5"},
+        {"id": "o2", "text": "−5"},
+        {"id": "o3", "text": "59"},
+        {"id": "o4", "text": "−27"},
+        {"id": "o5", "text": "27"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-10",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sulit",
+      "prompt": "Untuk a dan b bilangan real, (a − b)² = 16 dan ab = 21. Berapa (a + b)²?",
+      "explanation": "Identitas (a + b)² − (a − b)² = 4ab memberi 16 + 4 × 21 = 100.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "37"},
+        {"id": "o2", "text": "100"},
+        {"id": "o3", "text": "121"},
+        {"id": "o4", "text": "79"},
+        {"id": "o5", "text": "58"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-11",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sedang",
+      "prompt": "Hitung 0,125 ÷ 0,075 − 0,18 ÷ 0,27.",
+      "explanation": "Bagian pertama sama dengan 125/75 = 5/3. Bagian kedua sama dengan 18/27 = 2/3. Selisihnya 1.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "1"},
+        {"id": "o2", "text": "−1"},
+        {"id": "o3", "text": "1/3"},
+        {"id": "o4", "text": "3/5"},
+        {"id": "o5", "text": "7/3"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-12",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sulit",
+      "prompt": "Hitung 1/(4 × 5) + 1/(5 × 6) + 1/(6 × 7) + 1/(7 × 8) + 1/(8 × 9).",
+      "explanation": "Ganti setiap 1/(n(n + 1)) dengan 1/n − 1/(n + 1). Pecahan di tengah saling menghapus, menyisakan 1/4 − 1/9 = 5/36.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "1/12"},
+        {"id": "o2", "text": "1/5"},
+        {"id": "o3", "text": "1/4"},
+        {"id": "o4", "text": "13/36"},
+        {"id": "o5", "text": "5/36"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-07",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sulit",
+      "prompt": "Pada suatu Senin, dua pemeriksaan rutin dilakukan bersamaan. Pemeriksaan A mengulang setiap 18 hari kalender, dan pemeriksaan B setiap 24 hari kalender. Berapa hari setelah Senin itu keduanya pertama kali berlangsung bersamaan lagi tepat pada hari Senin?",
+      "explanation": "Kedua pemeriksaan berimpit setiap KPK(18, 24) = 72 hari. Hari Senin berulang setiap 7 hari. Bilangan positif terkecil yang merupakan kelipatan 72 dan 7 adalah 504.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "72 hari"},
+        {"id": "o2", "text": "144 hari"},
+        {"id": "o3", "text": "168 hari"},
+        {"id": "o4", "text": "432 hari"},
+        {"id": "o5", "text": "504 hari"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-08",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sedang",
+      "prompt": "Gudang memiliki 380 botol. Satu peti besar memuat 28 botol dan satu peti kecil memuat 12 botol. Gudang dapat memakai paling banyak 10 peti besar. Jika peti besar dipakai semaksimal mungkin dan semua botol harus masuk peti, berapa peti yang diperlukan seluruhnya?",
+      "explanation": "Sepuluh peti besar menampung 280 botol, menyisakan 100. Delapan peti kecil hanya menampung 96, sehingga diperlukan 9 peti kecil. Jumlahnya 19 peti.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "19 peti"},
+        {"id": "o2", "text": "20 peti"},
+        {"id": "o3", "text": "22 peti"},
+        {"id": "o4", "text": "23 peti"},
+        {"id": "o5", "text": "18 peti"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-09",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sedang",
+      "prompt": "Rata-rata nilai 15 peserta adalah 74. Setelah nilai 68 dan 93 dikeluarkan, berapakah rata-rata 13 peserta yang tersisa?",
+      "explanation": "Jumlah awal 15 × 74 = 1.110. Kurangi 68 dan 93 untuk memperoleh 949. Rata-rata baru = 949/13 = 73.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "75"},
+        {"id": "o2", "text": "72"},
+        {"id": "o3", "text": "74"},
+        {"id": "o4", "text": "73"},
+        {"id": "o5", "text": "76"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-07",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sulit",
+      "prompt": "Tentukan suku berikutnya pada deret 4, 11, 30, 67, 128, 219, …",
+      "explanation": "Setiap suku 3 lebih besar dari kubik nomor posisinya. Enam suku itu adalah 1³ + 3 sampai 6³ + 3. Suku ketujuh 7³ + 3 = 346.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "352"},
+        {"id": "o2", "text": "349"},
+        {"id": "o3", "text": "346"},
+        {"id": "o4", "text": "343"},
+        {"id": "o5", "text": "310"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-08",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sedang",
+      "prompt": "Manakah suku berikutnya pada deret 14, 41, 19, 91, 24, 42, 29, …?",
+      "explanation": "Suku genap diperoleh dengan membalik digit suku ganjil tepat sebelumnya. Setelah 29, hasil pembalikan digitnya 92.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "96"},
+        {"id": "o2", "text": "49"},
+        {"id": "o3", "text": "34"},
+        {"id": "o4", "text": "92"},
+        {"id": "o5", "text": "84"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-09",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sedang",
+      "prompt": "Lengkapi deret 2, 7, 17, 37, 77, 157, … dengan suku berikutnya.",
+      "explanation": "Selisihnya 5, 10, 20, 40, dan 80. Dengan pelipatan dua, selisih berikutnya 160. Hasilnya 157 + 160 = 317.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "319"},
+        {"id": "o2", "text": "314"},
+        {"id": "o3", "text": "317"},
+        {"id": "o4", "text": "237"},
+        {"id": "o5", "text": "307"}
+      ]
+    },
+    {
+      "id": "tiu-r7-kecukupan-data-05",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "kecukupan-data",
+      "difficulty": "Sulit",
+      "prompt": "Berapakah jumlah tiga bilangan bulat berurutan yang semuanya positif?\n(1) Bilangan tengah habis dibagi 4.\n(2) Hasil kali bilangan pertama dan terakhir adalah 143.\nPilih penilaian kecukupan data.",
+      "explanation": "Jika n bilangan tengah, (2) memberi n² − 1 = 143. Karena n positif, n = 12 dan jumlahnya 36. Pernyataan (1) masih memungkinkan n = 4, 8, 12, dan lainnya.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Masing-masing pernyataan cukup jika digunakan sendiri."},
+        {"id": "o2", "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup."},
+        {"id": "o3", "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup."},
+        {"id": "o4", "text": "Kedua pernyataan bersama-sama pun tidak cukup."},
+        {"id": "o5", "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup."}
+      ]
+    },
+    {
+      "id": "tiu-r7-kecukupan-data-06",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "kecukupan-data",
+      "difficulty": "Sedang",
+      "prompt": "Untuk dua peristiwa A dan B, berapakah peluang tepat satu dari keduanya terjadi?\n(1) Peluang A dan B masing-masing 1/2.\n(2) Peluang gabungan A atau B adalah dua kali peluang irisan A dan B.\nPilih penilaian kecukupan data.",
+      "explanation": "Jika peluang irisan x, gabungan dari (1) adalah 1 − x. Dari (2), 1 − x = 2x sehingga x = 1/3. Peluang tepat satu adalah gabungan dikurangi irisan, yaitu 1/3. Masing-masing pernyataan masih memungkinkan lebih dari satu nilai peluang tepat satu.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Kedua pernyataan bersama-sama pun tidak cukup."},
+        {"id": "o2", "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup."},
+        {"id": "o3", "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup."},
+        {"id": "o4", "text": "Masing-masing pernyataan cukup jika digunakan sendiri."},
+        {"id": "o5", "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup."}
+      ]
+    },
+    {
+      "id": "tiu-r7-serial-05",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "serial",
+      "difficulty": "Sedang",
+      "prompt": "Ikuti urutan gambar dari kiri ke kanan pada baris atas, lalu pada baris bawah. Gambar mana yang menempati posisi ke-5?",
+      "explanation": "Bentuk mengikuti siklus segitiga, belah ketupat, persegi. Panah mundur 45° dan penanda mundur satu sudut, keduanya berlawanan arah jarum jam. Setiap panel ketiga terisi.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "belah ketupat bergaris, panah ke kiri atas, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-05-o1.png", "alt": "belah ketupat bergaris, panah ke kiri atas, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "belah ketupat bergaris, panah ke kiri atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-05-o2.png", "alt": "belah ketupat bergaris, panah ke kiri atas, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "segitiga bergaris, panah ke kiri atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-05-o3.png", "alt": "segitiga bergaris, panah ke kiri atas, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "belah ketupat bergaris, panah ke kanan atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-05-o4.png", "alt": "belah ketupat bergaris, panah ke kanan atas, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "belah ketupat terisi, panah ke kiri atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-05-o5.png", "alt": "belah ketupat terisi, panah ke kiri atas, penanda di sudut kanan bawah", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-05-p.png", "alt": "Urutan delapan panel dibaca dari kiri ke kanan, baris atas lalu baris bawah. Baris luar 1: panel 1 (segitiga bergaris, panah ke kanan bawah, penanda di sudut kanan bawah) | panel 2 (belah ketupat bergaris, panah ke kanan, penanda di sudut kanan atas) | panel 3 (persegi terisi, panah ke kanan atas, penanda di sudut kiri atas) | panel 4 (segitiga bergaris, panah ke atas, penanda di sudut kiri bawah) Baris luar 2: panel 1 (panel kosong bertanda tanya) | panel 2 (persegi terisi, panah ke kiri, penanda di sudut kanan atas) | panel 3 (segitiga bergaris, panah ke kiri bawah, penanda di sudut kiri atas) | panel 4 (belah ketupat bergaris, panah ke bawah, penanda di sudut kiri bawah)", "width": 506, "height": 256}
+    },
+    {
+      "id": "tiu-r7-serial-06",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "serial",
+      "difficulty": "Sulit",
+      "prompt": "Ikuti urutan gambar dari kiri ke kanan pada baris atas, lalu pada baris bawah. Gambar mana yang menempati posisi ke-8?",
+      "explanation": "Arsiran tepi maju satu posisi searah jarum jam pada setiap langkah ganjil. Langkah genap mengubah kotak pusat saja. Pusat yang gelap menjadi terang atau sebaliknya.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-06-o1.png", "alt": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah, kanan; baris 2: tengah, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-06-o2.png", "alt": "baris 1: tengah, kanan; baris 2: tengah, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, kanan; baris 2: tengah, kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-06-o3.png", "alt": "baris 1: kiri, kanan; baris 2: tengah, kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, kanan; baris 2: tengah, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-06-o4.png", "alt": "baris 1: kiri, kanan; baris 2: tengah, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri, tengah; baris 2: kiri, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-06-o5.png", "alt": "baris 1: kiri, tengah; baris 2: kiri, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-06-p.png", "alt": "Urutan delapan panel dibaca dari kiri ke kanan, baris atas lalu baris bawah. Baris luar 1: panel 1 (baris 1: tengah, kanan; baris 2: kiri; baris 3: kiri, kanan) | panel 2 (baris 1: kiri, kanan; baris 2: kiri, kanan; baris 3: tengah) | panel 3 (baris 1: kiri, kanan; baris 2: kiri, tengah, kanan; baris 3: tengah) | panel 4 (baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kiri, kanan) Baris luar 2: panel 1 (baris 1: kiri, tengah; baris 2: kanan; baris 3: kiri, kanan) | panel 2 (baris 1: tengah, kanan; baris 2: kiri; baris 3: tengah, kanan) | panel 3 (baris 1: tengah, kanan; baris 2: kiri, tengah; baris 3: tengah, kanan) | panel 4 (panel kosong bertanda tanya)", "width": 506, "height": 256}
+    },
+    {
+      "id": "tiu-r7-matriks-05",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "matriks",
+      "difficulty": "Sedang",
+      "prompt": "Pada setiap baris, panel di kanan dibentuk dari panel kiri dan panel tengah dengan aturan yang sama. Lengkapi panel kanan bawah.",
+      "explanation": "Kotak pada hasil menjadi gelap hanya bila posisi itu terang pada kedua panel di sebelah kirinya. Terapkan aturan ini pada dua panel di baris terbawah.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "baris 1: kosong; baris 2: kosong; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-05-o1.png", "alt": "baris 1: kosong; baris 2: kosong; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah; baris 2: kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-05-o2.png", "alt": "baris 1: tengah; baris 2: kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, kanan; baris 2: kiri, kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-05-o3.png", "alt": "baris 1: kiri, kanan; baris 2: kiri, kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri; baris 2: kosong; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-05-o4.png", "alt": "baris 1: kiri; baris 2: kosong; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kosong; baris 2: tengah; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-05-o5.png", "alt": "baris 1: kosong; baris 2: tengah; baris 3: kiri", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-05-p.png", "alt": "Matriks dengan tiga baris dan tiga kolom. Baris luar 1: panel 1 (baris 1: kiri, kanan; baris 2: kiri, tengah, kanan; baris 3: kanan) | panel 2 (baris 1: kiri, kanan; baris 2: tengah; baris 3: kiri) | panel 3 (baris 1: tengah; baris 2: kosong; baris 3: tengah) Baris luar 2: panel 1 (baris 1: kosong; baris 2: kiri, tengah, kanan; baris 3: kiri, kanan) | panel 2 (baris 1: kiri, tengah; baris 2: kiri; baris 3: kiri, kanan) | panel 3 (baris 1: kanan; baris 2: kosong; baris 3: tengah) Baris luar 3: panel 1 (baris 1: kiri, kanan; baris 2: kiri; baris 3: tengah, kanan) | panel 2 (baris 1: kanan; baris 2: kiri, tengah; baris 3: kiri, kanan) | panel 3 (panel kosong bertanda tanya)", "width": 381, "height": 381}
+    },
+    {
+      "id": "tiu-r7-matriks-06",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "matriks",
+      "difficulty": "Sulit",
+      "prompt": "Pada setiap baris, panel di kanan dibentuk dari panel kiri dan panel tengah dengan aturan yang sama. Lengkapi panel kanan bawah.",
+      "explanation": "Cerminkan panel tengah pada diagonal kiri atas–kanan bawah. Gabungkan arsiran hasil cermin dengan arsiran panel kiri. Arsiran yang bertemu tetap gelap. Terapkan aturan ini pada dua panel di baris terbawah.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri; baris 2: kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-06-o1.png", "alt": "baris 1: kiri; baris 2: kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri, kanan; baris 2: kiri, tengah; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-06-o2.png", "alt": "baris 1: kiri, kanan; baris 2: kiri, tengah; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, tengah; baris 2: kiri, tengah, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-06-o3.png", "alt": "baris 1: kiri, tengah; baris 2: kiri, tengah, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kosong; baris 2: kiri; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-06-o4.png", "alt": "baris 1: kosong; baris 2: kiri; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kosong; baris 2: tengah; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-06-o5.png", "alt": "baris 1: kosong; baris 2: tengah; baris 3: kanan", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-06-p.png", "alt": "Matriks dengan tiga baris dan tiga kolom. Baris luar 1: panel 1 (baris 1: kiri; baris 2: tengah, kanan; baris 3: kiri) | panel 2 (baris 1: tengah, kanan; baris 2: kiri, tengah; baris 3: kanan) | panel 3 (baris 1: kiri, tengah; baris 2: kiri, tengah, kanan; baris 3: kiri, kanan) Baris luar 2: panel 1 (baris 1: kiri, tengah; baris 2: kiri; baris 3: tengah, kanan) | panel 2 (baris 1: tengah; baris 2: kiri, tengah; baris 3: kiri, kanan) | panel 3 (baris 1: kiri, tengah, kanan; baris 2: kiri, tengah; baris 3: tengah, kanan) Baris luar 3: panel 1 (baris 1: kiri; baris 2: kiri, kanan; baris 3: kosong) | panel 2 (baris 1: kosong; baris 2: kiri, tengah; baris 3: kanan) | panel 3 (panel kosong bertanda tanya)", "width": 381, "height": 381}
+    },
+    {
+      "id": "tiu-r7-analogi-gambar-05",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "analogi-gambar",
+      "difficulty": "Sedang",
+      "prompt": "Samakan hubungan dari panel kiri ke panel kanan pada baris pertama dengan hubungan pada baris kedua. Pilih panel yang mengisi tanda tanya.",
+      "explanation": "Pindahkan seluruh baris ke atas satu tingkat. Isi baris yang tadinya paling atas kembali lewat baris bawah. Ulangi perubahan tersebut pada panel kiri di baris kedua.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: kosong; baris 2: kiri; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-05-o1.png", "alt": "baris 1: kosong; baris 2: kiri; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri, tengah, kanan; baris 2: kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-05-o2.png", "alt": "baris 1: kiri, tengah, kanan; baris 2: kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kanan; baris 2: kanan; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-05-o3.png", "alt": "baris 1: kanan; baris 2: kanan; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, kanan; baris 2: kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-05-o4.png", "alt": "baris 1: kiri, kanan; baris 2: kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kosong; baris 2: tengah, kanan; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-05-o5.png", "alt": "baris 1: kosong; baris 2: tengah, kanan; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-05-p.png", "alt": "Dua pasangan panel. Baris luar 1: panel 1 (baris 1: kanan; baris 2: kanan; baris 3: kiri) | panel 2 (baris 1: kanan; baris 2: kiri; baris 3: kanan) Baris luar 2: panel 1 (baris 1: tengah, kanan; baris 2: kanan; baris 3: kanan) | panel 2 (panel kosong bertanda tanya)", "width": 256, "height": 256}
+    },
+    {
+      "id": "tiu-r7-analogi-gambar-06",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "analogi-gambar",
+      "difficulty": "Sulit",
+      "prompt": "Samakan hubungan dari panel kiri ke panel kanan pada baris pertama dengan hubungan pada baris kedua. Pilih panel yang mengisi tanda tanya.",
+      "explanation": "Putar seluruh kisi 180°, kemudian balik isian kotak pusat saja. Ulangi perubahan tersebut pada panel kiri di baris kedua.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, tengah, kanan; baris 2: kiri, tengah; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-06-o1.png", "alt": "baris 1: kiri, tengah, kanan; baris 2: kiri, tengah; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah, kanan; baris 2: tengah; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-06-o2.png", "alt": "baris 1: tengah, kanan; baris 2: tengah; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kosong; baris 2: kiri; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-06-o3.png", "alt": "baris 1: kosong; baris 2: kiri; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, kanan; baris 2: kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-06-o4.png", "alt": "baris 1: kiri, kanan; baris 2: kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: tengah; baris 2: kosong; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-06-o5.png", "alt": "baris 1: tengah; baris 2: kosong; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-06-p.png", "alt": "Dua pasangan panel. Baris luar 1: panel 1 (baris 1: kiri, tengah, kanan; baris 2: tengah, kanan; baris 3: kiri) | panel 2 (baris 1: kanan; baris 2: kiri; baris 3: kiri, tengah, kanan) Baris luar 2: panel 1 (baris 1: kiri; baris 2: kosong; baris 3: kiri, tengah) | panel 2 (panel kosong bertanda tanya)", "width": 256, "height": 256}
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-07",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sedang",
+      "prompt": "Langkah dari satu kotak gelap ke kotak gelap lain boleh melalui sisi atau sudut. Pada kisi mana ada kotak gelap yang tidak dapat dicapai dari kotak gelap lainnya?",
+      "explanation": "Dalam empat kisi, keempat kotak gelap membentuk satu kelompok jika sentuhan sudut juga dihitung. Pada kisi jawaban, setidaknya satu bagian terpisah dari bagian lain.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah; baris 2: tengah, kanan; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-07-o1.png", "alt": "baris 1: tengah; baris 2: tengah, kanan; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-07-o2.png", "alt": "baris 1: kiri, tengah; baris 2: tengah, kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri; baris 2: kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-07-o3.png", "alt": "baris 1: kiri; baris 2: kanan; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kosong; baris 2: kiri, tengah, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-07-o4.png", "alt": "baris 1: kosong; baris 2: kiri, tengah, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: tengah; baris 2: tengah; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-07-o5.png", "alt": "baris 1: tengah; baris 2: tengah; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ]
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-08",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sedang",
+      "prompt": "Periksa dua diagonal sepanjang tiga kotak. Empat kisi memiliki tepat satu diagonal yang seluruhnya gelap. Manakah kisi yang tidak memenuhi aturan itu?",
+      "explanation": "Empat pilihan melengkapi tepat satu diagonal. Pada kisi terpilih, jumlah diagonal yang gelap penuh bukan satu.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "baris 1: kanan; baris 2: tengah, kanan; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-08-o1.png", "alt": "baris 1: kanan; baris 2: tengah, kanan; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah, kanan; baris 2: kiri, tengah; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-08-o2.png", "alt": "baris 1: tengah, kanan; baris 2: kiri, tengah; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: tengah, kanan; baris 2: tengah; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-08-o3.png", "alt": "baris 1: tengah, kanan; baris 2: tengah; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kanan; baris 2: kiri, tengah; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-08-o4.png", "alt": "baris 1: kanan; baris 2: kiri, tengah; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri, kanan; baris 2: tengah, kanan; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-08-o5.png", "alt": "baris 1: kiri, kanan; baris 2: tengah, kanan; baris 3: kiri", "width": 131, "height": 131}}
+      ]
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-09",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sulit",
+      "prompt": "Bayangkan garis dari sudut bertanda ke pusat. Pada empat panel, panah berbelok seperempat putaran dari arah garis itu. Arah belok ditentukan oleh ada atau tidaknya arsiran. Pilih gambar yang melanggar aturan.",
+      "explanation": "Berangkat dari arah sudut bertanda menuju pusat. Pada bentuk terisi, putar arah itu 90° searah jarum jam. Pada bentuk tanpa isi, putar 90° berlawanan arah jarum jam. Hanya satu panel yang tidak sesuai.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "segitiga terisi, panah ke kanan atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-09-o1.png", "alt": "segitiga terisi, panah ke kanan atas, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "belah ketupat terisi, panah ke kiri, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-09-o2.png", "alt": "belah ketupat terisi, panah ke kiri, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "persegi bergaris, panah ke kanan atas, penanda di sudut kiri atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-09-o3.png", "alt": "persegi bergaris, panah ke kanan atas, penanda di sudut kiri atas", "width": 131, "height": 131}},
+        {"id": "o4", "text": "belah ketupat terisi, panah ke kanan bawah, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-09-o4.png", "alt": "belah ketupat terisi, panah ke kanan bawah, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "persegi bergaris, panah ke kanan bawah, penanda di sudut kanan atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-09-o5.png", "alt": "persegi bergaris, panah ke kanan bawah, penanda di sudut kanan atas", "width": 131, "height": 131}}
+      ]
+    }
+  ],
+  "tryout-4": [
+    {
+      "id": "tiu-r7-analitis-10",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sulit",
+      "prompt": "Sebuah studio menyusun dua tim, Timur dan Barat, masing-masing berisi tiga orang dari Aji, Banu, Citra, Deni, Evi, dan Fara. Aji tidak setim dengan Citra. Banu dan Deni harus setim. Evi hanya boleh di Barat jika Banu juga di Barat. Fara berada di Timur. Jika Citra berada di Barat, siapa dua rekan Fara?",
+      "explanation": "Citra di Barat berarti Aji di Timur. Timur sudah berisi Fara dan Aji, sehingga Banu dan Deni yang wajib setim tidak mungkin tertampung di sana. Keduanya berada di Barat bersama Citra. Evi mengisi posisi terakhir di Timur.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Banu dan Deni"},
+        {"id": "o2", "text": "Aji dan Banu"},
+        {"id": "o3", "text": "Aji dan Evi"},
+        {"id": "o4", "text": "Citra dan Evi"},
+        {"id": "o5", "text": "Aji dan Deni"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analitis-11",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sedang",
+      "prompt": "Pawai memakai lima baris dari depan ke belakang: Awal, Bendera, Drum, Lampion, dan Penutup. Penutup ada di baris terakhir. Bendera tepat di depan Drum. Lampion di depan Bendera. Awal tidak bersebelahan dengan Drum. Jika Lampion berada di baris kedua, baris mana yang ada paling depan?",
+      "explanation": "Pasangan Bendera–Drum harus terletak setelah Lampion yang berada di baris kedua dan sebelum Penutup yang berada terakhir. Pasangan itu mengisi baris ketiga dan keempat. Posisi pertama tersisa untuk Awal.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "Awal"},
+        {"id": "o2", "text": "Drum"},
+        {"id": "o3", "text": "Lampion"},
+        {"id": "o4", "text": "Bendera"},
+        {"id": "o5", "text": "Penutup"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analitis-12",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analitis",
+      "difficulty": "Sulit",
+      "prompt": "Enam dokumen diperiksa dalam tiga putaran. Tiap putaran memuat dua dokumen secara bersamaan. Dokumen R dan S berada pada putaran yang sama. Dokumen T satu putaran lebih awal daripada U. Dokumen V lebih akhir daripada R. Dokumen W tidak diperiksa bersama V. Dokumen mana yang wajib diperiksa pada putaran kedua?",
+      "explanation": "R dan S tidak mungkin di putaran terakhir karena V harus lebih akhir. Jika R dan S di putaran kedua, T dan U memerlukan dua putaran berurutan, padahal hanya putaran pertama dan ketiga yang punya ruang. Jadi R dan S di putaran pertama. T mengisi putaran kedua dan U di putaran ketiga. V tidak mungkin bersama W, sehingga keduanya mengisi slot tersisa pada putaran berbeda.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "V"},
+        {"id": "o2", "text": "T"},
+        {"id": "o3", "text": "R"},
+        {"id": "o4", "text": "U"},
+        {"id": "o5", "text": "S"}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-10",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sedang",
+      "prompt": "Semua usulan cadangan lolos pemeriksaan administrasi. Sebagian usulan dari koordinator wilayah menjadi usulan cadangan. Setiap usulan yang lolos pemeriksaan administrasi mendapat nomor registrasi. Simpulan manakah yang wajib benar?",
+      "explanation": "Usulan wilayah yang dijamin masuk cadangan juga lolos administrasi, lalu mendapat nomor registrasi. Alur itu tidak bisa dibalik untuk semua usulan bernomor registrasi.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Sebagian usulan yang masuk cadangan gagal dalam pemeriksaan administrasi."},
+        {"id": "o2", "text": "Semua usulan bernomor registrasi merupakan usulan cadangan."},
+        {"id": "o3", "text": "Sebagian usulan dari koordinator wilayah mendapat nomor registrasi."},
+        {"id": "o4", "text": "Tidak ada usulan selain usulan cadangan yang mendapat nomor registrasi."},
+        {"id": "o5", "text": "Semua usulan dari koordinator wilayah masuk cadangan."}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-11",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sulit",
+      "prompt": "Setiap peserta presentasi membawa kartu pembicara. Setiap pemegang kartu pembicara duduk di ruang utama atau ruang cadangan. Seluruh peserta yang duduk di ruang cadangan menerima sambungan jarak jauh. Tidak seorang pun dari tim peraga menerima sambungan jarak jauh. Apabila seorang anggota tim peraga mengikuti presentasi, apa yang harus berlaku baginya?",
+      "explanation": "Ia peserta presentasi sehingga memegang kartu pembicara dan duduk di setidaknya satu ruang. Sebagai anggota tim peraga, ia tidak menerima sambungan jarak jauh. Maka ia tidak mungkin berada di ruang cadangan, sehingga satu-satunya ruang yang tersisa ialah ruang utama.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "Ia duduk di ruang utama dan ruang cadangan."},
+        {"id": "o2", "text": "Ia boleh memilih ruang utama atau ruang cadangan."},
+        {"id": "o3", "text": "Ia tidak membawa kartu pembicara."},
+        {"id": "o4", "text": "Ia duduk di ruang cadangan."},
+        {"id": "o5", "text": "Ia duduk di ruang utama."}
+      ]
+    },
+    {
+      "id": "tiu-r7-silogisme-12",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "silogisme",
+      "difficulty": "Sedang",
+      "prompt": "Tidak ada mesin pinjaman yang diberi tanda bundar. Semua mesin yang memerlukan perbaikan diberi tanda bundar. Sebagian mesin rakitan merupakan mesin pinjaman. Manakah simpulan yang wajib benar?",
+      "explanation": "Mesin rakitan yang merupakan pinjaman tidak bertanda bundar. Jika perlu perbaikan, mesin tersebut pasti bertanda bundar. Maka mesin itu tidak memerlukan perbaikan.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Sebagian mesin pinjaman memerlukan perbaikan."},
+        {"id": "o2", "text": "Sebagian mesin rakitan tidak memerlukan perbaikan."},
+        {"id": "o3", "text": "Semua mesin yang tidak memerlukan perbaikan merupakan mesin rakitan."},
+        {"id": "o4", "text": "Tidak ada mesin rakitan yang diberi tanda bundar."},
+        {"id": "o5", "text": "Semua mesin tanpa tanda bundar merupakan mesin pinjaman."}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-10",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sulit",
+      "prompt": "Pilih pasangan proses dan perubahan wujud yang berakhir pada fase yang sama seperti EVAPORASI : CAIR MENJADI GAS.",
+      "explanation": "Evaporasi dan sublimasi sama-sama berakhir pada fase gas. Zat semula cair pada evaporasi dan semula padat pada sublimasi. Pasangan lain berakhir pada fase cair atau padat.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "kristalisasi : terbentuknya kristal padat"},
+        {"id": "o2", "text": "peleburan : padat menjadi cair"},
+        {"id": "o3", "text": "sublimasi : padat menjadi gas"},
+        {"id": "o4", "text": "deposisi : gas menjadi padat"},
+        {"id": "o5", "text": "kondensasi : gas menjadi cair"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-11",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sedang",
+      "prompt": "Pilih pasangan yang paling sepadan dengan TANDA KURUNG : PENGELOMPOKAN.",
+      "explanation": "Tanda pertama menandai satu fungsi tertentu dalam tulisan. Tanda kurung dapat mengelompokkan unsur, sedangkan tanda petik menandai kutipan. Pilihan lain tidak memasangkan tanda tulis dengan fungsi yang dilayaninya.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "spasi : bunyi"},
+        {"id": "o2", "text": "buku : kosakata"},
+        {"id": "o3", "text": "kata dasar : imbuhan"},
+        {"id": "o4", "text": "tanda petik : pengutipan"},
+        {"id": "o5", "text": "paragraf : ejaan"}
+      ]
+    },
+    {
+      "id": "tiu-r7-analogi-kata-12",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "analogi-kata",
+      "difficulty": "Sulit",
+      "prompt": "Manakah hubungan yang paling mirip dengan ANTIBODI : ANTIGEN dalam hal kekhususan pasangan yang dikenali?",
+      "explanation": "Antibodi mengikat antigen melalui kecocokan spesifik pada bagian yang dikenali. Analogi kunci–lubang kunci juga menekankan kecocokan bentuk tertentu. Magnet dapat menarik beragam benda besi tanpa membutuhkan satu bentuk pasangan khusus.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "magnet : benda besi"},
+        {"id": "o2", "text": "kunci : lubang kunci yang cocok"},
+        {"id": "o3", "text": "impeler : saluran air"},
+        {"id": "o4", "text": "pelumas : poros yang bergerak"},
+        {"id": "o5", "text": "sensor cahaya : lampu yang menyala"}
+      ]
+    },
+    {
+      "id": "tiu-r7-induktif-07",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "induktif",
+      "difficulty": "Sulit",
+      "prompt": "Panitia menilai tingkat pengembalian kuesioner. Sebelum perubahan, Cabang I menerima kembali 36 dari 40 dan Cabang II menerima 30 dari 60. Sesudah perubahan, Cabang I menerima 19 dari 20 dan Cabang II menerima 52 dari 100. Kesimpulan apa yang sesuai dengan catatan?",
+      "explanation": "Cabang I berubah dari 90% ke 95%, Cabang II dari 50% ke 52%. Gabungannya berubah dari 66/100 menjadi 71/120, yaitu dari 66% ke sekitar 59,2%. Cabang II yang tingkatnya lebih rendah mengambil porsi pengiriman lebih besar.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "Proporsi masing-masing cabang turun, sedangkan proporsi gabungan naik."},
+        {"id": "o2", "text": "Tidak ada cara menghitung proporsi gabungan karena jumlah kiriman cabang berbeda."},
+        {"id": "o3", "text": "Proporsi masing-masing cabang naik, sedangkan proporsi gabungan turun karena porsi pengiriman Cabang II menjadi lebih besar."},
+        {"id": "o4", "text": "Perubahan paling besar terjadi di Cabang II karena jumlah pengembaliannya bertambah lebih banyak."},
+        {"id": "o5", "text": "Proporsi gabungan naik karena total pengembalian bertambah dari 66 menjadi 71."}
+      ]
+    },
+    {
+      "id": "tiu-r7-induktif-08",
+      "category": "TIU",
+      "topic": "Penalaran Verbal",
+      "subtopic": "induktif",
+      "difficulty": "Sedang",
+      "prompt": "Uji coba panduan baru dilakukan di satu gedung berlantai satu dan satu gedung bertingkat. Waktu menemukan ruang turun di gedung berlantai satu, tetapi tidak berubah di gedung bertingkat. Wawancara menunjukkan pengguna gedung bertingkat masih kebingungan mencari tangga. Apa tindak lanjut yang paling sesuai dengan temuan?",
+      "explanation": "Hasil berbeda menurut gedung, dan wawancara memberi dugaan hambatan yang spesifik. Menambah penanda dan mengukur ulang menguji dugaan itu. Pengamatan awal saja belum menunjukkan penyebab pasti.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Hilangkan panduan di kedua gedung karena hasilnya tidak seragam."},
+        {"id": "o2", "text": "Uji tambahan penanda tangga di gedung bertingkat dan ukur kembali waktu menemukan ruang."},
+        {"id": "o3", "text": "Simpulkan bahwa tangga pasti menyebabkan seluruh perbedaan waktu."},
+        {"id": "o4", "text": "Terapkan panduan persis sama di semua gedung karena rata-rata keseluruhan menurun."},
+        {"id": "o5", "text": "Bandingkan jumlah pengunjung gedung berlantai satu dan bertingkat tanpa mengulang pengukuran waktu."}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-10",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sedang",
+      "prompt": "Kotak A berukuran 12 × 8 × 5 cm, sedangkan kotak B 10 × 10 × 5 cm. P adalah persentase volume kotak A terhadap B. Q adalah persentase luas alas A terhadap total luas alas A dan B. Berapa P − Q, dibulatkan ke satu angka di belakang koma?",
+      "explanation": "P = 480/500 × 100% = 96%. Q = 96/196 × 100% ≈ 48,9796%. Selisihnya sekitar 47,0204 poin persentase, dibulatkan menjadi 47,0.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "48,0 poin persentase"},
+        {"id": "o2", "text": "47,0 poin persentase"},
+        {"id": "o3", "text": "49,0 poin persentase"},
+        {"id": "o4", "text": "51,0 poin persentase"},
+        {"id": "o5", "text": "50,0 poin persentase"}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-11",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sulit",
+      "prompt": "Untuk n bilangan bulat positif, P adalah jumlah n bilangan ganjil positif pertama. Q adalah jumlah n bilangan bulat positif pertama. Pilih hubungan yang tepat.",
+      "explanation": "P = n² dan Q = n(n + 1)/2. Selisihnya n(n − 1)/2, yaitu nol untuk n = 1 dan positif untuk n > 1.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "P = Q untuk setiap n."},
+        {"id": "o2", "text": "P = Q jika n = 1, dan P > Q jika n > 1."},
+        {"id": "o3", "text": "P > Q untuk setiap n."},
+        {"id": "o4", "text": "P < Q jika n > 1."},
+        {"id": "o5", "text": "Hubungannya berganti menurut paritas n."}
+      ]
+    },
+    {
+      "id": "tiu-r7-perbandingan-kuantitatif-12",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "perbandingan-kuantitatif",
+      "difficulty": "Sulit",
+      "prompt": "Untuk bilangan real x > 1/2, P = (2x − 3)² dan Q = (2x + 1)². Pilih hubungan yang berlaku pada seluruh rentang itu.",
+      "explanation": "Gunakan selisih kuadrat. P − Q = (−4)(4x − 2) = 8 − 16x. Nilainya negatif untuk x > 1/2.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "P = Q"},
+        {"id": "o2", "text": "P = Q tepat saat x = 3/2."},
+        {"id": "o3", "text": "P < Q"},
+        {"id": "o4", "text": "P > Q"},
+        {"id": "o5", "text": "P dapat lebih besar atau lebih kecil dari Q."}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-13",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sedang",
+      "prompt": "Berapa selisih antara 37,5% dari 128 dan 12,5% dari 176?",
+      "explanation": "37,5% = 3/8 sehingga nilainya 48. 12,5% = 1/8 sehingga nilainya 22. Selisihnya 48 − 22 = 26.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "22"},
+        {"id": "o2", "text": "40"},
+        {"id": "o3", "text": "70"},
+        {"id": "o4", "text": "32"},
+        {"id": "o5", "text": "26"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-14",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sulit",
+      "prompt": "Berapakah sisa pembagian 2.027 + 2 × 1.739 oleh 11?",
+      "explanation": "Sisa 2.027 adalah 3 karena 11 × 184 = 2.024. Sisa 1.739 adalah 1 karena 11 × 158 = 1.738. Jadi sisa hitungannya 3 + 2 × 1 = 5.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "3"},
+        {"id": "o2", "text": "5"},
+        {"id": "o3", "text": "4"},
+        {"id": "o4", "text": "1"},
+        {"id": "o5", "text": "6"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-15",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sedang",
+      "prompt": "Sederhanakan (√147 + √75 − √12)/√3.",
+      "explanation": "Pisahkan menjadi √49 + √25 − √4. Hasilnya 7 + 5 − 2 = 10.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "12"},
+        {"id": "o2", "text": "14"},
+        {"id": "o3", "text": "8"},
+        {"id": "o4", "text": "10"},
+        {"id": "o5", "text": "9"}
+      ]
+    },
+    {
+      "id": "tiu-r7-berhitung-16",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "berhitung",
+      "difficulty": "Sulit",
+      "prompt": "Hitung (3⁸/9³) + (4⁵/8³), lalu nyatakan hasilnya sebagai pecahan dari 3² + 2³.",
+      "explanation": "3⁸/9³ = 3² = 9, dan 4⁵/8³ = 2¹⁰/2⁹ = 2. Jumlah keduanya 11, sedangkan pembandingnya 9 + 8 = 17. Pecahannya 11/17.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "11/17"},
+        {"id": "o2", "text": "13/17"},
+        {"id": "o3", "text": "17/11"},
+        {"id": "o4", "text": "9/17"},
+        {"id": "o5", "text": "2/17"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-10",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sulit",
+      "prompt": "Percetakan A mengenakan biaya persiapan Rp135.000 dan Rp3.800 per eksemplar. Percetakan B mengenakan Rp43.000 dan Rp4.950 per eksemplar. Berapa jumlah eksemplar terkecil agar tagihan A lebih murah daripada tagihan B?",
+      "explanation": "Biaya persiapan A lebih tinggi Rp92.000. A menghemat Rp1.150 per eksemplar. Tagihannya sama ketika jumlah eksemplar 92.000/1.150 = 80, sehingga A baru lebih murah mulai 81 eksemplar.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "81 eksemplar"},
+        {"id": "o2", "text": "79 eksemplar"},
+        {"id": "o3", "text": "90 eksemplar"},
+        {"id": "o4", "text": "82 eksemplar"},
+        {"id": "o5", "text": "80 eksemplar"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-11",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sulit",
+      "prompt": "Dalam satu seleksi yang diikuti 240 peserta dari dua wilayah, 72% peserta A dan 60% peserta B lulus. Tingkat kelulusan gabungan tepat 67,5%. Berapa jumlah peserta dari wilayah A?",
+      "explanation": "Jika peserta A berjumlah x, persamaan kelulusannya 0,72x + 0,60(240 − x) = 0,675 × 240. Maka 0,12x = 18, sehingga x = 150.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "90 peserta"},
+        {"id": "o2", "text": "150 peserta"},
+        {"id": "o3", "text": "120 peserta"},
+        {"id": "o4", "text": "162 peserta"},
+        {"id": "o5", "text": "135 peserta"}
+      ]
+    },
+    {
+      "id": "tiu-r7-soal-cerita-12",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "soal-cerita",
+      "difficulty": "Sedang",
+      "prompt": "Suatu acara memiliki 300 kursi. Sepertiga kursi dijual pada sesi awal. Pada sesi kedua, 40% dari kursi yang masih kosong terjual. Jika 15 pembeli dari masing-masing sesi mengembalikan tiket, berapa kursi yang masih dapat dijual?",
+      "explanation": "Sesi pertama menjual 100 kursi, lalu sesi kedua menjual 40% dari 200, yaitu 80 kursi. Tiga puluh tiket dikembalikan. Kursi yang masih terjual 150, sehingga 150 kursi tersedia.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "120 kursi"},
+        {"id": "o2", "text": "150 kursi"},
+        {"id": "o3", "text": "180 kursi"},
+        {"id": "o4", "text": "165 kursi"},
+        {"id": "o5", "text": "135 kursi"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-10",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sulit",
+      "prompt": "Tentukan suku berikutnya pada deret 2, 12, 6, 21, 12, 32, 20, 45, 30, …",
+      "explanation": "Suku genap adalah 12, 21, 32, 45. Selisihnya 9, 11, 13, lalu 15. Maka suku ke-10 adalah 45 + 15 = 60. Suku ganjil mengikuti pola 2, 6, 12, 20, 30.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "42"},
+        {"id": "o2", "text": "60"},
+        {"id": "o3", "text": "55"},
+        {"id": "o4", "text": "62"},
+        {"id": "o5", "text": "58"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-11",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sulit",
+      "prompt": "Lengkapi dua suku berikutnya pada deret 22, 11, 13, 52, 26, 28, 112, 56, …, …",
+      "explanation": "Operasinya berulang dalam urutan bagi dua, tambah dua, dan kali empat. Setelah 56, tambahkan dua menjadi 58, lalu kalikan empat menjadi 232.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "28 dan 30"},
+        {"id": "o2", "text": "58 dan 232"},
+        {"id": "o3", "text": "224 dan 112"},
+        {"id": "o4", "text": "58 dan 116"},
+        {"id": "o5", "text": "112 dan 114"}
+      ]
+    },
+    {
+      "id": "tiu-r7-deret-angka-12",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "deret-angka",
+      "difficulty": "Sedang",
+      "prompt": "Manakah suku berikutnya pada deret 1, 3, 8, 19, 42, 89, …?",
+      "explanation": "Kalikan suku lama dengan dua lalu tambahkan 1, 2, 3, 4, 5, dan seterusnya. Langkah berikutnya 2 × 89 + 6 = 184.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "179"},
+        {"id": "o2", "text": "184"},
+        {"id": "o3", "text": "190"},
+        {"id": "o4", "text": "178"},
+        {"id": "o5", "text": "183"}
+      ]
+    },
+    {
+      "id": "tiu-r7-kecukupan-data-07",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "kecukupan-data",
+      "difficulty": "Sulit",
+      "prompt": "Apakah p/q lebih besar daripada 1, jika p dan q bilangan bulat positif?\n(1) Selisih p dan q adalah 8 tanpa diketahui mana yang lebih besar.\n(2) p + q = 22.\nPilih penilaian kecukupan data.",
+      "explanation": "Keduanya dapat menghasilkan (p,q) = (15,7) maupun (7,15). Rasio pertama lebih dari 1, sedangkan rasio kedua kurang dari 1. Gabungan pernyataan belum cukup.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "Masing-masing pernyataan cukup jika digunakan sendiri."},
+        {"id": "o2", "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup."},
+        {"id": "o3", "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup."},
+        {"id": "o4", "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup."},
+        {"id": "o5", "text": "Kedua pernyataan bersama-sama pun tidak cukup."}
+      ]
+    },
+    {
+      "id": "tiu-r7-kecukupan-data-08",
+      "category": "TIU",
+      "topic": "Kemampuan Numerik",
+      "subtopic": "kecukupan-data",
+      "difficulty": "Sedang",
+      "prompt": "Berapakah harga awal sebelum diskon suatu barang?\n(1) Diskon 25% menurunkan harga Rp36.000.\n(2) Harga setelah diskon merupakan 75% dari harga awal.\nPilih penilaian kecukupan data.",
+      "explanation": "Dari (1), 25% harga awal adalah Rp36.000, jadi harga awal Rp144.000. Pernyataan (2) hanya memberi proporsi tanpa nilai rupiah.",
+      "correctOptionId": "o2",
+      "options": [
+        {"id": "o1", "text": "Masing-masing pernyataan cukup jika digunakan sendiri."},
+        {"id": "o2", "text": "Pernyataan (1) saja cukup, sedangkan pernyataan (2) saja tidak cukup."},
+        {"id": "o3", "text": "Kedua pernyataan bersama-sama pun tidak cukup."},
+        {"id": "o4", "text": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup."},
+        {"id": "o5", "text": "Pernyataan (2) saja cukup, sedangkan pernyataan (1) saja tidak cukup."}
+      ]
+    },
+    {
+      "id": "tiu-r7-serial-07",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "serial",
+      "difficulty": "Sulit",
+      "prompt": "Ikuti urutan gambar dari kiri ke kanan pada baris atas, lalu pada baris bawah. Gambar mana yang menempati posisi ke-7?",
+      "explanation": "Persegi, belah ketupat, dan segitiga masing-masing bertahan dua panel. Panah bergantian maju 90° dan mundur 45°. Penanda maju satu sudut searah jarum jam pada tiap langkah, dan arsiran berganti dari kosong menjadi terisi.",
+      "correctOptionId": "o5",
+      "options": [
+        {"id": "o1", "text": "persegi terisi, panah ke kiri atas, penanda di sudut kanan atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-07-o1.png", "alt": "persegi terisi, panah ke kiri atas, penanda di sudut kanan atas", "width": 131, "height": 131}},
+        {"id": "o2", "text": "persegi bergaris, panah ke kanan atas, penanda di sudut kanan atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-07-o2.png", "alt": "persegi bergaris, panah ke kanan atas, penanda di sudut kanan atas", "width": 131, "height": 131}},
+        {"id": "o3", "text": "belah ketupat bergaris, panah ke kiri atas, penanda di sudut kanan atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-07-o3.png", "alt": "belah ketupat bergaris, panah ke kiri atas, penanda di sudut kanan atas", "width": 131, "height": 131}},
+        {"id": "o4", "text": "persegi bergaris, panah ke kiri atas, penanda di sudut kanan bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-07-o4.png", "alt": "persegi bergaris, panah ke kiri atas, penanda di sudut kanan bawah", "width": 131, "height": 131}},
+        {"id": "o5", "text": "persegi bergaris, panah ke kiri atas, penanda di sudut kanan atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-07-o5.png", "alt": "persegi bergaris, panah ke kiri atas, penanda di sudut kanan atas", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-07-p.png", "alt": "Urutan delapan panel dibaca dari kiri ke kanan, baris atas lalu baris bawah. Baris luar 1: panel 1 (persegi bergaris, panah ke bawah, penanda di sudut kiri bawah) | panel 2 (persegi terisi, panah ke kiri, penanda di sudut kiri atas) | panel 3 (belah ketupat bergaris, panah ke kiri bawah, penanda di sudut kanan atas) | panel 4 (belah ketupat terisi, panah ke kiri atas, penanda di sudut kanan bawah) Baris luar 2: panel 1 (segitiga bergaris, panah ke kiri, penanda di sudut kiri bawah) | panel 2 (segitiga terisi, panah ke atas, penanda di sudut kiri atas) | panel 3 (panel kosong bertanda tanya) | panel 4 (persegi terisi, panah ke kanan atas, penanda di sudut kanan bawah)", "width": 506, "height": 256}
+    },
+    {
+      "id": "tiu-r7-serial-08",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "serial",
+      "difficulty": "Sedang",
+      "prompt": "Ikuti urutan gambar dari kiri ke kanan pada baris atas, lalu pada baris bawah. Gambar mana yang menempati posisi ke-4?",
+      "explanation": "Mula-mula hanya isi baris teratas bergeser satu ke kanan secara melingkar. Langkah berikutnya mencerminkan seluruh kisi atas–bawah. Dua langkah itu kemudian berulang.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-08-o1.png", "alt": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah; baris 2: kiri, tengah, kanan; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-08-o2.png", "alt": "baris 1: tengah; baris 2: kiri, tengah, kanan; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kiri, kanan; baris 2: kanan; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-08-o3.png", "alt": "baris 1: kiri, kanan; baris 2: kanan; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-08-o4.png", "alt": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri, tengah, kanan; baris 2: kiri, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-08-o5.png", "alt": "baris 1: kiri, tengah, kanan; baris 2: kiri, kanan; baris 3: kanan", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-serial-08-p.png", "alt": "Urutan delapan panel dibaca dari kiri ke kanan, baris atas lalu baris bawah. Baris luar 1: panel 1 (baris 1: tengah, kanan; baris 2: kiri, tengah, kanan; baris 3: kanan) | panel 2 (baris 1: kiri, kanan; baris 2: kiri, tengah, kanan; baris 3: kanan) | panel 3 (baris 1: kanan; baris 2: kiri, tengah, kanan; baris 3: kiri, kanan) | panel 4 (panel kosong bertanda tanya) Baris luar 2: panel 1 (baris 1: kiri, kanan; baris 2: kiri, tengah, kanan; baris 3: kiri) | panel 2 (baris 1: kiri, tengah; baris 2: kiri, tengah, kanan; baris 3: kiri) | panel 3 (baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah) | panel 4 (baris 1: tengah; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah)", "width": 506, "height": 256}
+    },
+    {
+      "id": "tiu-r7-matriks-07",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "matriks",
+      "difficulty": "Sedang",
+      "prompt": "Pada setiap baris, panel di kanan dibentuk dari panel kiri dan panel tengah dengan aturan yang sama. Lengkapi panel kanan bawah.",
+      "explanation": "Mulai dari kisi gelap penuh. Terangkan kotak yang menempati posisi gelap pada kedua panel sumber sekaligus. Terapkan aturan ini pada dua panel di baris terbawah.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: kosong; baris 2: kiri; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-07-o1.png", "alt": "baris 1: kosong; baris 2: kiri; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri; baris 2: tengah; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-07-o2.png", "alt": "baris 1: kiri; baris 2: tengah; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: tengah; baris 2: kiri; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-07-o3.png", "alt": "baris 1: tengah; baris 2: kiri; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-07-o4.png", "alt": "baris 1: kiri; baris 2: kiri, tengah, kanan; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kosong; baris 2: kiri; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-07-o5.png", "alt": "baris 1: kosong; baris 2: kiri; baris 3: kiri", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-07-p.png", "alt": "Matriks dengan tiga baris dan tiga kolom. Baris luar 1: panel 1 (baris 1: kiri, tengah; baris 2: kosong; baris 3: tengah, kanan) | panel 2 (baris 1: kiri, tengah, kanan; baris 2: kosong; baris 3: tengah, kanan) | panel 3 (baris 1: kanan; baris 2: kiri, tengah, kanan; baris 3: kiri) Baris luar 2: panel 1 (baris 1: kosong; baris 2: tengah; baris 3: kiri, tengah, kanan) | panel 2 (baris 1: kosong; baris 2: kanan; baris 3: kiri, tengah, kanan) | panel 3 (baris 1: kiri, tengah, kanan; baris 2: kiri, tengah, kanan; baris 3: kosong) Baris luar 3: panel 1 (baris 1: tengah, kanan; baris 2: kanan; baris 3: kosong) | panel 2 (baris 1: tengah, kanan; baris 2: kiri; baris 3: kiri, kanan) | panel 3 (panel kosong bertanda tanya)", "width": 381, "height": 381}
+    },
+    {
+      "id": "tiu-r7-matriks-08",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "matriks",
+      "difficulty": "Sulit",
+      "prompt": "Pada setiap baris, panel di kanan dibentuk dari panel kiri dan panel tengah dengan aturan yang sama. Lengkapi panel kanan bawah.",
+      "explanation": "Cerminkan panel kiri pada diagonal kanan atas–kiri bawah. Dari hasil cermin, hapus semua arsiran yang posisinya bertumpuk dengan arsiran panel tengah. Terapkan aturan ini pada dua panel di baris terbawah.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah; baris 2: kiri; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-08-o1.png", "alt": "baris 1: tengah; baris 2: kiri; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kanan; baris 2: tengah; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-08-o2.png", "alt": "baris 1: kanan; baris 2: tengah; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kosong; baris 2: kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-08-o3.png", "alt": "baris 1: kosong; baris 2: kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kosong; baris 2: kiri, kanan; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-08-o4.png", "alt": "baris 1: kosong; baris 2: kiri, kanan; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kanan; baris 2: kosong; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-08-o5.png", "alt": "baris 1: kanan; baris 2: kosong; baris 3: kiri, tengah", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-matriks-08-p.png", "alt": "Matriks dengan tiga baris dan tiga kolom. Baris luar 1: panel 1 (baris 1: tengah, kanan; baris 2: kiri; baris 3: kiri, tengah, kanan) | panel 2 (baris 1: kanan; baris 2: tengah; baris 3: tengah, kanan) | panel 3 (baris 1: kiri; baris 2: kiri, kanan; baris 3: kiri) Baris luar 2: panel 1 (baris 1: kiri, tengah; baris 2: kiri, tengah; baris 3: kiri, tengah) | panel 2 (baris 1: kiri, kanan; baris 2: kanan; baris 3: tengah) | panel 3 (baris 1: kosong; baris 2: kiri, tengah; baris 3: kiri, kanan) Baris luar 3: panel 1 (baris 1: kiri, tengah; baris 2: kiri; baris 3: tengah) | panel 2 (baris 1: kiri, kanan; baris 2: tengah; baris 3: kosong) | panel 3 (panel kosong bertanda tanya)", "width": 381, "height": 381}
+    },
+    {
+      "id": "tiu-r7-analogi-gambar-07",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "analogi-gambar",
+      "difficulty": "Sulit",
+      "prompt": "Samakan hubungan dari panel kiri ke panel kanan pada baris pertama dengan hubungan pada baris kedua. Pilih panel yang mengisi tanda tanya.",
+      "explanation": "Pindahkan arsiran pada delapan kotak luar satu posisi searah jarum jam di sepanjang tepi. Kotak pusat tetap. Ulangi perubahan tersebut pada panel kiri di baris kedua.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-07-o1.png", "alt": "baris 1: tengah, kanan; baris 2: kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri; baris 2: kiri, kanan; baris 3: kiri, tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-07-o2.png", "alt": "baris 1: kiri; baris 2: kiri, kanan; baris 3: kiri, tengah", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kanan; baris 2: tengah; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-07-o3.png", "alt": "baris 1: kanan; baris 2: tengah; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: tengah, kanan; baris 2: kiri, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-07-o4.png", "alt": "baris 1: tengah, kanan; baris 2: kiri, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri, tengah, kanan; baris 2: kanan; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-07-o5.png", "alt": "baris 1: kiri, tengah, kanan; baris 2: kanan; baris 3: kiri", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-07-p.png", "alt": "Dua pasangan panel. Baris luar 1: panel 1 (baris 1: kiri; baris 2: kiri, tengah; baris 3: kiri, kanan) | panel 2 (baris 1: kiri, tengah; baris 2: kiri, tengah; baris 3: tengah) Baris luar 2: panel 1 (baris 1: kiri, tengah, kanan; baris 2: kanan; baris 3: tengah) | panel 2 (panel kosong bertanda tanya)", "width": 256, "height": 256}
+    },
+    {
+      "id": "tiu-r7-analogi-gambar-08",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "analogi-gambar",
+      "difficulty": "Sulit",
+      "prompt": "Samakan hubungan dari panel kiri ke panel kanan pada baris pertama dengan hubungan pada baris kedua. Pilih panel yang mengisi tanda tanya.",
+      "explanation": "Cerminkan kisi pada diagonal kiri atas–kanan bawah. Setelah itu ubah kotak gelap menjadi terang dan kotak terang menjadi gelap. Ulangi perubahan tersebut pada panel kiri di baris kedua.",
+      "correctOptionId": "o3",
+      "options": [
+        {"id": "o1", "text": "baris 1: tengah; baris 2: tengah; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-08-o1.png", "alt": "baris 1: tengah; baris 2: tengah; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kosong; baris 2: kiri; baris 3: tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-08-o2.png", "alt": "baris 1: kosong; baris 2: kiri; baris 3: tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: kanan; baris 2: kiri, tengah; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-08-o3.png", "alt": "baris 1: kanan; baris 2: kiri, tengah; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, tengah, kanan; baris 2: kiri, tengah; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-08-o4.png", "alt": "baris 1: kiri, tengah, kanan; baris 2: kiri, tengah; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri, tengah; baris 2: kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-08-o5.png", "alt": "baris 1: kiri, tengah; baris 2: kanan; baris 3: kosong", "width": 131, "height": 131}}
+      ],
+      "figure": {"src": "/questions/tiu-tryout/tiu-r7-analogi-gambar-08-p.png", "alt": "Dua pasangan panel. Baris luar 1: panel 1 (baris 1: tengah, kanan; baris 2: kosong; baris 3: kiri, tengah, kanan) | panel 2 (baris 1: kiri, tengah; baris 2: tengah; baris 3: tengah) Baris luar 2: panel 1 (baris 1: kiri; baris 2: kiri; baris 3: tengah) | panel 2 (panel kosong bertanda tanya)", "width": 256, "height": 256}
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-10",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sedang",
+      "prompt": "Perhatikan blok berukuran dua kotak kali dua kotak. Pilih kisi yang tidak memiliki satu pun blok dengan keempat kotaknya gelap.",
+      "explanation": "Empat pilihan membentuk setidaknya satu blok arsiran 2 × 2. Pada kisi terpilih, setiap blok 2 × 2 memuat kotak terang.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri, tengah; baris 2: kiri, tengah; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-10-o1.png", "alt": "baris 1: kiri, tengah; baris 2: kiri, tengah; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: kiri, tengah; baris 2: kiri, tengah, kanan; baris 3: kosong", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-10-o2.png", "alt": "baris 1: kiri, tengah; baris 2: kiri, tengah, kanan; baris 3: kosong", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: tengah, kanan; baris 2: tengah, kanan; baris 3: kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-10-o3.png", "alt": "baris 1: tengah, kanan; baris 2: tengah, kanan; baris 3: kanan", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, kanan; baris 2: kanan; baris 3: kiri, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-10-o4.png", "alt": "baris 1: kiri, kanan; baris 2: kanan; baris 3: kiri, kanan", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kosong; baris 2: tengah, kanan; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-10-o5.png", "alt": "baris 1: kosong; baris 2: tengah, kanan; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}}
+      ]
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-11",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sulit",
+      "prompt": "Empat kisi memiliki garis cermin mendatar atau tegak yang melewati pusat. Kisi mana yang tidak memiliki garis cermin pada kedua arah tersebut?",
+      "explanation": "Empat pilihan tetap sama ketika dicerminkan kiri–kanan atau atas–bawah. Pada gambar terpilih, kedua pencerminan tersebut mengubah letak arsiran.",
+      "correctOptionId": "o4",
+      "options": [
+        {"id": "o1", "text": "baris 1: kiri; baris 2: kiri, tengah; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-11-o1.png", "alt": "baris 1: kiri; baris 2: kiri, tengah; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o2", "text": "baris 1: tengah; baris 2: kosong; baris 3: kiri, tengah, kanan", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-11-o2.png", "alt": "baris 1: tengah; baris 2: kosong; baris 3: kiri, tengah, kanan", "width": 131, "height": 131}},
+        {"id": "o3", "text": "baris 1: tengah; baris 2: kiri, kanan; baris 3: tengah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-11-o3.png", "alt": "baris 1: tengah; baris 2: kiri, kanan; baris 3: tengah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "baris 1: kiri, tengah; baris 2: tengah; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-11-o4.png", "alt": "baris 1: kiri, tengah; baris 2: tengah; baris 3: kiri", "width": 131, "height": 131}},
+        {"id": "o5", "text": "baris 1: kiri; baris 2: tengah, kanan; baris 3: kiri", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-11-o5.png", "alt": "baris 1: kiri; baris 2: tengah, kanan; baris 3: kiri", "width": 131, "height": 131}}
+      ]
+    },
+    {
+      "id": "tiu-r7-ketidaksamaan-12",
+      "category": "TIU",
+      "topic": "Penalaran Figural",
+      "subtopic": "ketidaksamaan",
+      "difficulty": "Sedang",
+      "prompt": "Semua panah sejajar sisi bingkai. Empat panel membuat panah mengarah ke salah satu sisi yang bertemu di sudut bertanda. Manakah gambar yang tidak termasuk?",
+      "explanation": "Contohnya, penanda di kanan atas membolehkan panah ke kanan atau ke atas. Gambar terpilih mengarahkan panah menuju sisi yang tidak bertemu pada sudut penandanya.",
+      "correctOptionId": "o1",
+      "options": [
+        {"id": "o1", "text": "segitiga terisi, panah ke atas, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-12-o1.png", "alt": "segitiga terisi, panah ke atas, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o2", "text": "persegi bergaris, panah ke atas, penanda di sudut kiri atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-12-o2.png", "alt": "persegi bergaris, panah ke atas, penanda di sudut kiri atas", "width": 131, "height": 131}},
+        {"id": "o3", "text": "segitiga terisi, panah ke bawah, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-12-o3.png", "alt": "segitiga terisi, panah ke bawah, penanda di sudut kiri bawah", "width": 131, "height": 131}},
+        {"id": "o4", "text": "segitiga bergaris, panah ke atas, penanda di sudut kanan atas", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-12-o4.png", "alt": "segitiga bergaris, panah ke atas, penanda di sudut kanan atas", "width": 131, "height": 131}},
+        {"id": "o5", "text": "persegi terisi, panah ke bawah, penanda di sudut kiri bawah", "figure": {"src": "/questions/tiu-tryout/tiu-r7-ketidaksamaan-12-o5.png", "alt": "persegi terisi, panah ke bawah, penanda di sudut kiri bawah", "width": 131, "height": 131}}
+      ]
+    }
+  ]
+}

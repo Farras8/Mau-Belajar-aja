@@ -14,6 +14,7 @@ import categoryPracticePacks from "./data/category-practice.json";
 import tiuRevision from "./data/tiu-revision.json";
 import twkTkpRevision from "./data/twk-tkp-revision.json";
 import tiuPractice from "./data/tiu-practice.json";
+import tiuTryouts from "./data/tiu-tryouts.json";
 
 const nonemptyText = z.string().trim().min(1);
 const safeId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -144,10 +145,9 @@ function validateTiuCoverage(pack: PackInput) {
     used.add(item.subtopic);
   }
 
-  const expected = tiuSubtopics.filter((key) => {
-    if (pack.mode === "tryout") return tiuTopics[key].official;
-    return pack.category === "TIU" && (pack.combinedTopics || pack.title === tiuTopics[key].title);
-  });
+  const expected = pack.mode === "tryout" || (pack.category === "TIU" && pack.combinedTopics)
+    ? tiuSubtopics
+    : tiuSubtopics.filter((key) => pack.category === "TIU" && pack.title === tiuTopics[key].title);
   if ((pack.mode === "practice" && pack.category === "TIU" && expected.length === 0) ||
       (expected.length > 0 && (used.size !== expected.length || expected.some((key) => !used.has(key))))) {
     throw new Error(`Invalid TIU subtopic coverage: ${pack.id}`);
@@ -174,6 +174,7 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     packs: z.array(packInput),
     tiuRevision: z.record(safeId, z.array(revisedTiuQuestion)),
     tiuPractice: z.partialRecord(tiuSubtopic, z.array(revisedTiuQuestion)),
+    tiuTryouts: z.record(safeId, z.array(revisedTiuQuestion)),
     twkTkpRevision: z.object({
       TWK: z.record(safeId, z.array(revisedTwkQuestion)),
       TKP: z.record(safeId, z.array(revisedTkpQuestion)),
@@ -183,18 +184,24 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
   const seenIds = new Set<string>();
   const seenPrompts = new Set<string>();
   const seenFigures = new Set<string>();
+  const seenFigureSets = new Set<string>();
   const questions = [
     ...bank.packs.flatMap((pack) => pack.questions),
     ...Object.values(bank.tiuRevision).flat(),
     ...Object.values(bank.twkTkpRevision.TWK).flat(),
     ...Object.values(bank.twkTkpRevision.TKP).flat(),
     ...Object.values(bank.tiuPractice).flat(),
+    ...Object.values(bank.tiuTryouts).flat(),
   ];
   const previous = applyRevision(bank.packs, "TIU", bank.tiuRevision);
   const withTwk = applyRevision(previous, "TWK", bank.twkTkpRevision.TWK);
   const current = applyRevision(withTwk, "TKP", bank.twkTkpRevision.TKP)
     .map((pack) => ({ ...pack, title: topicPackTitles[pack.id] ?? pack.title }));
-  const packs = splitTiuPractice(current, bank.tiuPractice);
+  const previousPacks = splitTiuPractice(current, bank.tiuPractice);
+  const packs = [
+    ...applyRevision(previousPacks.filter((pack) => pack.mode === "tryout"), "TIU", bank.tiuTryouts),
+    ...previousPacks.filter((pack) => pack.mode === "practice"),
+  ];
 
   for (const pack of packs) {
     if (seenPacks.has(pack.id)) throw new Error(`Duplicate pack: ${pack.id}`);
@@ -263,6 +270,11 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
       }
       const choiceFigures = item.options.flatMap((choice) => choice.figure ? [readFigureHash(choice.figure.src)] : []);
       if (new Set(choiceFigures).size !== choiceFigures.length) throw new Error(`Duplicate visual option: ${item.id}`);
+      if (!figure && choiceFigures.length === item.options.length) {
+        const figureSet = choiceFigures.sort().join(" ");
+        if (seenFigureSets.has(figureSet)) throw new Error(`Duplicate visual choice set: ${item.id}`);
+        seenFigureSets.add(figureSet);
+      }
     }
   }
 
@@ -277,13 +289,14 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
       "2026.3": original,
       "2026.4": listPackIds(previous),
       "2026.5": listPackIds(current),
+      "2026.6": listPackIds(previousPacks),
     },
   };
 }
 
 export function loadQuestionBank(): QuestionBank {
   return validateQuestionBank({
-    version: "2026.6",
+    version: "2026.7",
     packs: [
       { id: "tryout-1", mode: "tryout", title: "Tryout 1", questions: [...objectiveTwk, ...objectiveTiu, ...weightedTkp] },
       ...additionalTryouts,
@@ -292,6 +305,7 @@ export function loadQuestionBank(): QuestionBank {
     ],
     tiuRevision,
     tiuPractice,
+    tiuTryouts,
     twkTkpRevision,
   }, (path) => createHash("sha256")
     .update(readFileSync(join(process.cwd(), "public", path.slice(1))))
