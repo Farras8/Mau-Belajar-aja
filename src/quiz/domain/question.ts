@@ -51,6 +51,7 @@ export type Question = ObjectiveQuestion | WeightedQuestion;
 export type QuestionPack = {
   id: string;
   title: string;
+  description?: string;
   questionIds: string[];
 } & ({ mode: "tryout" } | { mode: "practice"; category: Category | "mixed"; combinedTopics?: true });
 

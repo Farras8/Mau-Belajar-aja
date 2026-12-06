@@ -13,9 +13,11 @@ import practicePacks from "./data/practice.json";
 import categoryPracticePacks from "./data/category-practice.json";
 import tiuRevision from "./data/tiu-revision.json";
 import twkTkpRevision from "./data/twk-tkp-revision.json";
+import tiuPractice from "./data/tiu-practice.json";
 
 const nonemptyText = z.string().trim().min(1);
 const safeId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const tiuSubtopic = z.custom<TiuSubtopic>((value) => typeof value === "string" && Object.hasOwn(tiuTopics, value));
 const figureSchema = z.object({
   src: z.string().regex(/^\/questions\/(?:[a-z0-9-]+\/)?[a-z0-9-]+\.png$/),
   alt: nonemptyText,
@@ -37,6 +39,7 @@ const objective = z.object({
   options: z.array(option.extend({ figure: figureSchema.optional() })).length(5),
   correctOptionId: safeId,
   figure: figureSchema.optional(),
+  subtopic: tiuSubtopic.optional(),
 }).strict();
 const weighted = z.object({
   ...details,
@@ -50,7 +53,7 @@ const question = z.discriminatedUnion("category", [objective, weighted]);
 const revisedTwkQuestion = objective.extend({ category: z.literal("TWK"), difficulty: z.enum(difficulties) });
 const revisedTiuQuestion = objective.extend({
   category: z.literal("TIU"),
-  subtopic: z.custom<TiuSubtopic>((value) => typeof value === "string" && Object.hasOwn(tiuTopics, value)),
+  subtopic: tiuSubtopic,
   difficulty: z.enum(difficulties),
 });
 const revisedTkpQuestion = weighted.extend({ difficulty: z.enum(difficulties) });
@@ -58,6 +61,7 @@ const revisedTkpQuestion = weighted.extend({ difficulty: z.enum(difficulties) })
 const packDetails = {
   id: safeId,
   title: nonemptyText,
+  description: nonemptyText.optional(),
   questions: z.array(question).min(1),
 };
 const packInput = z.discriminatedUnion("mode", [
@@ -71,6 +75,7 @@ const packInput = z.discriminatedUnion("mode", [
 ]);
 
 type PackInput = z.infer<typeof packInput>;
+const tiuSubtopics = Object.keys(tiuTopics) as TiuSubtopic[];
 
 const topicPackTitles: Record<string, string> = {
   "twk-consensus": "Pilar Negara",
@@ -101,6 +106,54 @@ function listPackIds(packs: PackInput[]) {
   }));
 }
 
+function isGroupedTiuPractice(pack: PackInput) {
+  return pack.mode === "practice" && pack.category === "TIU" && !pack.combinedTopics;
+}
+
+function splitTiuPractice(packs: PackInput[], additions: Partial<Record<TiuSubtopic, Question[]>>): PackInput[] {
+  const groupedQuestions = packs.filter(isGroupedTiuPractice).flatMap((pack) => pack.questions);
+  const topicPacks = tiuSubtopics.map((subtopic) => {
+    const { title, description } = tiuTopics[subtopic];
+    return {
+      id: `tiu-${subtopic}`,
+      title,
+      description,
+      mode: "practice" as const,
+      category: "TIU" as const,
+      questions: [
+        ...groupedQuestions.filter((item) => item.category === "TIU" && item.subtopic === subtopic),
+        ...(additions[subtopic] ?? []),
+      ],
+    };
+  });
+  return [...packs.filter((pack) => !isGroupedTiuPractice(pack)), ...topicPacks];
+}
+
+function validateTiuCoverage(pack: PackInput) {
+  const used = new Set<TiuSubtopic>();
+  for (const item of pack.questions) {
+    if (item.category !== "TIU") continue;
+
+    const topic = item.subtopic && tiuTopics[item.subtopic];
+    const visual = topic && topic.group === "Penalaran Figural";
+    if (!topic || !item.subtopic || item.topic !== topic.group ||
+        (visual && !item.options.every((choice) => choice.figure)) ||
+        (visual && !item.figure && item.subtopic !== "ketidaksamaan")) {
+      throw new Error(`Invalid TIU material or visual choices: ${item.id}`);
+    }
+    used.add(item.subtopic);
+  }
+
+  const expected = tiuSubtopics.filter((key) => {
+    if (pack.mode === "tryout") return tiuTopics[key].official;
+    return pack.category === "TIU" && (pack.combinedTopics || pack.title === tiuTopics[key].title);
+  });
+  if ((pack.mode === "practice" && pack.category === "TIU" && expected.length === 0) ||
+      (expected.length > 0 && (used.size !== expected.length || expected.some((key) => !used.has(key))))) {
+    throw new Error(`Invalid TIU subtopic coverage: ${pack.id}`);
+  }
+}
+
 function validateTopicCoverage(pack: PackInput, allPacks: PackInput[], category: "TWK" | "TKP") {
   const all = allPacks.flatMap((candidate) =>
     candidate.mode === "practice" && candidate.category === category && !candidate.combinedTopics
@@ -120,6 +173,7 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     version: nonemptyText,
     packs: z.array(packInput),
     tiuRevision: z.record(safeId, z.array(revisedTiuQuestion)),
+    tiuPractice: z.partialRecord(tiuSubtopic, z.array(revisedTiuQuestion)),
     twkTkpRevision: z.object({
       TWK: z.record(safeId, z.array(revisedTwkQuestion)),
       TKP: z.record(safeId, z.array(revisedTkpQuestion)),
@@ -134,35 +188,18 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     ...Object.values(bank.tiuRevision).flat(),
     ...Object.values(bank.twkTkpRevision.TWK).flat(),
     ...Object.values(bank.twkTkpRevision.TKP).flat(),
+    ...Object.values(bank.tiuPractice).flat(),
   ];
   const previous = applyRevision(bank.packs, "TIU", bank.tiuRevision);
   const withTwk = applyRevision(previous, "TWK", bank.twkTkpRevision.TWK);
-  const packs = applyRevision(withTwk, "TKP", bank.twkTkpRevision.TKP)
+  const current = applyRevision(withTwk, "TKP", bank.twkTkpRevision.TKP)
     .map((pack) => ({ ...pack, title: topicPackTitles[pack.id] ?? pack.title }));
+  const packs = splitTiuPractice(current, bank.tiuPractice);
 
   for (const pack of packs) {
-    const revised = bank.tiuRevision[pack.id] ?? [];
-    const subtopics = new Set(revised.map((item) => item.subtopic));
-    const coverage = Object.entries(tiuTopics).filter(([, topic]) => {
-      if (pack.mode === "tryout") return topic.official;
-      return pack.category === "TIU" && (pack.combinedTopics || topic.group === pack.title);
-    });
-    if (coverage.some(([key]) => !revised.some((item) => item.subtopic === key)) ||
-        (coverage.length > 0 && subtopics.size !== coverage.length)) {
-      throw new Error(`Invalid TIU subtopic coverage: ${pack.id}`);
-    }
-
-    for (const item of revised) {
-      const topic = tiuTopics[item.subtopic];
-      const visual = topic.group === "Penalaran Figural";
-      if (item.topic !== topic.group || (visual && !item.options.every((choice) => choice.figure)) ||
-          (visual && !item.figure && item.subtopic !== "ketidaksamaan")) {
-        throw new Error(`Invalid TIU material or visual choices: ${item.id}`);
-      }
-    }
-
     if (seenPacks.has(pack.id)) throw new Error(`Duplicate pack: ${pack.id}`);
     seenPacks.add(pack.id);
+    validateTiuCoverage(pack);
     validateTopicCoverage(pack, packs, "TWK");
     validateTopicCoverage(pack, packs, "TKP");
 
@@ -177,16 +214,17 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     if (!valid) throw new Error(`Invalid composition for pack: ${pack.id}`);
 
     if (pack.mode === "practice" && pack.combinedTopics) {
-      const topics = packs.flatMap((candidate) =>
+      const topics: string[] = pack.category === "TIU" ? tiuSubtopics : packs.flatMap((candidate) =>
         candidate.mode === "practice" && candidate.category === pack.category && !candidate.combinedTopics
           ? [candidate.title]
           : [],
       );
+      const material = (item: Question) => item.category === "TIU" ? item.subtopic ?? item.topic : item.topic;
       const questionsPerTopic = skdRules.practicePackLength / topics.length;
       const coversAllTopics = pack.category !== "mixed" && topics.length > 0 &&
-        pack.questions.every((item) => topics.includes(item.topic)) &&
+        pack.questions.every((item) => topics.includes(material(item))) &&
         topics.every((topic) => {
-          const count = pack.questions.filter((item) => item.topic === topic).length;
+          const count = pack.questions.filter((item) => material(item) === topic).length;
           return count > 0 && count >= Math.floor(questionsPerTopic) && count <= Math.ceil(questionsPerTopic);
         });
       if (!coversAllTopics) throw new Error(`Incomplete topic coverage in pack: ${pack.id}`);
@@ -233,13 +271,19 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     version: bank.version,
     questions,
     packs: listPackIds(packs),
-    legacyPacks: { "2026.1": original, "2026.2": original, "2026.3": original, "2026.4": listPackIds(previous) },
+    legacyPacks: {
+      "2026.1": original,
+      "2026.2": original,
+      "2026.3": original,
+      "2026.4": listPackIds(previous),
+      "2026.5": listPackIds(current),
+    },
   };
 }
 
 export function loadQuestionBank(): QuestionBank {
   return validateQuestionBank({
-    version: "2026.5",
+    version: "2026.6",
     packs: [
       { id: "tryout-1", mode: "tryout", title: "Tryout 1", questions: [...objectiveTwk, ...objectiveTiu, ...weightedTkp] },
       ...additionalTryouts,
@@ -247,6 +291,7 @@ export function loadQuestionBank(): QuestionBank {
       ...categoryPracticePacks,
     ],
     tiuRevision,
+    tiuPractice,
     twkTkpRevision,
   }, (path) => createHash("sha256")
     .update(readFileSync(join(process.cwd(), "public", path.slice(1))))

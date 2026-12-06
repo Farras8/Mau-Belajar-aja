@@ -25,6 +25,22 @@ function PackCard({ pack, symbol, theme, ready, onStart }: {
   ready: boolean;
   onStart(request: SessionStartRequest): void;
 }) {
+  function startPack() {
+    onStart({ mode: pack.mode, packId: pack.id });
+  }
+
+  if (pack.description) {
+    return (
+      <button className="topic-pack" type="button" disabled={!ready} onClick={startPack}>
+        <span>
+          <strong>{pack.title}</strong>
+          <span className="topic-pack-description">{pack.description}</span>
+        </span>
+        <span className="topic-pack-count">{pack.questionIds.length} soal</span>
+      </button>
+    );
+  }
+
   return (
     <article className="category-card">
       <div className="card-topline">
@@ -33,7 +49,7 @@ function PackCard({ pack, symbol, theme, ready, onStart }: {
       </div>
       <h3>{pack.title}</h3>
       <button className="button button-category" type="button" disabled={!ready}
-        aria-label={`Mulai ${pack.title}`} onClick={() => onStart({ mode: pack.mode, packId: pack.id })}>
+        aria-label={`Mulai ${pack.title}`} onClick={startPack}>
         Mulai
       </button>
     </article>
@@ -111,7 +127,7 @@ export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeP
         <div className="section-heading practice-group-heading">
           <h3>Paket per materi {selectedCategory}</h3>
         </div>
-        <div className="category-grid">
+        <div className={selectedCategory === "TIU" ? "category-grid category-grid-topics" : "category-grid"}>
           {topicPacks.map((pack) => (
             <PackCard key={pack.id} pack={pack} symbol={activeCategory.symbol} theme={activeCategory.theme}
               ready={ready} onStart={onStart} />
