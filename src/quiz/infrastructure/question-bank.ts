@@ -15,6 +15,7 @@ import tiuRevision from "./data/tiu-revision.json";
 import twkTkpRevision from "./data/twk-tkp-revision.json";
 import tiuPractice from "./data/tiu-practice.json";
 import tiuTryouts from "./data/tiu-tryouts.json";
+import twkTkpTryouts from "./data/twk-tkp-tryouts.json";
 
 const nonemptyText = z.string().trim().min(1);
 const safeId = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -58,11 +59,14 @@ const revisedTiuQuestion = objective.extend({
   difficulty: z.enum(difficulties),
 });
 const revisedTkpQuestion = weighted.extend({ difficulty: z.enum(difficulties) });
+const twkTkpPackRevision = z.object({
+  TWK: z.record(safeId, z.array(revisedTwkQuestion)),
+  TKP: z.record(safeId, z.array(revisedTkpQuestion)),
+});
 
 const packDetails = {
   id: safeId,
   title: nonemptyText,
-  description: nonemptyText.optional(),
   questions: z.array(question).min(1),
 };
 const packInput = z.discriminatedUnion("mode", [
@@ -114,11 +118,9 @@ function isGroupedTiuPractice(pack: PackInput) {
 function splitTiuPractice(packs: PackInput[], additions: Partial<Record<TiuSubtopic, Question[]>>): PackInput[] {
   const groupedQuestions = packs.filter(isGroupedTiuPractice).flatMap((pack) => pack.questions);
   const topicPacks = tiuSubtopics.map((subtopic) => {
-    const { title, description } = tiuTopics[subtopic];
     return {
       id: `tiu-${subtopic}`,
-      title,
-      description,
+      title: tiuTopics[subtopic].title,
       mode: "practice" as const,
       category: "TIU" as const,
       questions: [
@@ -175,10 +177,8 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     tiuRevision: z.record(safeId, z.array(revisedTiuQuestion)),
     tiuPractice: z.partialRecord(tiuSubtopic, z.array(revisedTiuQuestion)),
     tiuTryouts: z.record(safeId, z.array(revisedTiuQuestion)),
-    twkTkpRevision: z.object({
-      TWK: z.record(safeId, z.array(revisedTwkQuestion)),
-      TKP: z.record(safeId, z.array(revisedTkpQuestion)),
-    }),
+    twkTkpRevision: twkTkpPackRevision,
+    twkTkpTryouts: twkTkpPackRevision,
   }).parse(input);
   const seenPacks = new Set<string>();
   const seenIds = new Set<string>();
@@ -192,15 +192,20 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
     ...Object.values(bank.twkTkpRevision.TKP).flat(),
     ...Object.values(bank.tiuPractice).flat(),
     ...Object.values(bank.tiuTryouts).flat(),
+    ...Object.values(bank.twkTkpTryouts.TWK).flat(),
+    ...Object.values(bank.twkTkpTryouts.TKP).flat(),
   ];
   const previous = applyRevision(bank.packs, "TIU", bank.tiuRevision);
   const withTwk = applyRevision(previous, "TWK", bank.twkTkpRevision.TWK);
   const current = applyRevision(withTwk, "TKP", bank.twkTkpRevision.TKP)
     .map((pack) => ({ ...pack, title: topicPackTitles[pack.id] ?? pack.title }));
   const previousPacks = splitTiuPractice(current, bank.tiuPractice);
+  const practice = previousPacks.filter((pack) => pack.mode === "practice");
+  const previousTryouts = applyRevision(previousPacks.filter((pack) => pack.mode === "tryout"), "TIU", bank.tiuTryouts);
+  const revisedTwkTryouts = applyRevision(previousTryouts, "TWK", bank.twkTkpTryouts.TWK);
   const packs = [
-    ...applyRevision(previousPacks.filter((pack) => pack.mode === "tryout"), "TIU", bank.tiuTryouts),
-    ...previousPacks.filter((pack) => pack.mode === "practice"),
+    ...applyRevision(revisedTwkTryouts, "TKP", bank.twkTkpTryouts.TKP),
+    ...practice,
   ];
 
   for (const pack of packs) {
@@ -290,13 +295,14 @@ export function validateQuestionBank(input: unknown, readFigureHash: (path: stri
       "2026.4": listPackIds(previous),
       "2026.5": listPackIds(current),
       "2026.6": listPackIds(previousPacks),
+      "2026.7": listPackIds([...previousTryouts, ...practice]),
     },
   };
 }
 
 export function loadQuestionBank(): QuestionBank {
   return validateQuestionBank({
-    version: "2026.7",
+    version: "2026.8",
     packs: [
       { id: "tryout-1", mode: "tryout", title: "Tryout 1", questions: [...objectiveTwk, ...objectiveTiu, ...weightedTkp] },
       ...additionalTryouts,
@@ -307,6 +313,7 @@ export function loadQuestionBank(): QuestionBank {
     tiuPractice,
     tiuTryouts,
     twkTkpRevision,
+    twkTkpTryouts,
   }, (path) => createHash("sha256")
     .update(readFileSync(join(process.cwd(), "public", path.slice(1))))
     .digest("hex"));
