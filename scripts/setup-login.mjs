@@ -1,21 +1,29 @@
 import { randomBytes } from "node:crypto";
-import { existsSync } from "node:fs";
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { stdin, stdout } from "node:process";
 import { createInterface } from "node:readline/promises";
 import { Writable } from "node:stream";
 import { hashPassword } from "../src/auth/password.mjs";
 
 const envPath = new URL("../.env.local", import.meta.url);
-const existingFileMessage = ".env.local sudah ada. Pindahkan file itu sebelum menjalankan pengaturan ulang.";
+const existingFileMessage = ".env.local sudah berisi konfigurasi. Cadangkan file itu sebelum menjalankan pengaturan ulang.";
 
 function fail(message, exitCode = 1) {
   console.error(message);
   process.exitCode = exitCode;
 }
 
+async function readLocalEnv() {
+  try {
+    return await readFile(envPath, "utf8");
+  } catch (error) {
+    if (error.code === "ENOENT") return null;
+    throw error;
+  }
+}
+
 async function setupLogin() {
-  if (existsSync(envPath)) return fail(existingFileMessage);
+  if ((await readLocalEnv())?.trim()) return fail(existingFileMessage);
   if (!stdin.isTTY || !stdout.isTTY) return fail("Jalankan perintah ini dari terminal interaktif.");
 
   const hiddenOutput = new Writable({
@@ -56,8 +64,12 @@ async function setupLogin() {
 
   const passwordHash = await hashPassword(password);
   const sessionSecret = randomBytes(32).toString("base64url");
-  await writeFile(envPath, `SKD_USERNAME=${username}\nSKD_PASSWORD_HASH=${passwordHash}\nSKD_SESSION_SECRET=${sessionSecret}\n`, {
-    flag: "wx",
+  const currentEnv = await readLocalEnv();
+  if (currentEnv?.trim()) return fail(existingFileMessage);
+
+  const separator = currentEnv && !currentEnv.endsWith("\n") ? "\n" : "";
+  await writeFile(envPath, `${separator}SKD_USERNAME=${username}\nSKD_PASSWORD_HASH=${passwordHash}\nSKD_SESSION_SECRET=${sessionSecret}\n`, {
+    flag: currentEnv === null ? "wx" : "a",
     mode: 0o600,
   });
   console.log("Konfigurasi login tersimpan di .env.local.");
