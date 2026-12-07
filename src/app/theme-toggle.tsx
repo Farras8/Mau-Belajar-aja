@@ -1,8 +1,8 @@
 import { useSyncExternalStore } from "react";
-import { defaultTheme, themeStorageKey, type Theme } from "./theme-preference";
+import { defaultTheme, resolveTheme, themeStorageKey, type Theme } from "./theme-preference";
 
 function readTheme(): Theme {
-  return document.documentElement.dataset.theme === "light" ? "light" : defaultTheme;
+  return resolveTheme(document.documentElement.dataset.theme);
 }
 
 function subscribeToTheme(onChange: () => void) {
@@ -11,7 +11,7 @@ function subscribeToTheme(onChange: () => void) {
 
   function syncTheme(event: StorageEvent) {
     if (event.key === themeStorageKey || event.key === null) {
-      document.documentElement.dataset.theme = event.newValue === "light" ? "light" : defaultTheme;
+      document.documentElement.dataset.theme = resolveTheme(event.newValue);
     }
   }
 

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useState } from "react";
 import type { SessionStartRequest } from "../application/session";
 import type { Progress } from "../application/progress";
@@ -5,9 +6,9 @@ import type { Category, QuestionBank, QuestionPack } from "../domain/question";
 import { sessionLabel } from "./labels";
 
 const categoryCards = [
-  { category: "TWK", title: "Wawasan Kebangsaan", symbol: "▤", theme: "purple" },
-  { category: "TIU", title: "Intelegensia Umum", symbol: "◇", theme: "mint" },
-  { category: "TKP", title: "Karakteristik Pribadi", symbol: "◎", theme: "peach" },
+  { category: "TWK", title: "Wawasan Kebangsaan", symbol: "▤", theme: "honey" },
+  { category: "TIU", title: "Intelegensia Umum", symbol: "◇", theme: "moss" },
+  { category: "TKP", title: "Karakteristik Pribadi", symbol: "◎", theme: "clay" },
 ] satisfies { category: Category; title: string; symbol: string; theme: string }[];
 
 type QuizHomeProps = {
@@ -63,17 +64,7 @@ export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeP
           </div>
         </div>
         <div className="hero-art" aria-hidden="true">
-          <div className="hero-orbit hero-orbit-large" />
-          <div className="hero-orbit hero-orbit-small" />
-          <div className="art-card art-card-back" />
-          <div className="art-card art-card-front">
-            <div className="art-card-top"><i /><i /></div>
-            <div className="art-card-line"><i /><b /><b /></div>
-            <div className="art-card-line art-card-line-active"><i /><b /><b /></div>
-            <div className="art-card-line"><i /><b /><b /></div>
-          </div>
-          <span className="art-sparkle">✦</span>
-          <span className="art-star">✧</span>
+          <Image src="/ruang-belajar-sore.webp" alt="" fill unoptimized loading="eager" />
         </div>
       </section>
 
@@ -126,7 +117,7 @@ export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeP
         </div>
         <div className="category-grid">
           {mixedPacks.map((pack) => (
-            <PackCard key={pack.id} pack={pack} symbol="≋" theme="mint" ready={ready} onStart={onStart} />
+            <PackCard key={pack.id} pack={pack} symbol="≋" theme="moss" ready={ready} onStart={onStart} />
           ))}
         </div>
       </section>
@@ -138,14 +129,14 @@ export function QuizHome({ bank, progress, ready, onStart, onResume }: QuizHomeP
         </div>
         <div className="category-grid">
           {tryoutPacks.map((pack) => (
-            <PackCard key={pack.id} pack={pack} symbol="◷" theme="purple" ready={ready} onStart={onStart} />
+            <PackCard key={pack.id} pack={pack} symbol="◷" theme="honey" ready={ready} onStart={onStart} />
           ))}
         </div>
       </section>
 
       <section className="home-section" aria-labelledby="retry-title">
         <article className="tool-card">
-          <span className="card-icon card-icon-mint" aria-hidden="true">↺</span>
+          <span className="card-icon card-icon-moss" aria-hidden="true">↺</span>
           <div className="tool-content">
             <h2 id="retry-title">Ulang Soal</h2>
             <p>{progress.retryIds.length > 0 ? `${progress.retryIds.length} soal perlu dilatih lagi.` : "Selesaikan latihan untuk mengisi daftar ulang."}</p>
