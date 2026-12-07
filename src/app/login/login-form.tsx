@@ -14,7 +14,7 @@ export function LoginForm({ configured }: { configured: boolean }) {
       <section className="login-card" aria-labelledby="login-title">
         <header className="login-header">
           <div className="login-brand">
-            <Image src="/ruang-skd-logo.png" alt="" width={44} height={44} unoptimized loading="eager" />
+            <Image src="/ruang-skd-logo-sore.png" alt="" width={44} height={44} unoptimized loading="eager" />
             <span>Ruang SKD</span>
           </div>
           <ThemeToggle />

@@ -114,7 +114,6 @@ h1, h2, h3 { font-family: var(--font-lora, Lora), Georgia, serif; }
 
 .brand-mark, .login-brand img {
   flex: none;
-  filter: grayscale(1) sepia(.42) hue-rotate(39deg) saturate(1.4) contrast(.83);
 }
 
 .site-nav { display: grid; gap: 6px; margin-block-start: 48px; }

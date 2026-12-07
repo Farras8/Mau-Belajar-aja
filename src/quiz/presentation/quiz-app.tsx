@@ -109,7 +109,7 @@ export function QuizApp({ bank, store, headerControls }: {
     <div className="app-frame">
       <aside className="sidebar">
         <button className="brand" type="button" onClick={() => send({ type: "home" })}>
-          <Image className="brand-mark" src="/ruang-skd-logo.png" alt="" width={44} height={44}
+          <Image className="brand-mark" src="/ruang-skd-logo-sore.png" alt="" width={44} height={44}
             unoptimized loading="eager" />
           <span>Ruang SKD</span>
         </button>
