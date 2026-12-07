@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export",
+  outputFileTracingIncludes: {
+    "/": ["./public/questions/**/*.png"],
+  },
 };
 
 export default nextConfig;

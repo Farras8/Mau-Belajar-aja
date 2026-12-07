@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "start": "next start",
+    "setup:login": "node scripts/setup-login.mjs",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "build": "next build"

@@ -50,10 +50,10 @@ function ConfirmDialog({ pending, onCancel, onConfirm }: {
   );
 }
 
-export function QuizApp({ bank, store, themeControl }: {
+export function QuizApp({ bank, store, headerControls }: {
   bank: QuestionBank;
   store: ProgressStore;
-  themeControl: ReactNode;
+  headerControls: ReactNode;
 }) {
   const { state, ready, send } = useQuiz(bank, store);
   const [pending, setPending] = useState<PendingAction | null>(null);
@@ -127,7 +127,7 @@ export function QuizApp({ bank, store, themeControl }: {
           <div className="content-actions">
             {state.notice !== "storage-unavailable" && ready &&
               <span className="local-status"><i aria-hidden="true" /> Progres di browser ini</span>}
-            {themeControl}
+            {headerControls}
           </div>
         </div>
         {state.notice && <p className="alert" role="status">{noticeText[state.notice]}</p>}

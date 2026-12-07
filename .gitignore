@@ -5,6 +5,8 @@ coverage/
 *.tsbuildinfo
 next-env.d.ts
 .npm-cache/
+/.env
+/.env.*
 /ENGINEERING_STANDARDS.md
 /IMPLEMENTATION_PLAN.md
 /AGENTS.md
